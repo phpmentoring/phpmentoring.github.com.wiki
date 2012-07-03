@@ -1,0 +1,5 @@
+The following is a list of current organization assets; where things are hosted, and who's hosting them.
+
+* phpmentoring.org - Hosted by [frozenfire](frozenfire@thefrozenfire.com) ([github](https://github.com/TheFrozenFire)) on Dreamhost, redirected to phpmentoring.github.com
+* (mail,calendar,etc).phpmentoring.org - Hosted by [frozenfire](frozenfire@thefrozenfire.com) ([github](https://github.com/TheFrozenFire)) on Google Apps for Domains.
+* info@phpmentoring.org - Hosted on Google Apps for Domains Mail.
