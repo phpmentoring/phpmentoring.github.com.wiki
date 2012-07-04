@@ -1,5 +1,6 @@
 # Mentors and Apprentices
-If you are interested in mentoring or being mentored, please leave your github and irc handles and what skills you currently wish to teach or learn.
+If you are interested in mentoring or being mentored, please add your name to the respective list below, including a short description of your goals in being a mentor or apprentice.  
+If your email address is not available via your GitHub profile, please leave it here, or make yourself available in the [IRC channel](http://webchat.freenode.net/?channels=phpmentoring&uio=MTE9MjI2dd).
 
 Format:  
 `* <name> (<username>, [github](https://github.com/<github-username>)) - <short description of your goal>`
