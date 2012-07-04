@@ -12,4 +12,4 @@ Format:
 * Davi Moreira (davimoreira, [github](https://github.com/DaviMMoreira)) - looking for a mentor to learn more about good practices, improve and develop my skills as a professional.
 
 ## Currently Paired
-mgdm (mentor) / jcrawford (apprentice) - php extension / internals
+* mgdm (mentor) / jcrawford (apprentice) - php extension / internals
