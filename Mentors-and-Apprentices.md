@@ -5,6 +5,7 @@ If you are interested in mentoring or being mentored, please leave your github a
 jcrawford - accepting beginner / intermediate php developers who wish to advance skills further.
 
 # Currently Accepting Mentors
+davimoreira - looking for a mentor to learn more about good practices, improve and develop my skills as a professional.
 
 # Currently Paired
 mgdm / jcrawford - php extension / internals
