@@ -13,6 +13,8 @@ Format:
 * Brandon Wamboldt (rogue_coder, [github](https://github.com/brandonwamboldt)) - Accepting complete beginner or intermediate PHP developers
 
 ## Currently Accepting Mentors
+* Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
+
 * Alex Brola (skewedlife, [github](https://github.com/skewedlife)) - Looking for a mentor to assign relevant tasks and guide me through said tasks to a level that's proficient to freelance. It should be noted that I already know some PHP and SQL from being previously tutored by a senior developer. I've freelanced as a developer leveraging EE/WP/Magento, I'm solid with CSS, XHTML, HTML5, and PS, and I primarily work as an IM and SEM (however it won't interfere with my dedication to being a PHP student). I'm prepared to take this very seriously and I hope to be an asset to my mentor in return.
 
 * Davi Moreira (davimoreira, [github](https://github.com/DaviMMoreira)) - looking for a mentor to learn more about good practices, improve and develop my skills as a professional.
