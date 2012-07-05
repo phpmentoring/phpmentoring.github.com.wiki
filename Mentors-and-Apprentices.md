@@ -61,6 +61,8 @@ Format:
 
 * Conor Doyle (conord, [github](https://github.com/conord)) - I am a self-taught intermediate developer with almost 11 years experience developing PHP sites/apps.  I'm looking for a mentor that can help me refine my knowledge to make the step to Senior Developer/Team Lead in my career.  Areas in need: MVC Patterns/Best Practices, TDD/Continuous Integration, GIT, best dev environment/tools. Bonus: help getting involved in open-source projects.
 
+* ceegu (ceegu, [github](https://github.com/ceegu) - I am a medium php developer wanting to work with a better programmer and learn from him. I'm interested in Symfony, laravel and solid oop design.
+
 ## Currently Paired
 * mgdm (mentor) / jcrawford (apprentice) - php extension / internals
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
