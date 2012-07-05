@@ -14,6 +14,8 @@ Format:
 
 * Court Ewing (epixa/Court, [github](https://github.com/epixa)) - Accepting any developers that wish to build maintainable, scalable apps in PHP
 
+* Michel Bartz (mikushi, [github](https://github.com/mikushi)) - Accepting developers from all horizons and level, on any subjects ranging from architecture of PHP application, PHP internals, scalability and much more.
+
 ## Currently Accepting Mentors
 * Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
 
