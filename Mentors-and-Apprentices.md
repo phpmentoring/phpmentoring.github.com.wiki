@@ -33,5 +33,7 @@ Format:
 
 * Josh Miller (joshmiller, [github](https://github.com/joshmiller)) - I am an intermediate PHP developer that understands the basics of MVC development. I want to advance my knowledge of OOP and learn how to build testable applications. I'm currently learning Laravel and have started to look into VIM as an editor (currently use Aptana, and sometimes Sublime Text 2).
 
+* Paul Court (gargoyle, [github](https://github.com/gargoyle)) - Self taught medium/advanced level PHP developer. Looking to fill some gaps in my knowledge when it comes to software architecture, testing and continuous integration.
+
 ## Currently Paired
 * mgdm (mentor) / jcrawford (apprentice) - php extension / internals
