@@ -8,6 +8,8 @@ Format:
 ## Currently Accepting an Apprentice
 * Joseph Crawford (jcrawford, [github](https://github.com/jcrawford)) - accepting beginner / intermediate php developers who wish to advance skills further
 
+* Oliver Lorton (olorton, [github](https://github.com/olorton)) - Accepting complete beginner or someone who is struggling to get started.
+
 ## Currently Accepting Mentors
 * Alex Brola (skewedlife, [github](https://github.com/skewedlife)) - Looking for a mentor to assign relevant tasks and guide me through said tasks to a level that's proficient to freelance. It should be noted that I already know some PHP and SQL from being previously tutored by a senior developer. I've freelanced as a developer leveraging EE/WP/Magento, I'm solid with CSS, XHTML, HTML5, and PS, and I primarily work as an IM and SEM (however it won't interfere with my dedication to being a PHP student). I'm prepared to take this very seriously and I hope to be an asset to my mentor in return.
 
