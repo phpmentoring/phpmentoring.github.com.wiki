@@ -13,5 +13,7 @@ Format:
 
 * Hari K T (harikt, [github](https://github.com/harikt)) - I am looking to become a Professional Speaker within 2 years ( from now, ie 5th June 2012 ) and learn the best practices in Software Development. For the goal I love to get feedbacks for the code I am contributing to open-source. I appreciate any sort of feedback. So don't worry to shout at me :-).
 
+* Leonard Kiyoshi Bogdonoff (LKBGIFT, [github](https://github.com/lkbgift)) - $_status: I have been personally learning php development through CMS web development. Mainly, my exposure to WordPress theme development has given me a practical outlet for using what I've learned. $_goal: Be able to freelance as a web developer on large scale database heavy websites. Learn the ins and outs of utilizing PHP's database relationship. Finally, learn how to make secure, efficient, mash-ups using open-source/web app APIs.
+
 ## Currently Paired
 * mgdm (mentor) / jcrawford (apprentice) - php extension / internals
