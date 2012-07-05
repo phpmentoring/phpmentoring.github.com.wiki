@@ -31,7 +31,7 @@ Format:
 
 * Brandon Wamboldt (rogue_coder, [github](https://github.com/brandonwamboldt)) - I am a senior/advanced level PHP developer looking for somebody to help me improve my software architecture skills when it comes to designing and developing PHP applications, and fill gaps in my knowledge.
 
-* Josh Miller (joshmiller, [github](https://github.com/joshmiller)) - I am an intermediate PHP developer that understands the basics of MVC development. I want to advance my knowledge of OOP and learn how to build testable applications. I'm currently learning Laravel and have started to look into VIM as an editor (currently use Aptana, and sometimes Sublime Text 2).
+* Josh Miller (dprvig, [github](https://github.com/dprvig)) - I am an intermediate PHP developer that understands the basics of MVC development. I want to advance my knowledge of OOP and learn how to build testable applications. I'm currently learning Laravel and have started to look into VIM as an editor (currently use Aptana, and sometimes Sublime Text 2).
 
 * Paul Court (gargoyle, [github](https://github.com/gargoyle)) - Self taught medium/advanced level PHP developer. Looking to fill some gaps in my knowledge when it comes to software architecture, testing and continuous integration.
 
