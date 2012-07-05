@@ -41,5 +41,7 @@ Format:
 
 * Kim (Tocacar, [github](https://github.com/Tocacar) - Self taught PHP, JS, MySQL and Filemaker developer. My background is non-technical (admin). I drifted into my current role by making databases to automate admin tasks.  In-house developer, working alone. I have pushed myself as far as I can alone and need help progressing to the next level.  Keen to sharpen my problem solving skills and learn more advanced concepts and the right times to use them (best practice, etc). Framework/ library experience includes symfony 1.4 and 2 and the Yahoo! User Interface Library.  Just starting to learn ZF2.  I would like code reviews with constructive critical feedback and the opportunity to ask questions now and then.
 
+* Dylan (mwuhahaha, [github](https://github.com/mwuhahaha)) - I'm a totally self taught guy that has reached (what I think is...) an intermediate level.  Currently, I am trying to move to specialize in Drupal and would love a Drupal mentor.  I am also hoping to find someone to help me fully understand OOP.  Thanks!
+
 ## Currently Paired
 * mgdm (mentor) / jcrawford (apprentice) - php extension / internals
