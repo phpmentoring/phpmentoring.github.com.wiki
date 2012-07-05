@@ -25,7 +25,7 @@ Format:
 
 * Alex Brola (skewedlife, [github](https://github.com/skewedlife)) - Looking for a mentor to assign relevant tasks and guide me through said tasks to a level that's proficient to freelance. It should be noted that I already know some PHP and SQL from being previously tutored by a senior developer. I've freelanced as a developer leveraging EE/WP/Magento, I'm solid with CSS, XHTML, HTML5, and PS, and I primarily work as an IM and SEM (however it won't interfere with my dedication to being a PHP student). I'm prepared to take this very seriously and I hope to be an asset to my mentor in return.
 
-* Davi Moreira (davimoreira, [github](https://github.com/DaviMMoreira)) - looking for a mentor to learn more about good practices, improve and develop my skills as a professional.
+* Davi Moreira (davimoreira, [github](https://github.com/DaviMMoreira)) - I'm looking not only for a mentor but mainly for a professional partner with whom I can learn and share knowledge from now on. I have 8 months of experience with PHP 5.3.8 and MySQL 5.5.16, but I've worked with other languages (​​for desktop), and today I feel the need to have a focused direction to software quality, OOP, best practices and professional growth. 
 
 * Hari K T (harikt, [github](https://github.com/harikt)) - I am looking to become a Professional Speaker within 2 years ( from now, ie 5th June 2012 ) and learn the best practices in Software Development. For the goal I love to get feedbacks for the code I am contributing to open-source. I appreciate any sort of feedback. So don't worry to shout at me :-).
 
