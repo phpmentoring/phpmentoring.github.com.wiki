@@ -30,6 +30,8 @@ Format:
 
 * Harry Walter (haswalt/versionable, [github](https://github.com/haswalt)) - Accepting those interested in both learning from scrath PHP and those looking to improve their PHP knowledge. I specialize in high performance and scalable applications, test driven development and general PHP community help.I am also to mentor those looking to get into the PHP community and work world that need either a boost of tips for applying themselves to finding the right aspect of PHP for them.
 
+* Jeff Carouth (jcarouth, [github](https://github.com/jcarouth)) - Accepting developers of all levels looking for guidance in PHP, OOP, design patterns, web application architecture, git, JavaScript, Zend Framework, MySQL or SQL, conference speaking, and related topics. 
+
 ## Currently Accepting Mentors
 * Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
 
