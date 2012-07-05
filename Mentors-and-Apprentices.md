@@ -15,7 +15,7 @@ Format:
 
 * Leonard Kiyoshi Bogdonoff (LKBGIFT, [github](https://github.com/lkbgift)) - $_status: I have been personally learning php development through CMS web development. Mainly, my exposure to WordPress theme development has given me a practical outlet for using what I've learned. $_goal: Be able to freelance as a web developer on large scale database heavy websites. Learn the ins and outs of utilizing PHP's database relationship. Finally, learn how to make secure, efficient, mash-ups using open-source/web app APIs.
 
-* Oliver Lorton (olorton, [github](https://github.com/olorton) - I am a freelance website designer and developer and have several years experience of using PHP. I am looking to improve best practice techniques and my OOP knowledge by learning how to implement OOP Patterns properly. I am also very inexperienced with git and ide programming, and would really like to ask someone a ton of questions about those topics and general workflow.
+* Oliver Lorton (olorton, [github](https://github.com/olorton)) - I am a freelance website designer and developer and have several years experience of using PHP. I am looking to improve best practice techniques and my OOP knowledge by learning how to implement OOP Patterns properly. I am also very inexperienced with git and ide programming, and would really like to ask someone a ton of questions about those topics and general workflow.
 
 ## Currently Paired
 * mgdm (mentor) / jcrawford (apprentice) - php extension / internals
