@@ -61,3 +61,4 @@ Format:
 
 ## Currently Paired
 * mgdm (mentor) / jcrawford (apprentice) - php extension / internals
+* enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
