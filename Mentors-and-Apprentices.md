@@ -68,5 +68,4 @@ Format:
 * ceegu (ceegu, [github](https://github.com/ceegu) - I am a medium php developer wanting to work with a better programmer and learn from him. I'm interested in Symfony, laravel and solid oop design.
 
 ## Currently Paired
-* mgdm (mentor) / jcrawford (apprentice) - php extension / internals
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
