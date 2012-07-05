@@ -35,5 +35,7 @@ Format:
 
 * Paul Court (gargoyle, [github](https://github.com/gargoyle)) - Self taught medium/advanced level PHP developer. Looking to fill some gaps in my knowledge when it comes to software architecture, testing and continuous integration.
 
+* Tim Pearson (BigHeadCreations, [github](https://github.com/BigHeadCreations)) - Self taught beginner PHP developer. I have been self learning for about 8 months using books and the internet for resources.  For the past 2 months I've had the opportunity to work with a friend who is an experienced developer on a project using CakePHP.  I thought jumping in head first to using OOP and a MVC framework would be a disaster, but the opportunity to work on a live project with another developer has helped me advance a bunch!  I'm hoping that getting paired with a mentor can do the same.  Also if the mentor uses CakePHP as well I think that would be a plus.  I am very committed to learning and have the time (I'm unemployed!) Thanks!
+
 ## Currently Paired
 * mgdm (mentor) / jcrawford (apprentice) - php extension / internals
