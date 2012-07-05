@@ -28,6 +28,8 @@ Format:
 
 * Matthew Turland (elazar, [github](https://github.com/elazar)) - Accepting developers of any level interested in PHP, Zend Framework, JavaScript, OOP, design patterns, testing, web scraping, web services, git, speaking at conferences, and other assorted development-related topics.
 
+* Harry Walter (haswalt/versionable, [github](https://github.com/haswalt)) - Accepting those interested in both learning from scrath PHP and those looking to improve their PHP knowledge. I specialize in high performance and scalable applications, test driven development and general PHP community help.I am also to mentor those looking to get into the PHP community and work world that need either a boost of tips for applying themselves to finding the right aspect of PHP for them.
+
 ## Currently Accepting Mentors
 * Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
 
