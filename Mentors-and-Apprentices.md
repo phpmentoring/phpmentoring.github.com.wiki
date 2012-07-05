@@ -69,5 +69,7 @@ Format:
 
 * ceegu (ceegu, [github](https://github.com/ceegu) - I am a medium php developer wanting to work with a better programmer and learn from him. I'm interested in Symfony, laravel and solid oop design.
 
+* Cathal (DengKehe, [github](https://github.com/DengKehe) - Student looking to improve his PHP and general coding skills and knowledge.I'd see myself as more of a beginner but I have some experience from college. I have an interest in security and how PHP development is done in the real world. From a mentor I'd hope to learn about frameworks, how far PHP can be pushed and it's potential. It'd be nice to have someone I could ask little questions to as well>
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
