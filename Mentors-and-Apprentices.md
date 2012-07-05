@@ -43,5 +43,7 @@ Format:
 
 * Dylan (mwuhahaha, [github](https://github.com/mwuhahaha)) - I'm a totally self taught guy that has reached (what I think is...) an intermediate level.  Currently, I am trying to move to specialize in Drupal and would love a Drupal mentor.  I am also hoping to find someone to help me fully understand OOP.  Thanks!
 
+* Karna Jani (karnajani, [github](https://github.com/karnajani)) - I learned about php while messing around with customizing wordpress. After enough fiddling about, I'd taught myself enough to get an entry level position as a developer. Through my job, I've discovered CI and other frameworks. It's really cool to have frameworks doing a lot of the heavy lifting for me, but I'd like a mentor to help me understand the guts of a framework, and how to go about building upon them.
+
 ## Currently Paired
 * mgdm (mentor) / jcrawford (apprentice) - php extension / internals
