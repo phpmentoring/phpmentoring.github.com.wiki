@@ -26,6 +26,8 @@ Format:
 
 * Dan Morgan (digdan, [github](https://github.com/digdan)) - Accepting anyone interested, from beginner, to learning frameworks, OOP, or general questions about freelancing.
 
+* Matthew Turland (elazar, [github](https://github.com/elazar)) - Accepting developers of any level interested in PHP, Zend Framework, JavaScript, OOP, design patterns, testing, web scraping, web services, git, speaking at conferences, and other assorted development-related topics.
+
 ## Currently Accepting Mentors
 * Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
 
