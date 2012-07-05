@@ -39,5 +39,7 @@ Format:
 
 * Tim Pearson (BigHeadCreations, [github](https://github.com/BigHeadCreations)) - Self taught beginner PHP developer. I have been self learning for about 8 months using books and the internet for resources.  For the past 2 months I've had the opportunity to work with a friend who is an experienced developer on a project using CakePHP.  I thought jumping in head first to using OOP and a MVC framework would be a disaster, but the opportunity to work on a live project with another developer has helped me advance a bunch!  I'm hoping that getting paired with a mentor can do the same.  Also if the mentor uses CakePHP as well I think that would be a plus.  I am very committed to learning and have the time (I'm unemployed!) Thanks!
 
+* Kim (Tocacar, [github](https://github.com/Tocacar) - Self taught PHP, JS, MySQL and Filemaker developer. My background is non-technical (admin). I drifted into my current role by making databases to automate admin tasks.  In-house developer, working alone. I have pushed myself as far as I can alone and need help progressing to the next level.  Keen to sharpen my problem solving skills and learn more advanced concepts and the right times to use them (best practice, etc). Framework/ library experience includes symfony 1.4 and 2 and the Yahoo! User Interface Library.  Just starting to learn ZF2.  I would like code reviews with constructive critical feedback and the opportunity to ask questions now and then.
+
 ## Currently Paired
 * mgdm (mentor) / jcrawford (apprentice) - php extension / internals
