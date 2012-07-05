@@ -11,5 +11,7 @@ Format:
 ## Currently Accepting Mentors
 * Davi Moreira (davimoreira, [github](https://github.com/DaviMMoreira)) - looking for a mentor to learn more about good practices, improve and develop my skills as a professional.
 
+* Hari K T (harikt, [github](https://github.com/harikt)) - I am looking to become a Professional Speaker within 2 years ( from now, ie 5th June 2012 ) and learn the best practices in Software Development. For the goal I love to get feedbacks for the code I am contributing to open-source. I appreciate any sort of feedback. So don't worry to shout at me :-).
+
 ## Currently Paired
 * mgdm (mentor) / jcrawford (apprentice) - php extension / internals
