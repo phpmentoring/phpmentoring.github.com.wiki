@@ -10,6 +10,8 @@ Format:
 
 * Oliver Lorton (olorton, [github](https://github.com/olorton)) - Accepting complete beginner or someone who is struggling to get started.
 
+* Brandon Wamboldt (rogue_coder, [github](https://github.com/brandonwamboldt)) - Accepting complete beginner or someone who is struggler to get started.
+
 ## Currently Accepting Mentors
 * Alex Brola (skewedlife, [github](https://github.com/skewedlife)) - Looking for a mentor to assign relevant tasks and guide me through said tasks to a level that's proficient to freelance. It should be noted that I already know some PHP and SQL from being previously tutored by a senior developer. I've freelanced as a developer leveraging EE/WP/Magento, I'm solid with CSS, XHTML, HTML5, and PS, and I primarily work as an IM and SEM (however it won't interfere with my dedication to being a PHP student). I'm prepared to take this very seriously and I hope to be an asset to my mentor in return.
 
@@ -20,6 +22,8 @@ Format:
 * Leonard Kiyoshi Bogdonoff (LKBGIFT, [github](https://github.com/lkbgift)) - $_status: I have been personally learning php development through CMS web development. Mainly, my exposure to WordPress theme development has given me a practical outlet for using what I've learned. $_goal: Be able to freelance as a web developer on large scale database heavy websites. Learn the ins and outs of utilizing PHP's database relationship. Finally, learn how to make secure, efficient, mash-ups using open-source/web app APIs.
 
 * Oliver Lorton (olorton, [github](https://github.com/olorton)) - I am a freelance website designer and developer and have several years experience of using PHP. I am looking to improve best practice techniques and my OOP knowledge by learning how to implement OOP Patterns properly. I am also very inexperienced with git and ide programming, and would really like to ask someone a ton of questions about those topics and general workflow.
+
+* Brandon Wamboldt (rogue_coder, [github](https://github.com/brandonwamboldt)) - I am a senior/advanced level PHP developer looking for somebody to help me improve my software architecture skills when it comes to designing and developing PHP applications, and fill gaps in my knowledge.
 
 ## Currently Paired
 * mgdm (mentor) / jcrawford (apprentice) - php extension / internals
