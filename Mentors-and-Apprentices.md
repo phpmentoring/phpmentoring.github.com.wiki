@@ -32,6 +32,8 @@ Format:
 
 * Jeff Carouth (jcarouth, [github](https://github.com/jcarouth)) - Accepting developers of all levels looking for guidance in PHP, OOP, design patterns, web application architecture, git, JavaScript, Zend Framework, MySQL or SQL, conference speaking, and related topics. 
 
+* Carl Sutton (dogmatic69, [github](https://github.com/dogmatic69)) - Accepting developers of any level interested in PHP, OOP, design patterns, testing, CI, git, MySQL, jQuery, especially CakePHP related.
+
 ## Currently Accepting Mentors
 * Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
 
