@@ -57,5 +57,7 @@ Format:
 
 * Christopher Martin (bl00dyg33k, [github](https://github.com/bl00dyg33k)) - Beginner. I have multiple ideas for projects that will eventually find their way to github that require PHP, MySQL, and possibly JS. Self-learning HTML and CSS as well. I'm eager to learn but sometimes it takes time for me to understand certain concepts.
 
+* Diego Oliveira (diegoholiveira, [github](https://github.com/diegoholiveira)) - I'm working with PHP for the last years and I'm looking a mentor to help me improve my skills in software architecture, tests and any stuff that you has to teach me :)
+
 ## Currently Paired
 * mgdm (mentor) / jcrawford (apprentice) - php extension / internals
