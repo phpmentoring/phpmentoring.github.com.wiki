@@ -6,7 +6,7 @@ Format:
 `* <name> (<username>, [github](https://github.com/<github-username>)) - <short description of your goal>`
 
 ## Currently Accepting an Apprentice
-* Joseph Crawford (jcrawford, [github](https://github.com/jcrawford)) - accepting beginner / intermediate php developers who wish to advance skills further
+* Joseph Crawford (jcrawford, [github](https://github.com/jcrawford)) - accepting beginner / intermediate php developers who wish to advance skills further.  Can teach basic to advanced PHP but will also venture down OOP and Design Patterns when the apprentice is ready for that.
 
 * Oliver Lorton (olorton, [github](https://github.com/olorton)) - Accepting complete beginner or someone who is struggling to get started.
 
