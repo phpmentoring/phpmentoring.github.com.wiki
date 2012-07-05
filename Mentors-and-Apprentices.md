@@ -22,6 +22,8 @@ Format:
 
 * Jake Smith (jakefolio, [github](https://github.com/jakefolio)) - Accepting developers of any level interested in PHP, Ruby/Rails for PHP Developers, HTML5/CSS3 and javascript.
 
+* Daniel Cousineau (dcousineau, [github](https://github.com/dcousineau)) - Accepting developers of beginning to intermediate level in PHP, JavaScript for PHP developers, speaking, etc.
+
 ## Currently Accepting Mentors
 * Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
 
