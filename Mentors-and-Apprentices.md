@@ -51,5 +51,7 @@ Format:
 
 * Mark Hanson (mhanson01, [github](https://github.com/mhanson01)) - I'm self taught and would consider myself an intermediate.  I grasp a lot of concepts, but sometimes fail to implement them into my projects so I lack experience with some advanced topics.  I am a one person web development team so it's easy to just do what works for me.  I'm looking to continue to learn (and then implement) use of OOP, git/version control, CodeIgniter to expand my horizons.
 
+* Christopher Martin (bl00dyg33k, [github](https://github.com/bl00dyg33k)) - Beginner. I have multiple ideas for projects that will eventually find their way to github that require PHP, MySQL, and possibly JS. Self-learning HTML and CSS as well. I'm eager to learn but sometimes it takes time for me to understand certain concepts.
+
 ## Currently Paired
 * mgdm (mentor) / jcrawford (apprentice) - php extension / internals
