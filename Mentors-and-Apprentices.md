@@ -47,5 +47,7 @@ Format:
 
 * Karna Jani (karnajani, [github](https://github.com/karnajani)) - I learned about php while messing around with customizing wordpress. After enough fiddling about, I'd taught myself enough to get an entry level position as a developer. Through my job, I've discovered CI and other frameworks. It's really cool to have frameworks doing a lot of the heavy lifting for me, but I'd like a mentor to help me understand the guts of a framework, and how to go about building upon them.
 
+* Nate Nolting (withremote, [github](https://github.com/withremote)) - I'm a designer turned self taught web developer looking to learn from someone who is not a designer turned self taught web developer. I've been working with CodeIgniter a lot lately and would like to learn from someone that can perhaps stear me in the right direction on web app programming and  design.
+
 ## Currently Paired
 * mgdm (mentor) / jcrawford (apprentice) - php extension / internals
