@@ -36,6 +36,8 @@ Format:
 
 * Shawn Biddle (shawncplus, [github](https://github.com/shawncplus)) - Accepting developers of any level: PHP, JS, nodejs, git, Vim, public speaking, open source. If it's on my github page I'm willing to teach it.
 
+* Marcus Recck (recck, [github](https://github.com/recck)) - Accepting new developers looking to learn the basics of PHP, little-experienced developers wanting to practice better methods of problem solving, and developers looking to combine PHP and jQuery into their projects.
+
 ## Currently Accepting Mentors
 * Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
 
