@@ -77,5 +77,7 @@ Format:
 
 * Luis Cordova (cordoval, [github](http://github.com/cordoval) - I am developer with hardware background trying to improve PHP OOP skills in developing scalable apps. I would like to be matched to Court Ewig :D
 
+* Nichlas Torgersen (nichitatu, [github](https://github.com/nichiatu)) - Self-taught (currently dancing through 'Objects, Patterns and Practice') PHP/partly Java developer, with around 2 years experience under my belt and a few minor projects. Looking mainly to improve my skills in PHP but also other fields of programming. I currently want to build up confidence in the world of PHP, which is why I applied for this project. I haven't been too active within OOP, but that's something I wanna change, which also is a reason for why I bought Objects, Patterns and Practice (by Matt Zandstra, by the way).
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
