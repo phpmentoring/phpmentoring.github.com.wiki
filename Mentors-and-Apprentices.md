@@ -93,4 +93,4 @@ Format:
 
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
-* lineke (mentor) / Tocacar (apprentice) - all related to php and surrounding tools
+* lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
