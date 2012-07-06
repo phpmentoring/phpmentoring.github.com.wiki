@@ -107,3 +107,4 @@ Format:
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
 * epixa/Court (mentor) / cordoval (apprentice) - php OOP and up
+* auroraeosrose (mentor - senior) / mgdm (apprentice - senior) - internals, extensions
