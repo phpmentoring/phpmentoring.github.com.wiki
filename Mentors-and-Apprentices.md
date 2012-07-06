@@ -52,6 +52,8 @@ Format:
 
 * U-Zyn Chua (uzyn, [github](https://github.com/uzyn)) - Accepting complete beginner or intermediate PHP developers, especially in CakePHP. 
 
+* Matt Frost (mfrost503, [github](https://github.com/mfrost503)) - Accepting beginner or intermediate developers in the areas of PHP, OOP, MySQL, Javascript.
+
 ## Currently Accepting Mentors
 * Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
 
