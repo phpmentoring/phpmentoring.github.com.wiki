@@ -83,5 +83,7 @@ Format:
 
 * Nichlas Torgersen (nichitatu, [github](https://github.com/nichiatu)) - Self-taught (currently dancing through 'Objects, Patterns and Practice') PHP/partly Java developer, with around 2 years experience under my belt and a few minor projects. Looking mainly to improve my skills in PHP but also other fields of programming. I currently want to build up confidence in the world of PHP, which is why I applied for this project. I haven't been too active within OOP, but that's something I wanna change, which also is a reason for why I bought Objects, Patterns and Practice (by Matt Zandstra, by the way).
 
+* Michael Indyk (mindyk [github](https://github.com/mindyk) - I have some experience but i am having a hard time using the right tools / pattern in the right situations. I know "stuff" but it overwhelms me. Some git guidence would be nice as i only know svn. Also getting alwas stuck in my "sideprojects" wihout finishing them )- : 
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
