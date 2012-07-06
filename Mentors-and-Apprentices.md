@@ -34,6 +34,8 @@ Format:
 
 * Carl Sutton (dogmatic69, [github](https://github.com/dogmatic69)) - Accepting developers of any level interested in PHP, OOP, design patterns, testing, CI, git, MySQL, jQuery, especially CakePHP related.
 
+* Shawn Biddle (shawncplus, [github](https://github.com/shawncplus)) - Accepting developers of any level: PHP, JS, nodejs, git, Vim, public speaking, open source. If it's on my github page I'm willing to teach it.
+
 ## Currently Accepting Mentors
 * Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
 
