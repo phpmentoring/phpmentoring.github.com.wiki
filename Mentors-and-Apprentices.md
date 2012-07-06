@@ -50,6 +50,8 @@ Format:
 
 * Justin Carmony (carmony, [github](https://github.com/justincarmony)) - Accepting beginner or intermediate developers on all general aspects of web development with PHP & related tools. Is also open to mentoring more senior developers in Redis and MySQL Profiling & Query Optimization.
 
+* U-Zyn Chua (uzyn, [github](https://github.com/uzyn)) - Accepting complete beginner or intermediate PHP developers, especially in CakePHP. 
+
 ## Currently Accepting Mentors
 * Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
 
