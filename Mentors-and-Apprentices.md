@@ -56,6 +56,8 @@ Format:
 
 * Davey Shafik (Davey, [github](https://github.com/dshafik)) - Accepting all level developers in all areas of userland PHP and related technologies (Javascript, jquery, MySQL, Gearmand, memcached, etc). Also willing to help with writing articles, podcasts etc. Intermediate+ would likely benefit most. Willing to accept multiple apprentices at differing skill levels (and will expect them to mentor each other with my assistance).
 
+* Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) - Accepting beginner / intermediate PHP developers. I mostly do back end development. I can help with PHP, OOP, MySQL, beginning with unit testing and best practices.
+
 ## Currently Accepting Mentors
 * Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
 
@@ -109,6 +111,8 @@ Format:
 * Quintin Smith (q45, [github] (https://github.com/q45) -  Im currently working on projects with php but would love to be involved with someone that can give me great advice. I wanna know and learn as much as I can from people with experience. I do know web development I just want to become more advanced and push myself with some help.
 
 * Tristan Bailey (tristanbailey, [github](https://github.com/tristanbailey)) - I have been developing websites for 13 years, and found php maybe 8 years ago for building internal tools an an ASP site I was designing. Self taught coding (PHP, MySQL, [CI, EE, WP, Magento], DevOps, Git, Scrum) and now live mostly in Vim and terminal to maintain and monitor large content travel and eCommerce sites. I specialise in strategy and binding old platforms to new ones and gutting old parts. So I rarely do new builds but re build live systems, so i want to know how to Unit Test existing code and be a better programmer with patterns etc. (happy to teach others about analytics, content strategy, coding etc)
+
+* Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) I would like help to advanced my career further. I'm looking to move into a tech lead position and would love some mentoring in that direction. Some help on best practices, and maybe someone who can help me with public speaking. 
 
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
