@@ -44,6 +44,8 @@ Format:
 
 * Lineke Kerckhoffs-Willems (lineke, [github](https://github.com/lineke)) - With over 9 years of experience with PHP and some experience with teaching I would love to get involved and teach the things I know like PHP in general, OOP, Design Patterns, Quality Assurance, MySQL, etc.
 
+* Ben Chapman (BenChapman, [github](https://github.com/BenChapman)) - Accepting beginner/intermediate developers. Have experience writing web apps and designing web apps for scaling.
+
 ## Currently Accepting Mentors
 * Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
 
