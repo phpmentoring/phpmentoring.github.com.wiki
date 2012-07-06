@@ -106,7 +106,7 @@ Format:
 * Peter Meth (mrpmeth, [github](https://github.com/pmeth)) - Would love to pair with senior PHP developers to learn more about building scalable apps and application architecture.  Other specific topics I'd like to learn include Symfony, Vagrant, Puppet, Testing, Backbone.js, APIs, and probably a few other things.
 
 * Sean Prunka (<sprunka>, [github](https://github.com/sprunka)) - I've been using PHP for 13+ years and I know my way around all the basics, but I've never really been in a good work environment or classroom environment for learning the real fundamentals of best practices or when to use design patterns or what anti-patterns to avoid. I've never done any real testing beyond firing up the browser and throwing a few echos around. Is there anyone will to teach this old dog some new tricks?
-
+* Quintin Smith (qfsmith1, [github] (https://github.com/qfsmith1) -  Im currently working on projects with php but would love to be involved with someone that can give me great advice. I wanna know everything php and do know my way around things but just want to become more advanced.
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
