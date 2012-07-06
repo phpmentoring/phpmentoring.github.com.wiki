@@ -54,6 +54,8 @@ Format:
 
 * Matt Frost (mfrost503, [github](https://github.com/mfrost503)) - Accepting beginner or intermediate developers in the areas of PHP, OOP, MySQL, Javascript.
 
+* Davey Shafik (Davey, [github](https://github.com/dshafik)) - Accepting all level developers in all areas of userland PHP and related technologies (Javascript, jquery, MySQL, Gearmand, memcached, etc). Also willing to help with writing articles, podcasts etc. Intermediate+ would likely benefit most. Willing to accept multiple apprentices at differing skill levels (and will expect them to mentor each other with my assistance).
+
 ## Currently Accepting Mentors
 * Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
 
