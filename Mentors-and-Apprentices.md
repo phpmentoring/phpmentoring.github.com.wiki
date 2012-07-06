@@ -75,5 +75,7 @@ Format:
 
 * Cathal (DengKehe, [github](https://github.com/DengKehe) - Student looking to improve his PHP and general coding skills and knowledge.I'd see myself as more of a beginner but I have some experience from college. I have an interest in security and how PHP development is done in the real world. From a mentor I'd hope to learn about frameworks, how far PHP can be pushed and it's potential. It'd be nice to have someone I could ask little questions to as well>
 
+* Luis Cordova (cordoval, [github](http://github.com/cordoval) - I am developer with hardware background trying to improve PHP OOP skills in developing scalable apps. I would like to be matched to Court Ewig :D
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
