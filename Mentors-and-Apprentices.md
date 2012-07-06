@@ -108,3 +108,4 @@ Format:
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
 * epixa/Court (mentor) / cordoval (apprentice) - php OOP and up
 * auroraeosrose (mentor - senior) / mgdm (apprentice - senior) - internals, extensions
+* auroraeosrose (mentor - senior) / pocketpc (apprentice - beginner) - git and github, html5, css, php basics, architecture, testing
