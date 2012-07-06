@@ -107,6 +107,9 @@ Format:
 
 * Sean Prunka (<sprunka>, [github](https://github.com/sprunka)) - I've been using PHP for 13+ years and I know my way around all the basics, but I've never really been in a good work environment or classroom environment for learning the real fundamentals of best practices or when to use design patterns or what anti-patterns to avoid. I've never done any real testing beyond firing up the browser and throwing a few echos around. Is there anyone will to teach this old dog some new tricks?
 * Quintin Smith (q45, [github] (https://github.com/q45) -  Im currently working on projects with php but would love to be involved with someone that can give me great advice. I wanna know and learn as much as I can from people with experience. I do know web development I just want to become more advanced and push myself with some help.
+
+* Tristan Bailey (tristanbailey, [github](https://github.com/tristanbailey)) - I have been developing websites for 13 years, and found php maybe 8 years ago for building internal tools an an ASP site I was designing. Self taught coding (PHP, MySQL, [CI, EE, WP, Magento], DevOps, Git, Scrum) and now live mostly in Vim and terminal to maintain and monitor large content travel and eCommerce sites. I specialise in strategy and binding old platforms to new ones and gutting old parts. So I rarely do new builds but re build live systems, so i want to know how to Unit Test existing code and be a better programmer with patterns etc. (happy to teach others about analytics, content strategy, coding etc)
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
