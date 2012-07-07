@@ -60,6 +60,8 @@ Format:
 
 * Pim Elshoff (pelshoff, [github](https://github.com/pelshoff)) - Accepting beginner and intermediate developers. I'm interested in teaching clean code practises and can help with programming and writing about OOP and PHP.
 
+* Tobias Sjösten (tobiassjosten, [github](https://github.com/tobiassjosten)) - Writing code is a lot of fun but it's also just a small part of software development. I would love to mentor the whole range between agile methodology, programming careers, tool set building, technical writing and of course high quality code architecture.
+
 ## Currently Accepting Mentors
 * Michael B (Michael03,[github](https://github.com/Michael03)) - Looking for a mentor to help with all aspects of php and relevant tools. I already know the basics of php and and confident with SQL but could do with help from someone experienced who can point out what im doing wrong and what I should do differently to eventually get a job as a web developer.
 
