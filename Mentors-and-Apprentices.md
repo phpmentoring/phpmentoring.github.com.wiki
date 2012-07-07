@@ -61,6 +61,8 @@ Format:
 * Pim Elshoff (pelshoff, [github](https://github.com/pelshoff)) - Accepting beginner and intermediate developers. I'm interested in teaching clean code practises and can help with programming and writing about OOP and PHP.
 
 ## Currently Accepting Mentors
+* Michael B (Michael03,[github](https://github.com/Michael03)) - Looking for a mentor to help with all aspects of php and relevant tools. I already know the basics of php and and confident with SQL but could do with help from someone experienced who can point out what im doing wrong and what I should do differently to eventually get a job as a web developer.
+
 * Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
 
 * Alex Brola (skewedlife, [github](https://github.com/skewedlife)) - Looking for a mentor to assign relevant tasks and guide me through said tasks to a level that's proficient to freelance. It should be noted that I already know some PHP and SQL from being previously tutored by a senior developer. I've freelanced as a developer leveraging EE/WP/Magento, I'm solid with CSS, XHTML, HTML5, and PS, and I primarily work as an IM and SEM (however it won't interfere with my dedication to being a PHP student). I'm prepared to take this very seriously and I hope to be an asset to my mentor in return.
