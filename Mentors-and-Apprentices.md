@@ -58,6 +58,8 @@ Format:
 
 * Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) - Accepting beginner / intermediate PHP developers. I mostly do back end development. I can help with PHP, OOP, MySQL, beginning with unit testing and best practices.
 
+* Pim Elshoff (pelshoff, [github](https://github.com/pelshoff)) - Accepting beginner and intermediate developers. I'm interested in teaching clean code practises and can help with programming and writing about OOP and PHP.
+
 ## Currently Accepting Mentors
 * Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
 
