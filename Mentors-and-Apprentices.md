@@ -40,7 +40,7 @@ Format:
 
 * Michael Indyk (mindyk, [github](https://github.com/mindyk)) - Accepting new developers looking to learn the basics of PHP, also little-experienced developers who want to talk about ideas and stuff. 
 
-* Evert Pot (evrt, [github](https://github.com/evert)) - This sounds like fun and interesting; I think I may be able to provide hand regarding architecture of of large web applications with all sorts of technologies.
+* Evert Pot (evrt, [github](https://github.com/evert)) - This sounds like fun and interesting; I think I may be able to provide hand regarding architecture of large web applications with all sorts of technologies.
 
 * Lineke Kerckhoffs-Willems (lineke, [github](https://github.com/lineke)) - With over 9 years of experience with PHP and some experience with teaching I would love to get involved and teach the things I know like PHP in general, OOP, Design Patterns, Quality Assurance, MySQL, etc.
 
