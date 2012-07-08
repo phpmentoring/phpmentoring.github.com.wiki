@@ -62,6 +62,8 @@ Format:
 
 * Tobias Sjösten (tobiassjosten, [github](https://github.com/tobiassjosten)) - Writing code is a lot of fun but it's also just a small part of software development. I would love to mentor the whole range between agile methodology, programming careers, tool set building, technical writing and of course high quality code architecture.
 
+* Ben Ramsey (ramsey, [github](https://github.com/ramsey)) - Accepting developers of any level interested in PHP, OOP, API design, XML, REST, Git, development best practices, technical writing, and speaking.
+
 
 ## Currently Accepting Mentors
 * Wissem R (wissem, [github](https://github.com/wissem)) - Looking for a mentor to review some of my code, assign me some tasks and guide me to improve my coding and designing skills. I'm a recent computer science grad and I just got an entry level job as a web developer(mainly PHP). I'm constantly feeling that I'm not improving much, not writing clean code and ending up with same mistakes over and over again. I think that I should have a deeper understanding of TDD, OOP concepts and application architecture.
@@ -137,3 +139,4 @@ Format:
 * auroraeosrose (mentor - senior) / mgdm (apprentice - senior) - internals, extensions
 * auroraeosrose (mentor - senior) / pocketpc (apprentice - beginner) - git and github, html5, css, php basics, architecture, testing
 * elazar (mentor) / davimoreira (apprentice) - OOP, frameworks, best practices
+* ramsey (mentor) / jwoodcock (apprentice) - OOP, git, best practices
