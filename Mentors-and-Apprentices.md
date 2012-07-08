@@ -62,6 +62,7 @@ Format:
 
 * Tobias Sjösten (tobiassjosten, [github](https://github.com/tobiassjosten)) - Writing code is a lot of fun but it's also just a small part of software development. I would love to mentor the whole range between agile methodology, programming careers, tool set building, technical writing and of course high quality code architecture.
 
+
 ## Currently Accepting Mentors
 * Michael B (Michael03,[github](https://github.com/Michael03)) - Looking for a mentor to help with all aspects of php and relevant tools. I already know the basics of php and and confident with SQL but could do with help from someone experienced who can point out what im doing wrong and what I should do differently to eventually get a job as a web developer.
 
@@ -114,6 +115,7 @@ Format:
 * Peter Meth (mrpmeth, [github](https://github.com/pmeth)) - Would love to pair with senior PHP developers to learn more about building scalable apps and application architecture.  Other specific topics I'd like to learn include Symfony, Vagrant, Puppet, Testing, Backbone.js, APIs, and probably a few other things.
 
 * Sean Prunka (<sprunka>, [github](https://github.com/sprunka)) - I've been using PHP for 13+ years and I know my way around all the basics, but I've never really been in a good work environment or classroom environment for learning the real fundamentals of best practices or when to use design patterns or what anti-patterns to avoid. I've never done any real testing beyond firing up the browser and throwing a few echos around. Is there anyone will to teach this old dog some new tricks?
+
 * Quintin Smith (q45, [github] (https://github.com/q45) -  Im currently working on projects with php but would love to be involved with someone that can give me great advice. I wanna know and learn as much as I can from people with experience. I do know web development I just want to become more advanced and push myself with some help.
 
 * Tristan Bailey (tristanbailey, [github](https://github.com/tristanbailey)) - I have been developing websites for 13 years, and found php maybe 8 years ago for building internal tools an an ASP site I was designing. Self taught coding (PHP, MySQL, [CI, EE, WP, Magento], DevOps, Git, Scrum) and now live mostly in Vim and terminal to maintain and monitor large content travel and eCommerce sites. I specialise in strategy and binding old platforms to new ones and gutting old parts. So I rarely do new builds but re build live systems, so i want to know how to Unit Test existing code and be a better programmer with patterns etc. (happy to teach others about analytics, content strategy, coding etc)
@@ -121,6 +123,9 @@ Format:
 * Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) I would like help to advanced my career further. I'm looking to move into a tech lead position and would love some mentoring in that direction. Some help on best practices, and maybe someone who can help me with public speaking. 
 
 * Matthew M. Keeler (keelerm84, [github](https://github.com/keelerm84)) - I am interested in learning about application architecture design, scalable applications, Symfony 2, and of course best practices in general.  I have a strong understanding of OOD and a solid working knowledge of design patterns.  I am looking to boost my skill set from intermediate to expert with the help of a seasoned developer.
+
+* Yitzchok (coderabbi, [github](https://github.com/coderabbi)) - I am self-taught mid-level freelance php developer whose primary clients are a pair of large legacy enterprise web applications (I also build projects in CodeIgniter, but the two enterprise applications represent 70% of my work).  Between being self-taught, working primarily alone & spending most of my time with legacy code, I operate in something of a vacuum and feel as though my growth has plateaued. While I want to maintain my current clients and continue to grow my freelance portfolio & client base, I also feel a strong drive to elevate my skillset to the next level and feel as though I would benefit greatly from outside direction.  I would be interested in a senior mentor with whom to discuss approaches to specific problems, and who would advise me regarding best practices & software architecture and assist in guiding my growth within the profession.
+
 
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
