@@ -120,6 +120,8 @@ Format:
 
 * Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) I would like help to advanced my career further. I'm looking to move into a tech lead position and would love some mentoring in that direction. Some help on best practices, and maybe someone who can help me with public speaking. 
 
+* Matthew M. Keeler (keelerm84, [github](https://github.com/keelerm84)) - I am interested in learning about application architecture design, scalable applications, Symfony 2, and of course best practices in general.  I have a strong understanding of OOD and a solid working knowledge of design patterns.  I am looking to boost my skill set from intermediate to expert with the help of a seasoned developer.
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
