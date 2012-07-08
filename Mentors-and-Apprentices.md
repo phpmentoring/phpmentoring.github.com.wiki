@@ -64,6 +64,8 @@ Format:
 
 
 ## Currently Accepting Mentors
+* Wissem R (wissem, [github](https://github.com/wissem)) - Looking for a mentor to review some of my code, assign me some tasks and guide me to improve my coding and designing skills. I'm a recent computer science grad and I just got an entry level job as a web developer(mainly PHP). I'm constantly feeling that I'm not improving much, not writing clean code and ending up with same mistakes over and over again. I think that I should have a deeper understanding of TDD, OOP concepts and application architecture.
+
 * Michael B (Michael03,[github](https://github.com/Michael03)) - Looking for a mentor to help with all aspects of php and relevant tools. I already know the basics of php and and confident with SQL but could do with help from someone experienced who can point out what im doing wrong and what I should do differently to eventually get a job as a web developer.
 
 * Karimi K (karimik, [github](https://github.com/karimik)) - Looking for mentor to guide and assign me tasks on how to use/make a framework for a basic web app (Yii, Silex, Symfony, Laravel or anything else). I have freelanced with Drupal CMS for a few years but not attempted to code something from scratch before.
