@@ -133,6 +133,7 @@ Format:
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
 * epixa/Court (mentor) / cordoval (apprentice) - php OOP and up
+* epixa/Court (mentor) / ceegu (apprentice) - Symfony2, OOP, git and project workflow
 * auroraeosrose (mentor - senior) / mgdm (apprentice - senior) - internals, extensions
 * auroraeosrose (mentor - senior) / pocketpc (apprentice - beginner) - git and github, html5, css, php basics, architecture, testing
 * elazar (mentor) / davimoreira (apprentice) - OOP, frameworks, best practices
