@@ -139,6 +139,9 @@ Format:
 
 * Brian Rogers (captbrogers, [github](https://github.com/captbrogers)) - I have done PHP for a little more than a year, but I want to really understand and nail down OO programming, especially database (MySQL/PostgreSQL) interactions.
 
+* Nick Snyder (nicks451, [github](https://github.com/nicks451)) - I am a semi-self taught intermediate PHP developer who is looking for some guidance in more advanced features of programming and PHP in general (lambdas, closures, anonymous functions, etc), other areas that I'm interested in is blogging and public speaking.
+
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
