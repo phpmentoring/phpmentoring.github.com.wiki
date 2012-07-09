@@ -10,6 +10,8 @@ Format:
 
 * Oliver Lorton (olorton, [github](https://github.com/olorton)) - Accepting complete beginner or someone who is struggling to get started.
 
+* Josh Butts (jimbojsb, [github](https://github.com/jimbojsb)) - Happy to pair up with someone who is self-taught in PHP and is ready to take their skills to the next level. I have over a decade of PHP experience and have taught several classes to beginners and intermediates.
+
 * Brandon Wamboldt (rogue_coder, [github](https://github.com/brandonwamboldt)) - Accepting complete beginner or intermediate PHP developers
 
 * Court Ewing (epixa/Court, [github](https://github.com/epixa)) - Accepting any developers that wish to build maintainable, scalable apps in PHP
