@@ -3,7 +3,7 @@ If you are interested in mentoring or being mentored, please [add your name](htt
 If your email address is not available via your GitHub profile, please leave it here, or make yourself available in the [IRC channel](http://webchat.freenode.net/?channels=phpmentoring&uio=MTE9MjI2dd).
 
 Format:  
-`* <name>(<username>, [github](https://github.com/<username>)) - <your goal>
+```* <name>(<username>, [github](https://github.com/<username>)) - <your goal>```
 
 ## Currently Accepting an Apprentice
 * Joseph Crawford (jcrawford, [github](https://github.com/jcrawford)) - accepting beginner / intermediate php developers who wish to advance skills further.  Can teach basic to advanced PHP but will also venture down OOP and Design Patterns if and when the apprentice is ready.
