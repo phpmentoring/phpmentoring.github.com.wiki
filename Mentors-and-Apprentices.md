@@ -135,6 +135,8 @@ Format:
 
 * Brandon Wamboldt (rogue_coder, [github](https://github.com/brandonwamboldt)) - I am a senior/advanced level PHP developer looking for somebody to help me improve my software architecture skills when it comes to designing and developing PHP applications, and fill gaps in my knowledge.
 
+* Brian Rogers (captbrogers, [github](https://github.com/captbrogers)) - I have done PHP for a little more than a year, but I want to really understand and nail down OO programming, especially database (MySQL/PostgreSQL) interactions.
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
