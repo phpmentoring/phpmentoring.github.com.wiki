@@ -3,7 +3,7 @@ If you are interested in mentoring or being mentored, please [add your name](htt
 If your email address is not available via your GitHub profile, please leave it here, or make yourself available in the [IRC channel](http://webchat.freenode.net/?channels=phpmentoring&uio=MTE9MjI2dd).
 
 Format:  
-`* Borko (Lojpur, [github](https://github.com/Lojpur)) - looking for a mentor to improve my PHP
+`* <name>(<username>, [github](https://github.com/<username>)) - <your goal>
 
 ## Currently Accepting an Apprentice
 * Joseph Crawford (jcrawford, [github](https://github.com/jcrawford)) - accepting beginner / intermediate php developers who wish to advance skills further.  Can teach basic to advanced PHP but will also venture down OOP and Design Patterns if and when the apprentice is ready.
@@ -128,6 +128,7 @@ Format:
 
 * Yitzchok (coderabbi, [github](https://github.com/coderabbi)) - I am self-taught mid-level freelance php developer whose primary clients are a pair of large legacy enterprise web applications (I also build projects in CodeIgniter, but the two enterprise applications represent 70% of my work).  Between being self-taught, working primarily alone & spending most of my time with legacy code, I operate in something of a vacuum and feel as though my growth has plateaued. While I want to maintain my current clients and continue to grow my freelance portfolio & client base, I also feel a strong drive to elevate my skillset to the next level and feel as though I would benefit greatly from outside direction.  I would be interested in a senior mentor with whom to discuss approaches to specific problems, and who would advise me regarding best practices & software architecture and assist in guiding my growth within the profession.
 
+* Borko (Lojpur, [github](https://github.com/Lojpur)) - Looking for a mentor to improve my PHP
 
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
