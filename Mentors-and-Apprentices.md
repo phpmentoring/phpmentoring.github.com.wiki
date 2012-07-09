@@ -68,6 +68,8 @@ Format:
 
 * Brandon Wamboldt (rogue_coder, [github](https://github.com/brandonwamboldt)) - Accepting complete beginner or intermediate PHP developers
 
+* Kathryn Reeve (BinaryKitten, [github](https://github.com/BinaryKitten)) - OOP, Doctrine 1.2 performance techniques, JavasScript, jQuery, git, Zend Framework 1, PHP lambdas & anonymous functions & other assorted intermediate level topics. 
+
 ## Currently Accepting Mentors
 * Tristan Bailey (tristanbailey, [github](https://github.com/tristanbailey)) - I have been developing websites for 13 years, and found php maybe 8 years ago for building internal tools an an ASP site I was designing. Self taught coding (PHP, MySQL, [CI, EE, WP, Magento], DevOps, Git, Scrum) and now live mostly in Vim and terminal to maintain and monitor large content travel and eCommerce sites. I specialise in strategy and binding old platforms to new ones and gutting old parts. So I rarely do new builds but re build live systems, so i want to know how to Unit Test existing code and be a better programmer with patterns etc. (happy to teach others about analytics, content strategy, coding etc)
 
