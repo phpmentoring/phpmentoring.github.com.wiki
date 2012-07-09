@@ -148,3 +148,4 @@ Format:
 * auroraeosrose (mentor - senior) / pocketpc (apprentice - beginner) - git and github, html5, css, php basics, architecture, testing
 * elazar (mentor) / davimoreira (apprentice) - OOP, frameworks, best practices
 * ramsey (mentor) / jwoodcock (apprentice) - OOP, git, best practices
+* EricHogue (mentor) / wissem (apprentice) - TDD, OOP, PHP architecture 
