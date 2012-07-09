@@ -66,6 +66,7 @@ Format:
 
 * Ben Ramsey (ramsey, [github](https://github.com/ramsey)) - Accepting developers of any level interested in PHP, OOP, API design, XML, REST, Git, development best practices, technical writing, and speaking.
 
+* Scott Mattocks (scottmattocks, [github](https://github.com/scottmattocks)) - I am looking to take on an apprentice who wants to improve their overall development skills and wants to build quality software from the ground up. It doesn't matter to me if the technology is front end, back end or anywhere in the middle. By providing guidance and feedback, I hope to improve my own interpersonal, architecture and development skills at the same time. 
 
 ## Currently Accepting Mentors
 * Wissem R (wissem, [github](https://github.com/wissem)) - Looking for a mentor to review some of my code, assign me some tasks and guide me to improve my coding and designing skills. I'm a recent computer science grad and I just got an entry level job as a web developer(mainly PHP). I'm constantly feeling that I'm not improving much, not writing clean code and ending up with same mistakes over and over again. I think that I should have a deeper understanding of TDD, OOP concepts and application architecture.
