@@ -132,6 +132,8 @@ Format:
 
 * Borko (Lojpur, [github](https://github.com/Lojpur)) - Looking for a mentor to improve my PHP
 
+* Jonathan Sundquist (jsundquist, [github](https://github.com/jsundquist)) - Intermediate php developer working with php for a few years. I'm looking to expand my knowledge past php basics.  I have previously worked with both Zend Framework 1 and CakePHP however I would like a better understanding of php development and OOP practices.  One key goal I would like to get out this other than a better understanding of OOP would be how create a test driven development project. 
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
