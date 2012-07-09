@@ -6,67 +6,67 @@ Format:
 ```* <name>(<username>, [github](https://github.com/<username>)) - <your goal>```
 
 ## Currently Accepting an Apprentice
-* Joseph Crawford (jcrawford, [github](https://github.com/jcrawford)) - accepting beginner / intermediate php developers who wish to advance skills further.  Can teach basic to advanced PHP but will also venture down OOP and Design Patterns if and when the apprentice is ready.
+* Michel Bartz (mikushi, [github](https://github.com/mikushi)) - Accepting developers from all horizons and level, on any subjects ranging from architecture of PHP application, PHP internals, scalability and much more.
 
-* Oliver Lorton (olorton, [github](https://github.com/olorton)) - Accepting complete beginner or someone who is struggling to get started.
+* Shawn Biddle (shawncplus, [github](https://github.com/shawncplus)) - Accepting developers of any level: PHP, JS, nodejs, git, Vim, public speaking, open source. If it's on my github page I'm willing to teach it.
 
 * Josh Butts (jimbojsb, [github](https://github.com/jimbojsb)) - Happy to pair up with someone who is self-taught in PHP and is ready to take their skills to the next level. I have over a decade of PHP experience and have taught several classes to beginners and intermediates.
 
-* Brandon Wamboldt (rogue_coder, [github](https://github.com/brandonwamboldt)) - Accepting complete beginner or intermediate PHP developers
+* Justin Carmony (carmony, [github](https://github.com/justincarmony)) - Accepting beginner or intermediate developers on all general aspects of web development with PHP & related tools. Is also open to mentoring more senior developers in Redis and MySQL Profiling & Query Optimization.
 
-* Court Ewing (epixa/Court, [github](https://github.com/epixa)) - Accepting any developers that wish to build maintainable, scalable apps in PHP
+* Jeff Carouth (jcarouth, [github](https://github.com/jcarouth)) - Accepting developers of all levels looking for guidance in PHP, OOP, design patterns, web application architecture, git, JavaScript, Zend Framework, MySQL or SQL, conference speaking, and related topics.
 
-* Michel Bartz (mikushi, [github](https://github.com/mikushi)) - Accepting developers from all horizons and level, on any subjects ranging from architecture of PHP application, PHP internals, scalability and much more.
+* Ben Chapman (BenChapman, [github](https://github.com/BenChapman)) - Accepting beginner/intermediate developers. Have experience writing web apps and designing web apps for scaling.
 
-* Sebastian Frohm (dasfisch, [github](https://github.com/dasfisch/) - Accepting developers of any level that are willing to learn; looking to start with PHP; or just want to talk about development strategies, scalability, front to end architecture, coding standards, or anything else said person can think of.
+* U-Zyn Chua (uzyn, [github](https://github.com/uzyn)) - Accepting complete beginner or intermediate PHP developers, especially in CakePHP.
 
 * Chris Cornutt (enygma, [github](https://github.com/enygma)) - Accepting developers on all levels, beginner to experienced, on topics about PHP or PHP+Javascript combos. Also available for mentoring on development related topics (testing, deployment, architecture, etc).
 
-* Jake Smith (jakefolio, [github](https://github.com/jakefolio)) - Accepting developers of any level interested in PHP, Ruby/Rails for PHP Developers, HTML5/CSS3 and javascript.
-
 * Daniel Cousineau (dcousineau, [github](https://github.com/dcousineau)) - Accepting developers of beginning to intermediate level in PHP, JavaScript for PHP developers, speaking, etc.
 
+* Joseph Crawford (jcrawford, [github](https://github.com/jcrawford)) - accepting beginner / intermediate php developers who wish to advance skills further.  Can teach basic to advanced PHP but will also venture down OOP and Design Patterns if and when the apprentice is ready.
+
+* Pim Elshoff (pelshoff, [github](https://github.com/pelshoff)) - Accepting beginner and intermediate developers. I'm interested in teaching clean code practises and can help with programming and writing about OOP and PHP.
+
+* Court Ewing (epixa/Court, [github](https://github.com/epixa)) - Accepting any developers that wish to build maintainable, scalable apps in PHP
+
+* Sebastian Frohm (dasfisch, [github](https://github.com/dasfisch/) - Accepting developers of any level that are willing to learn; looking to start with PHP; or just want to talk about development strategies, scalability, front to end architecture, coding standards, or anything else said person can think of.
+
+* Matt Frost (mfrost503, [github](https://github.com/mfrost503)) - Accepting beginner or intermediate developers in the areas of PHP, OOP, MySQL, Javascript.
+
+* Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) - Accepting beginner / intermediate PHP developers. I mostly do back end development. I can help with PHP, OOP, MySQL, beginning with unit testing and best practices.
+
+* Michael Indyk (mindyk, [github](https://github.com/mindyk)) - Accepting new developers looking to learn the basics of PHP, also little-experienced developers who want to talk about ideas and stuff.
+
+* Lineke Kerckhoffs-Willems (lineke, [github](https://github.com/lineke)) - With over 9 years of experience with PHP and some experience with teaching I would love to get involved and teach the things I know like PHP in general, OOP, Design Patterns, Quality Assurance, MySQL, etc.
+
+* Oliver Lorton (olorton, [github](https://github.com/olorton)) - Accepting complete beginner or someone who is struggling to get started.
+
+* Scott Mattocks (scottmattocks, [github](https://github.com/scottmattocks)) - I am looking to take on an apprentice who wants to improve their overall development skills and wants to build quality software from the ground up. It doesn't matter to me if the technology is front end, back end or anywhere in the middle. By providing guidance and feedback, I hope to improve my own interpersonal, architecture and development skills at the same time.
+
+* Peter Meth (mrpmeth, [github](https://github.com/pmeth)) - Accepting beginner or intermediate developers on topics such as PHP, OOP, MySQL, General Database concepts, HTML, CSS.
+
 * Dan Morgan (digdan, [github](https://github.com/digdan)) - Accepting anyone interested, from beginner, to learning frameworks, OOP, or general questions about freelancing.
+
+* Evert Pot (evrt, [github](https://github.com/evert)) - This sounds like fun and interesting; I think I may be able to provide hand regarding architecture of large web applications with all sorts of technologies.
+
+* Ben Ramsey (ramsey, [github](https://github.com/ramsey)) - Accepting developers of any level interested in PHP, OOP, API design, XML, REST, Git, development best practices, technical writing, and speaking.
+
+* Marcus Recck (recck, [github](https://github.com/recck)) - Accepting new developers looking to learn the basics of PHP, little-experienced developers wanting to practice better methods of problem solving, and developers looking to combine PHP and jQuery into their projects.
+
+* Davey Shafik (Davey, [github](https://github.com/dshafik)) - Accepting all level developers in all areas of userland PHP and related technologies (Javascript, jquery, MySQL, Gearmand, memcached, etc). Also willing to help with writing articles, podcasts etc. Intermediate+ would likely benefit most. Willing to accept multiple apprentices at differing skill levels (and will expect them to mentor each other with my assistance).
+
+* Tobias Sjösten (tobiassjosten, [github](https://github.com/tobiassjosten)) - Writing code is a lot of fun but it's also just a small part of software development. I would love to mentor the whole range between agile methodology, programming careers, tool set building, technical writing and of course high quality code architecture.
+
+* Jake Smith (jakefolio, [github](https://github.com/jakefolio)) - Accepting developers of any level interested in PHP, Ruby/Rails for PHP Developers, HTML5/CSS3 and javascript.
+
+* Carl Sutton (dogmatic69, [github](https://github.com/dogmatic69)) - Accepting developers of any level interested in PHP, OOP, design patterns, testing, CI, git, MySQL, jQuery, especially CakePHP related.
 
 * Matthew Turland (elazar, [github](https://github.com/elazar)) - Accepting developers of any level interested in PHP, Zend Framework, JavaScript, OOP, design patterns, testing, web scraping, web services, git, speaking at conferences, and other assorted development-related topics.
 
 * Harry Walter (haswalt/versionable, [github](https://github.com/haswalt)) - Accepting those interested in both learning from scrath PHP and those looking to improve their PHP knowledge. I specialize in high performance and scalable applications, test driven development and general PHP community help.I am also to mentor those looking to get into the PHP community and work world that need either a boost of tips for applying themselves to finding the right aspect of PHP for them.
 
-* Jeff Carouth (jcarouth, [github](https://github.com/jcarouth)) - Accepting developers of all levels looking for guidance in PHP, OOP, design patterns, web application architecture, git, JavaScript, Zend Framework, MySQL or SQL, conference speaking, and related topics. 
-
-* Carl Sutton (dogmatic69, [github](https://github.com/dogmatic69)) - Accepting developers of any level interested in PHP, OOP, design patterns, testing, CI, git, MySQL, jQuery, especially CakePHP related.
-
-* Shawn Biddle (shawncplus, [github](https://github.com/shawncplus)) - Accepting developers of any level: PHP, JS, nodejs, git, Vim, public speaking, open source. If it's on my github page I'm willing to teach it.
-
-* Marcus Recck (recck, [github](https://github.com/recck)) - Accepting new developers looking to learn the basics of PHP, little-experienced developers wanting to practice better methods of problem solving, and developers looking to combine PHP and jQuery into their projects.
-
-* Michael Indyk (mindyk, [github](https://github.com/mindyk)) - Accepting new developers looking to learn the basics of PHP, also little-experienced developers who want to talk about ideas and stuff. 
-
-* Evert Pot (evrt, [github](https://github.com/evert)) - This sounds like fun and interesting; I think I may be able to provide hand regarding architecture of large web applications with all sorts of technologies.
-
-* Lineke Kerckhoffs-Willems (lineke, [github](https://github.com/lineke)) - With over 9 years of experience with PHP and some experience with teaching I would love to get involved and teach the things I know like PHP in general, OOP, Design Patterns, Quality Assurance, MySQL, etc.
-
-* Ben Chapman (BenChapman, [github](https://github.com/BenChapman)) - Accepting beginner/intermediate developers. Have experience writing web apps and designing web apps for scaling.
-
-* Peter Meth (mrpmeth, [github](https://github.com/pmeth)) - Accepting beginner or intermediate developers on topics such as PHP, OOP, MySQL, General Database concepts, HTML, CSS.
-
-* Justin Carmony (carmony, [github](https://github.com/justincarmony)) - Accepting beginner or intermediate developers on all general aspects of web development with PHP & related tools. Is also open to mentoring more senior developers in Redis and MySQL Profiling & Query Optimization.
-
-* U-Zyn Chua (uzyn, [github](https://github.com/uzyn)) - Accepting complete beginner or intermediate PHP developers, especially in CakePHP. 
-
-* Matt Frost (mfrost503, [github](https://github.com/mfrost503)) - Accepting beginner or intermediate developers in the areas of PHP, OOP, MySQL, Javascript.
-
-* Davey Shafik (Davey, [github](https://github.com/dshafik)) - Accepting all level developers in all areas of userland PHP and related technologies (Javascript, jquery, MySQL, Gearmand, memcached, etc). Also willing to help with writing articles, podcasts etc. Intermediate+ would likely benefit most. Willing to accept multiple apprentices at differing skill levels (and will expect them to mentor each other with my assistance).
-
-* Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) - Accepting beginner / intermediate PHP developers. I mostly do back end development. I can help with PHP, OOP, MySQL, beginning with unit testing and best practices.
-
-* Pim Elshoff (pelshoff, [github](https://github.com/pelshoff)) - Accepting beginner and intermediate developers. I'm interested in teaching clean code practises and can help with programming and writing about OOP and PHP.
-
-* Tobias Sjösten (tobiassjosten, [github](https://github.com/tobiassjosten)) - Writing code is a lot of fun but it's also just a small part of software development. I would love to mentor the whole range between agile methodology, programming careers, tool set building, technical writing and of course high quality code architecture.
-
-* Ben Ramsey (ramsey, [github](https://github.com/ramsey)) - Accepting developers of any level interested in PHP, OOP, API design, XML, REST, Git, development best practices, technical writing, and speaking.
-
-* Scott Mattocks (scottmattocks, [github](https://github.com/scottmattocks)) - I am looking to take on an apprentice who wants to improve their overall development skills and wants to build quality software from the ground up. It doesn't matter to me if the technology is front end, back end or anywhere in the middle. By providing guidance and feedback, I hope to improve my own interpersonal, architecture and development skills at the same time. 
+* Brandon Wamboldt (rogue_coder, [github](https://github.com/brandonwamboldt)) - Accepting complete beginner or intermediate PHP developers
 
 ## Currently Accepting Mentors
 * Wissem R (wissem, [github](https://github.com/wissem)) - Looking for a mentor to review some of my code, assign me some tasks and guide me to improve my coding and designing skills. I'm a recent computer science grad and I just got an entry level job as a web developer(mainly PHP). I'm constantly feeling that I'm not improving much, not writing clean code and ending up with same mistakes over and over again. I think that I should have a deeper understanding of TDD, OOP concepts and application architecture.
