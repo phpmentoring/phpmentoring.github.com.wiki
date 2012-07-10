@@ -153,6 +153,8 @@ Format:
 
 * Denis Arosquipa (gildus, [github](https://github.com/Gildus)) - I have a very many time working with PHP and every day I like best so far have not found anything impossible with PHP, now I want to learn and contribute more to the community at all levels and in every project. I'm not a senior but "in the world of the blind the one eyed man is king".
 
+* Andrei Chugunov (pythagor, [github](https://github.com/pythagor)) - I'm working in IT industry more than 10 years. I am familiar with most web technologies but I've never been a professional programmer. My goal is to structure all my disparate knowledge together to be able to implement all my ideas. Now I'm closely studying PHP through Yii-framework and I would be glad to learn the best practices of architecture and coding and just good communication. I honestly warn that my English is not very good. Russian is my native language. Thanks.
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
