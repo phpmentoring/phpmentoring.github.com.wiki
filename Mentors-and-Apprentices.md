@@ -89,6 +89,8 @@ Format:
 
 * Conor Doyle (conord, [github](https://github.com/conord)) - I am a self-taught intermediate/advanced developer with 11+ years experience developing PHP sites/apps.  I'm looking for a mentor that can help me refine my knowledge to help make the transition to Senior Developer/Team Lead.  Areas in need: MVC Patterns/Best Practices, TDD/Continuous Integration, GIT, best dev environment/tools. Bonus: help getting involved in open-source projects.
 
+* Doug Grubba (douggdev, [github](https://github.com/douggdev) - I would consider myself an intermediate/advanced developer.  I have experience in the whole stack, from the server to front-end.  Been at it a while but have really improved my skills in the last year or two.  I'm looking to take next step to leader/speaker.  Interested specifically in unit testing, strengthening my OOP knowledge, and finer points of writing an API.  I am experienced in CodeIgniter and I love Laravel, but willing to learn about anything.
+
 * Mark Hanson (mhanson01, [github](https://github.com/mhanson01)) - I'm self taught and would consider myself an intermediate.  I grasp a lot of concepts, but sometimes fail to implement them into my projects so I lack experience with some advanced topics.  I am a one person web development team so it's easy to just do what works for me.  I'm looking to continue to learn (and then implement) use of OOP, git/version control, CodeIgniter to expand my horizons.
 
 * Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) I would like help to advanced my career further. I'm looking to move into a tech lead position and would love some mentoring in that direction. Some help on best practices, and maybe someone who can help me with public speaking.
