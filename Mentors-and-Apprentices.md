@@ -156,3 +156,4 @@ Format:
 * elazar (mentor) / davimoreira (apprentice) - OOP, frameworks, best practices
 * ramsey (mentor) / jwoodcock (apprentice) - OOP, git, best practices
 * EricHogue (mentor) / wissem (apprentice) - TDD, OOP, PHP architecture 
+* dogmatic69 (mentor) / BigHeadCreations (apprentice) - CakePHP, OOP
