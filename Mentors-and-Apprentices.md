@@ -143,6 +143,8 @@ Format:
 
 * Nick Snyder (nicks451, [github](https://github.com/nicks451)) - I am a semi-self taught intermediate PHP developer who is looking for some guidance in more advanced features of programming and PHP in general (lambdas, closures, anonymous functions, etc), other areas that I'm interested in is blogging and public speaking.
 
+* Patrick Schwisow (pschwisow, [github](https://github.com/PSchwisow)) - I actually studied Computer Science and am currently a Senior Software Engineer. The main things I'm looking to improve on are community building (I'm the founder/organizer of Lake / Kenosha PHP), conference speaking, and writing (blogs, articles, maybe a book someday). I'd also like to improve the breadth of my technical knowledge beyond strictly development, including server setup/administration, continuous integration, etc.
+
 
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
