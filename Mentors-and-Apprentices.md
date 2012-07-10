@@ -151,7 +151,7 @@ Format:
 
 * Rommel Castro A(rommelxcastro, [github](https://github.com/rommelxcastro)) - i have 4 years working on web development, but i been working mostly on Front-end and some PHP with Wordpress and open cart, right now i'm reading some books about patterns, oop with PHP, i want to learn about high scale website and what is the best way to work with real applications
 
-* Denis Arosquipa (gildus, [github](https://github.com/Gildus)) - I have a very many time working with PHP and every day I like best so far have not found anything impossible with PHP, now I want to learn and contribute more to the community at all levels and in every project.
+* Denis Arosquipa (gildus, [github](https://github.com/Gildus)) - I have a very many time working with PHP and every day I like best so far have not found anything impossible with PHP, now I want to learn and contribute more to the community at all levels and in every project. I'm not a senior but "in the world of the blind the one eyed man is king".
 
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
