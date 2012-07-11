@@ -121,8 +121,6 @@ Format:
 
 * Josh Miller (dprvig, [github](https://github.com/dprvig)) - I am an intermediate PHP developer that understands the basics of MVC development. I want to advance my knowledge of OOP and learn how to build testable applications. I'm currently learning Laravel and have started to look into VIM as an editor (currently use Aptana, and sometimes Sublime Text 2).
 
-* Matthew M. Keeler (keelerm84, [github](https://github.com/keelerm84)) - I am interested in learning about application architecture design, scalable applications, Symfony 2, and of course best practices in general.  I have a strong understanding of OOD and a solid working knowledge of design patterns.  I am looking to boost my skill set from intermediate to expert with the help of a seasoned developer.
-
 * Davi Moreira (davimoreira, [github](https://github.com/DaviMMoreira)) - I'm looking not only for a mentor but mainly for a professional partner with whom I can learn and share knowledge from now on. I have 8 months of experience with PHP 5.3.8 and MySQL 5.5.16, but I've worked with other languages (​​for desktop), and today I feel the need to have a focused direction to software quality, OOP, best practices and professional growth.
 
 * Dylan (mwuhahaha, [github](https://github.com/mwuhahaha)) - I'm a totally self taught guy that has reached (what I think is...) an intermediate level.  Currently, I am trying to move to specialize in Drupal and would love a Drupal mentor.  I am also hoping to find someone to help me fully understand OOP.  Thanks!
@@ -172,3 +170,4 @@ Format:
 * dogmatic69 (mentor) / BigHeadCreations (apprentice) - CakePHP, OOP
 * mfrost503 (mentor) / mindyk (apprentice) - OOP, Frameworks, best practices
 * EricHogue (mentor) / dprvig (apprentice) - TDD, OOP, CI
+* elazar (mentor) / keelerm84 (apprentice) - Architecture, web services, frameworks
