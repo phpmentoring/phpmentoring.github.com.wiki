@@ -73,6 +73,9 @@ Format:
 * Kathryn Reeve (BinaryKitten, [github](https://github.com/BinaryKitten)) - OOP, Doctrine 1.2 performance techniques, JavasScript, jQuery, git, Zend Framework 1, PHP lambdas & anonymous functions & other assorted intermediate level topics. 
 
 ## Currently Accepting Mentors
+
+* Antonis Farangitakis (afarazit, [github] (https://github.com/afarazit)) - Self-taught PHP programmer mostly interested in learning more about OOP, design patterns, TDD, RESTful application architecture, Javascript (for RESTful, requesting/accepting json objects, updating only the page part that needs updating etc) and how to produce clean/modular/maintainable code.
+
 * Dhiraj Bodicherla (dhirajbodicherla, [github] (https://github.com/dhirajbodicherla)) - I have fair knowledge in developing php applications. I'm interesting in learning about scaling php applications, security and testing techniques. I'd also like to learn more about micro frameworks like slim php for REST apis.
  
 * Apti Umayev (Kapo7789, [github] (https://github.com/kapo7789)) - I'm searching for anybody to help me out with Symfony (1.x currently) and the basics of unit testing (if possible). Even small tasks/tests would be great. I do like to achieve results without hints. But my logical/style mistakes are waiting to be pointed out :/ I'm not willing to "develop sites", but to do it right and with symfony :) And yeah, I'm a newbie in Git, as have never played in team before, so making use of github would be a doublescore. Thanks in advance!
