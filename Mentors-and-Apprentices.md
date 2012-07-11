@@ -169,3 +169,4 @@ Format:
 * EricHogue (mentor) / wissem (apprentice) - TDD, OOP, PHP architecture 
 * dogmatic69 (mentor) / BigHeadCreations (apprentice) - CakePHP, OOP
 * mfrost503 (mentor) / mindyk (apprentice) - OOP, Frameworks, best practices
+* EricHogue (mentor) / dprvig (apprentice) - TDD, OOP, CI
