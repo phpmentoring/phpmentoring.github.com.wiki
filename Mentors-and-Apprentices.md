@@ -157,6 +157,8 @@ Format:
 
 * Andrei Chugunov (pythagor, [github](https://github.com/pythagor)) - I'm working in IT industry more than 10 years. I am familiar with most web technologies but I've never been a professional programmer. My goal is to structure all my disparate knowledge together to be able to implement all my ideas. Now I'm closely studying PHP through Yii-framework and I would be glad to learn the best practices of architecture and coding and just good communication. I honestly warn that my English is not very good. Russian is my native language. Thanks.
 
+* Olivier Finlay Beaton (ofbeaton, [github](https://github.com/ofbeaton)) - Self-taught php hacker that has big dreams but never seems to finish a project. I know I can get there, but I don't know how, something to do with interative dev? My github is littered with started-and-abandoned projects. I just recently decided I need to catch up to the world and learn standards, frameworks, proper practices. Symfony 2, Doctrine, tdd, phpunit, javascript. I keep biting off more than I can chew. Am based out of Ottawa, Canada. 
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
