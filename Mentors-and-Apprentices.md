@@ -173,3 +173,4 @@ Format:
 * mfrost503 (mentor) / mindyk (apprentice) - OOP, Frameworks, best practices
 * EricHogue (mentor) / dprvig (apprentice) - TDD, OOP, CI
 * elazar (mentor) / keelerm84 (apprentice) - Architecture, web services, frameworks
+* Davey (mentor) / EricHogue (apprentice) - Career, Best practices, public speaking
