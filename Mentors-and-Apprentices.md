@@ -72,6 +72,8 @@ Format:
 
 * Kathryn Reeve (BinaryKitten, [github](https://github.com/BinaryKitten)) - OOP, Doctrine 1.2 performance techniques, JavasScript, jQuery, git, Zend Framework 1, PHP lambdas & anonymous functions & other assorted intermediate level topics. 
 
+* Lee Walker (Sinless, [github](https://github.com/leewalkergm)) - Willing to assist anybody with learning basic to advanced PHP. OOP, MVC, PHP and AJAX
+
 ## Currently Accepting Mentors
 
 * Antonis Farangitakis (afarazit, [github] (https://github.com/afarazit)) - Self-taught PHP programmer mostly interested in learning more about OOP, design patterns, TDD, RESTful application architecture, Javascript (for RESTful, requesting/accepting json objects, updating only the page part that needs updating etc) and how to produce clean/modular/maintainable code.
