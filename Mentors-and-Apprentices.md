@@ -162,6 +162,8 @@ Format:
 
 * Olivier Finlay Beaton (ofbeaton, [github](https://github.com/ofbeaton)) - Self-taught php hacker that has big dreams but never seems to finish a project. I know I can get there, but I don't know how, something to do with interative dev? My github is littered with started-and-abandoned projects. I just recently decided I need to catch up to the world and learn standards, frameworks, proper practices. Symfony 2, Doctrine, tdd, phpunit, javascript. I keep biting off more than I can chew. Am based out of Ottawa, Canada. 
 
+* Rob Simpson (pertrai1,[github](https://github.com/pertrai1)) - I have a good understanding of procedural php with a desire to comprehend the OOP paradigm. My goal is to be able to take business goals and turn them into solid, well structured code. Based out of Virginia, USA.
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
