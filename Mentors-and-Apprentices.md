@@ -172,6 +172,8 @@ Format:
 
 * Rui Pedro Lima (rapzo,[github](https://github.com/rapzo)) - I've been working with php for almost 10 years, co-founded a startup almost a year ago and since then, studying techniques have been a real problem. Mainly (and probably only for the time being) use the Lithium framework, changes done in php5.3+ made me use php again as main core development language of choice. My goal is to discover and learn architecture design patterns and techniques which i recon is a major flaw when the learning process base is blog posts and todo list examples, but mostly, trying to learn techniques to be able to communicate to the non-techies about the possibilities and costs of developing and, at the same time, identify real world problems and translate them into the developer language. I work in Porto (Oporto in English, for some unknown reason), Portugal.
 
+* Tyler Rooney (trooney, [github](http://github.com/trooney)) - As the sole developer at a small ISP located on the island of Bermuda, I'm happy but isolated from other programmers. 6 years experience, mostly self-taught, and have worked with Cake, Lithium, SF2. Want to acquire more knowledge on testing practices, work-flow and deployment with Git and tools like VIM, and general programming topics  like data structures, class design, and system architecture. Front end JS development is icing on the cake :) 
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
