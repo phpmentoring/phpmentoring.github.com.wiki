@@ -170,6 +170,8 @@ Format:
 
 * Yanming Deng (cisolarix,[github](https://github.com/cisolarix)) - I'm Chinese. I majored in Physics Education in college. But I'm really interested in programming, especially in web development. I began to study PHP about two months ago. I'm able to write some basic PHP codes now, something like basic blog program. I'm looking for someone who is willing to teach a newbie like me, who wants to become more professional. My goal is to become an intermediate PHP developer within a year. BTW, the internet connection in China is censored by the Big Brother, you know. But I've got proxy server to bypass this kind of blocking. So do me a favor, I highly appreciate that...
 
+* Rui Pedro Lima (rapzo,[github](https://github.com/rapzo)) - I've been working with php for almost 10 years, co-founded a startup almost a year ago and since then, studying techniques have been a real problem. Mainly (and probably only for the time being) use the Lithium framework, changes done in php5.3+ made me use php again as main core development language of choice. My goal is to discover and learn architecture design patterns and techniques which i recon is a major flaw when the learning process base is blog posts and todo list examples, but mostly, trying to learn techniques to be able to communicate to the non-techies about the possibilities and costs of developing and, at the same time, identify real world problems and translate them into the developer language. I work in Porto (Oporto in English, for some unknown reason), Portugal.
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
