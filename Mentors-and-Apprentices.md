@@ -166,7 +166,7 @@ Format:
 
 * Rob Simpson (pertrai1,[github](https://github.com/pertrai1)) - I have a good understanding of procedural php with a desire to comprehend the OOP paradigm. My goal is to be able to take business goals and turn them into solid, well structured code. Based out of Virginia, USA.
 
-* Yanming Deng (cisolarix,[github](https://github.com/cisolarix)) - I'm Chinese. I majored in Physics Education in college. But I'm really interested in programming, especially in web development. I began to study PHP about two months ago. I'm able to write some basic PHP codes now, something like basic blog program. I'm looking for someone who is willing to teach a newbie like me, who wants to become more professional. My goal is to become an intermediate PHP developer within a year. 
+* Yanming Deng (cisolarix,[github](https://github.com/cisolarix)) - I'm Chinese. I majored in Physics Education in college. But I'm really interested in programming, especially in web development. I began to study PHP about two months ago. I'm able to write some basic PHP codes now, something like basic blog program. I'm looking for someone who is willing to teach a newbie like me, who wants to become more professional. My goal is to become an intermediate PHP developer within a year. BTW, the internet connection in China is censored by the Big Brother, you know. But I've got proxy server to bypass this kind of blocking. So do me a favor, I highly appreciate that...
 
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
