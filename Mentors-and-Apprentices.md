@@ -50,6 +50,8 @@ Format:
 
 * Dan Morgan (digdan, [github](https://github.com/digdan)) - Accepting anyone interested, from beginner, to learning frameworks, OOP, or general questions about freelancing.
 
+* Elizabeth Naramore (elizabethn, [github](https://github.com/elizabethn)) - Accepting those interested in rounding out and advancing their career through technical writing, public speaking, interpersonal communication and community involvement.  If you are ready to take your career to the next level and go beyond just being able to code, I can help you!
+
 * Evert Pot (evrt, [github](https://github.com/evert)) - This sounds like fun and interesting; I think I may be able to provide hand regarding architecture of large web applications with all sorts of technologies.
 
 * Ben Ramsey (ramsey, [github](https://github.com/ramsey)) - Accepting developers of any level interested in PHP, OOP, API design, XML, REST, Git, development best practices, technical writing, and speaking.
