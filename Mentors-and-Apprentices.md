@@ -171,7 +171,7 @@ Format:
 * Tyler Rooney (trooney, [github](http://github.com/trooney)) - As the sole developer at a small ISP located on the island of Bermuda, I'm happy but isolated from other programmers. 6 years experience, mostly self-taught, and have worked with Cake, Lithium, SF2. Want to acquire more knowledge on testing practices, work-flow and deployment with Git and tools like VIM, and general programming topics  like data structures, class design, and system architecture. Front end JS development is icing on the cake :) 
 
 * Alberto Viana (albertogviana, [github](http://github.com/albertogviana)) - I have worked with PHP since 2006. I have worked with Zend Framework, Design Patterns, Web services and Quality Assurance (Testing and Continuous Integration). 
-I'd like to improve architecture of PHP application, scalability, best practices and carrer.
+I'd like to improve architecture of PHP application, scalability, best practices and career.
 
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
