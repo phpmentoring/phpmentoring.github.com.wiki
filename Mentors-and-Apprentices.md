@@ -36,8 +36,6 @@ Format:
 
 * Matt Frost (mfrost503, [github](https://github.com/mfrost503)) - Accepting beginner or intermediate developers in the areas of PHP, OOP, MySQL, Javascript.
 
-* Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) - Accepting beginner / intermediate PHP developers. I mostly do back end development. I can help with PHP, OOP, MySQL, beginning with unit testing and best practices.
-
 * Michael Indyk (mindyk, [github](https://github.com/mindyk)) - Accepting new developers looking to learn the basics of PHP, also little-experienced developers who want to talk about ideas and stuff.
 
 * Lineke Kerckhoffs-Willems (lineke, [github](https://github.com/lineke)) - With over 9 years of experience with PHP and some experience with teaching I would love to get involved and teach the things I know like PHP in general, OOP, Design Patterns, Quality Assurance, MySQL, etc.
@@ -107,8 +105,6 @@ Format:
 * Doug Grubba (douggdev, [github](https://github.com/douggdev)) - I would consider myself an intermediate/advanced developer.  I have experience in the whole stack, from the server to front-end.  Been at it a while but have really improved my skills in the last year or two.  I'm looking to take next step to leader/speaker.  Interested specifically in unit testing, strengthening my OOP knowledge, and finer points of writing an API.  I am experienced in CodeIgniter and I love Laravel, but willing to learn about anything.
 
 * Mark Hanson (mhanson01, [github](https://github.com/mhanson01)) - I'm self taught and would consider myself an intermediate.  I grasp a lot of concepts, but sometimes fail to implement them into my projects so I lack experience with some advanced topics.  I am a one person web development team so it's easy to just do what works for me.  I'm looking to continue to learn (and then implement) use of OOP, git/version control, CodeIgniter to expand my horizons.
-
-* Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) I would like help to advanced my career further. I'm looking to move into a tech lead position and would love some mentoring in that direction. Some help on best practices, and maybe someone who can help me with public speaking.
 
 * Michael Indyk (mindyk [github](https://github.com/mindyk) - I have some experience but i am having a hard time using the right tools / pattern in the right situations. I know "stuff" but it overwhelms me. Some git guidence would be nice as i only know svn. Also getting stuck in my "sideprojects" wihout finishing them )- :
 
