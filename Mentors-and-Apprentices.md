@@ -185,3 +185,5 @@ Format:
 * EricHogue (mentor) / dprvig (apprentice) - TDD, OOP, CI
 * elazar (mentor) / keelerm84 (apprentice) - Architecture, web services, frameworks
 * Davey (mentor) / EricHogue (apprentice) - Career, Best practices, public speaking
+* ElizabethN (mentor) / pschwisow (apprentice) - writing, public speaking, community building
+* ElizabethN (mentor) / sprunka (apprentice) - writing, public speaking, community building
