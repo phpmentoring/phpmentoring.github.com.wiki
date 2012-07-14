@@ -192,3 +192,4 @@ I'd like to improve architecture of PHP application, scalability, best practices
 * Davey (mentor) / EricHogue (apprentice) - Career, Best practices, public speaking
 * ElizabethN (mentor) / pschwisow (apprentice) - writing, public speaking, community building
 * ElizabethN (mentor) / sprunka (apprentice) - writing, public speaking, community building
+* elazar (mentor) / conord (apprentice) - Design patterns, best practices, git
