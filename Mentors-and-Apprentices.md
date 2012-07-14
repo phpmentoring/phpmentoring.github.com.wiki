@@ -74,6 +74,8 @@ Format:
 
 * Lee Walker (Sinless, [github](https://github.com/leewalkergm)) - Willing to assist anybody with learning basic to advanced PHP. OOP, MVC, PHP and AJAX
 
+* Evan Coury (EvanDotPro, [github](https://github.com/EvanDotPro)) - As a PHP 5.3 and Zend Framework ZCE, I'm always happy to help developers of all levels in any way I can: PHP, Zend Framework, OOP design, Git, HTML/JS/CSS, MySQL, Node.js, Linux, Vim, etc -- anything you see on my GitHub profile. I'm also awake [22 hours per day](http://en.wikipedia.org/wiki/Polyphasic_sleep#Comparison_of_sleep_patterns), so I'm pretty easy to get a-hold of.
+
 ## Currently Accepting Mentors
 
 * Antonis Farangitakis (afarazit, [github] (https://github.com/afarazit)) - Self-taught PHP programmer mostly interested in learning more about OOP, design patterns, TDD, RESTful application architecture, Javascript (for RESTful, requesting/accepting json objects, updating only the page part that needs updating etc) and how to produce clean/modular/maintainable code.
