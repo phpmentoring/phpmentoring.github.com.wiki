@@ -175,6 +175,8 @@ Format:
 * Alberto Viana (albertogviana, [github](http://github.com/albertogviana)) - I have worked with PHP since 2006. I have worked with Zend Framework, Design Patterns, Web services and Quality Assurance (Testing and Continuous Integration). 
 I'd like to improve architecture of PHP application, scalability, best practices and career.
 
+* Andy Loughran (Score Communications, [github](https://github.com/andylockran)) - Digital Project Manager, previously a System Administrator.  Wanting to learn more PHP and best practises to help guide future development.  Very interested in Symfony2/CodeIgniter, but also looking at other frameworks.  Have always played with PHP in the past, but want to get my hands dirty properly.  Ideally to fully understand HMVC and third party API integration best practises.
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
