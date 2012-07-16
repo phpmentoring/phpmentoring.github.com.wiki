@@ -179,6 +179,9 @@ I'd like to improve architecture of PHP application, scalability, best practices
 
 * Marius Matei (sica07, [github](http://github.com/sica07)) - self thought web developer, in the field for almost 4 years. I have worked with ZendFramework, JQuery, Dojo, MySQL and Postgresql and Doctrine ORM. I love Open Source, VIM and Linux. I am somewhere between basic and intermediate level in PHP and JavaScript. While I can take up to almost any task I know I'm not coding the right/best way, or the most elegant approach. That's why I'm eager to learn the PHP best practices, and the ins and outs of JavaScript. Also, now I'm trying to learn Backbone so I would love to have someone helping me on this new field. Thanks for this great initiative!
 
+* Andrea dos Santos (adsw12, [github](https://github.com/adsw12)) - I'm originally from Brazil, Rio de Janeiro and I've been living and working in London for 2 years now. I have been working in IT for more than 10 years and I am familiar with most web technologies . In last 5 fives I have been more focused on customer requirements and end-users at a Brazilian oil company. Here in London I would like to return to a more development role. I am particularly interested in becoming a PHP developer. I am able to write  basic PHP codes using Codeigniter as a framework. I'm looking for a mentor to develop these skills further. 
+My goal is to become an PHP developer mid-weight at the end of this year. I am very interested in HTML5/CSS3, PHP MVC framework, OOP, API design, XML, REST, web-services, Git, development best practices and technical writing.
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
