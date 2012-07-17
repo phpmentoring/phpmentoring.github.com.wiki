@@ -76,6 +76,8 @@ Format:
 
 * Evan Coury (EvanDotPro, [github](https://github.com/EvanDotPro)) - As a PHP 5.3 and Zend Framework ZCE, I'm always happy to help developers of all levels in any way I can: PHP, Zend Framework, OOP design, Git, HTML/JS/CSS, MySQL, Node.js, Linux, Vim, etc -- anything you see on my GitHub profile. I'm also awake [22 hours per day](http://en.wikipedia.org/wiki/Polyphasic_sleep#Comparison_of_sleep_patterns), so I'm pretty easy to get a-hold of.
 
+* Daniel Fahlke (Flyingmana, [github](https://github.com/Flyingmana)) - You have Questions? Iam happy to Answer them. I prefer Questions about PHP, Databases(SQL and NoSql ones) till medium level, How the Web works, a bit about Linux and Servers and at least, how to find Answers for your Questions by yourself in the future.
+
 ## Currently Accepting Mentors
 
 * Antonis Farangitakis (afarazit, [github] (https://github.com/afarazit)) - Self-taught PHP programmer mostly interested in learning more about OOP, design patterns, TDD, RESTful application architecture, Javascript (for RESTful, requesting/accepting json objects, updating only the page part that needs updating etc) and how to produce clean/modular/maintainable code.
