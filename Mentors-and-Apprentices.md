@@ -182,6 +182,8 @@ I'd like to improve architecture of PHP application, scalability, best practices
 * Andrea dos Santos (adsw12, [github](https://github.com/adsw12)) - I'm originally from Brazil, Rio de Janeiro and I've been living and working in London for 2 years now. I have been working in IT for more than 10 years and I am familiar with most web technologies . In last 5 fives I have been more focused on customer requirements and end-users at a Brazilian oil company. Here in London I would like to return to a more development role. I am particularly interested in becoming a PHP developer. I am able to write  basic PHP codes using Codeigniter as a framework. I'm looking for a mentor to develop these skills further. 
 My goal is to become an PHP developer mid-weight at the end of this year. I am very interested in HTML5/CSS3, PHP MVC framework, OOP, API design, XML, REST, web-services, Git, development best practices and technical writing.
 
+* Stephane Deuvaert (techaround, [github](https://github.com/techaround)) - What's after DI? I'm a strong procedural PHPer (self-taught, 7 years experience), but my OO skills are just over a year old. I have several large projects that I'm refactoring, now, and I'm likely doing a lot of stupid things that I'll dig myself out of. I'm interested in TDD (including CI), Scalability, Validation (I've never learned how to do this properly), caching, and likely some basics here and there.
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
