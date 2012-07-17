@@ -184,7 +184,7 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Stephane Deuvaert (techaround, [github](https://github.com/techaround)) - What's after DI? I'm a strong procedural PHPer (self-taught, 7 years experience), but my OO skills are just over a year old. I have several large projects that I'm refactoring, now, and I'm likely doing a lot of stupid things that I'll dig myself out of. I'm interested in TDD (including CI), Scalability, Validation (I've never learned how to do this properly), caching, and likely some basics here and there.
 
-* Jason Rhodes(rhodesjason, [github](https://github.com/jasonrhodes), [twitter](http://twitter.com/rhodesjason)) - Somewhere between intermediate and the one after intermediate but before SuperExpert. I'm building a bunch of stuff at Johns Hopkins and making the horrible error of writing a bunch of stuff myself, and worse yet, I'm not writing tests. I obviously need some help. Every time I sit to write tests, I can't figure out exactly how to start. Now that I've made such a compelling case, who could resist?
+* Jason Rhodes (rhodesjason, [github](https://github.com/jasonrhodes), [twitter](http://twitter.com/rhodesjason)) - Somewhere between intermediate and the one after intermediate but before superexpert. I'm building a bunch of stuff at Johns Hopkins and making all kinds of horrible errors by writing a bunch of stuff myself, and worse yet, I'm not writing tests. I obviously need help. And every time I sit to write tests, I can't figure out exactly how to start. How's that for a compelling case?
 
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
