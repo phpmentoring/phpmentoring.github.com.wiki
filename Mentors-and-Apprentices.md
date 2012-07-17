@@ -190,7 +190,7 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * James Anderson (dinosaur_porkchop, [github](https://github.com/jamesaanderson), [twitter](http://twitter.com/anderson_jamesa)) - Self-taught, intermediate programmer looking to learn more about OOP PHP, best practices, and fuelphp.
 
-* Michael Smithng (msmithng, [github](https://github.com/msmithng)) - Somewhere between self-taught and getting confused by co-workers. Newish to PHP and looking for guidance in both best-practice and unit-tests as I have not much experience in either. Definitely looking for advice and input on things from the ground up. Experience with shell, Javascript, git and applescript. All of this is either on FreeBSD or OSX. Looking for a mentor to help make things click.
+* Michael Smithng (msmithng, [github](https://github.com/msmithng)) - Somewhere between self-taught and getting confused by co-workers. Newish to PHP and looking for guidance in both best-practice and unit-tests as I have not much experience in either. Definitely looking for advice and input on things from the ground up. Experience with shell, Javascript, git and applescript. All of this is either on FreeBSD or OSX. Looking for a mentor to help make things click as this self-teaching bit isn't working.
 
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
