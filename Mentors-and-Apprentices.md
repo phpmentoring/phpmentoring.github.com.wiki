@@ -186,7 +186,7 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Jason Rhodes (rhodesjason, [github](https://github.com/jasonrhodes), [twitter](http://twitter.com/rhodesjason)) - Somewhere between intermediate and the one after intermediate but before superexpert. I'm building a bunch of stuff at Johns Hopkins and making all kinds of horrible errors by writing a bunch of stuff myself, and worse yet, I'm not writing tests. I obviously need help. And every time I sit to write tests, I can't figure out exactly how to start. How's that for a compelling case?
 
-* James Anderson (dinosaur_porkchop, [github](https://github.com/jamesaanderson), [twitter](http://twitter.com/anderson_jamesa)) - Self-taught looking to learn about OOP PHP, best practices, and fuelphp. 
+* James Anderson (dinosaur_porkchop, [github](https://github.com/jamesaanderson), [twitter](http://twitter.com/anderson_jamesa)) - Self-taught, intermediate programmer looking to learn more about OOP PHP, best practices, and fuelphp. 
 
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
