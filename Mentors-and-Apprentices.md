@@ -78,7 +78,7 @@ Format:
 
 * Daniel Fahlke (Flyingmana, [github](https://github.com/Flyingmana)) - You have Questions? Iam happy to Answer them. I prefer Questions about PHP, Databases(SQL and NoSql ones) till medium level, How the Web works, a bit about Linux and Servers and at least, how to find Answers for your Questions by yourself in the future.
 
-* Gary Hockin (Spabby, [github](https://github.com/spabby), [twitter](http://twitter.com/spabbyphp)) - I'm a mid-level OO PHP coder working mainly with ZF1, ZF2 and Facebook. I'd love to mentor someone based in the UK, I'm based in Swansea.
+* Gary Hockin (Spabby, [github](https://github.com/spabby), [twitter](http://twitter.com/spabbyphp)) - I'm a mid-level OO PHP coder working mainly with ZF1, ZF2 and Facebook (I also use a ton of jQuery). I'd love to mentor someone based in the UK, I'm based in Swansea. 
 
 
 ## Currently Accepting Mentors
@@ -194,6 +194,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 * James Anderson (dinosaur_porkchop, [github](https://github.com/jamesaanderson), [twitter](http://twitter.com/anderson_jamesa)) - Self-taught, intermediate programmer looking to learn more about OOP PHP, best practices, and fuelphp.
 
 * Michael Smithng (msmithng, [github](https://github.com/msmithng)) - Somewhere between self-taught and getting confused by co-workers. Newish to PHP and looking for guidance in both best-practice and unit-tests as I have not much experience in either. Definitely looking for advice and input on things from the ground up. Experience with shell, Javascript, git and applescript. All of this is either on FreeBSD or OSX. Looking for a mentor to help make things click as this self-teaching bit isn't working.
+
+* Gary Hockin (Spabby, [github](https://github.com/spabby), [twitter](http://twitter.com/spabbyphp)) - I'm a mid-level OO PHP coder working mainly with ZF1, ZF2 and Facebook (I also use a ton of jQuery). I'm looking for help getting into a test-driven working pattern, and with overall application design. And Git.
 
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
