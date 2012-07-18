@@ -78,6 +78,9 @@ Format:
 
 * Daniel Fahlke (Flyingmana, [github](https://github.com/Flyingmana)) - You have Questions? Iam happy to Answer them. I prefer Questions about PHP, Databases(SQL and NoSql ones) till medium level, How the Web works, a bit about Linux and Servers and at least, how to find Answers for your Questions by yourself in the future.
 
+* Gary Hockin (Spabby, [github](https://github.com/spabby), [twitter](http://twitter.com/spabbyphp)) - I'm a mid-level OO PHP coder working mainly with ZF1, ZF2 and Facebook. I'd love to mentor someone based in the UK, I'm based in Swansea.
+
+
 ## Currently Accepting Mentors
 
 * Antonis Farangitakis (afarazit, [github] (https://github.com/afarazit)) - Self-taught PHP programmer mostly interested in learning more about OOP, design patterns, TDD, RESTful application architecture, Javascript (for RESTful, requesting/accepting json objects, updating only the page part that needs updating etc) and how to produce clean/modular/maintainable code.
