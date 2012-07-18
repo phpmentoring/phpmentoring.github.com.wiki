@@ -197,7 +197,7 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Gary Hockin (Spabby, [github](https://github.com/spabby), [twitter](http://twitter.com/spabbyphp)) - I'm a mid-level OO PHP coder working mainly with ZF1, ZF2 and Facebook (I also use a ton of jQuery). I'm looking for help getting into a test-driven working pattern, and with overall application design. And Git.
 
-* Vova Miniof(skype: vovaminiof, [facebook](http://www.facebook.com/miniof)) - /*(epigraph) Hey guys, I`m from Ukraine so my english can be kinda weird for you :). */ I`m self-taught php guy and today I understood that I need a mentor who will monitor my progress. My current goal is to learn how to work in team and learn how to code well. Yeah... this is pretty much all.
+* Vova Miniof(skype: vovaminiof, [facebook](http://www.facebook.com/miniof)) - /*(epigraph) Hey guys, Im from Ukraine so my english can be kinda weird for you :). */ Im self-taught php guy and today I understood that I need a mentor who will monitor my progress. My current goal is to learn how to work in team and learn how to code well. Yeah... this is pretty much all.
 
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
