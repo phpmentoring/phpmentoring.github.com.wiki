@@ -206,6 +206,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Patrick van Kouteren (pvankouteren, [github](https://github.com/pvankouteren), [twitter](http://twitter.com/pvankouteren)) - I'm an intermediate PHP developer, in search of more knowledge about structure: Design Patterns, QA and stuff related to that. I often find myself in doubt about choosing the right way to do things (application design considerations) to keep things testable and reusable in my professional career. In my personal projects I want to learn more about Symfony2 (starting with a workflow) and its derived microframework Silex (how to structure things right). Basically I often have specific questions in which I need the opinion of a more experienced developer to get to a solution which fits best.
 
+* Daniel Augusto (dfaugusto, [github](https://github.com/dfaugusto, [twitter](http://twitter.com/dfaugusto) - I am new to PHP development. I'm studying for about 8 months PHP frameworks (Especially Yii), CSS, jQuery to start developing web applications. I'm looking for a mentor to help me improve my knowledge in both development practices as part of the analysis and also on the Yii framework and Twitter Bootstrap.
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
