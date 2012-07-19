@@ -61,7 +61,7 @@ Format:
 
 * Marcus Recck (recck, [github](https://github.com/recck)) - Accepting new developers looking to learn the basics of PHP, little-experienced developers wanting to practice better methods of problem solving, and developers looking to combine PHP and jQuery into their projects.
 
-* Davey Shafik (Davey, [github](https://github.com/dshafik)) - Accepting all level developers in all areas of userland PHP and related technologies (Javascript, jquery, MySQL, Gearmand, memcached, etc). Also willing to help with writing articles, podcasts etc. Intermediate+ would likely benefit most. Willing to accept multiple apprentices at differing skill levels (and will expect them to mentor each other with my assistance).
+* Davey Shafik (Davey, [github](https://github.com/dshafik)) - Accepting all level developers in all areas of userland PHP and related technologies (Javascript, jquery, MySQL, Gearmand, memcached, etc). Also willing to help with writing articles, podcasts etc. Intermediate+ would likely benefit most. Willing to accept an intermediate apprentice to join my junior and senior apprentices.
 
 * Tobias Sjösten (tobiassjosten, [github](https://github.com/tobiassjosten)) - Writing code is a lot of fun but it's also just a small part of software development. I would love to mentor the whole range between agile methodology, programming careers, tool set building, technical writing and of course high quality code architecture.
 
