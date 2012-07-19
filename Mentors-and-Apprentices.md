@@ -11,7 +11,7 @@ Format:
 
 ## Currently Accepting an Apprentice
 
-* Abbey Jackson (marvellimited, [github](https://github.com/marvellimited), [twitter](http://twitter.com/abeyjackson)) - I'm a beginner/intermediate PHP developer. I understand the basics of PHP and MySQL. I'm Looking for a mentor to improve my PHP & Mysql knowledge. I'm online 20 hours per day, pretty easy to get a-hold of. Also available on twitter, i will reply as soon as. Thanks
+* Abbey Jackson (Abbey Jackson, [github](https://github.com/marvellimited), [twitter](http://twitter.com/abeyjackson)) - I'm a beginner/intermediate PHP developer. I understand the basics of PHP and MySQL. I'm Looking for a mentor to improve my PHP & Mysql knowledge. I'm online 20 hours per day, pretty easy to get a-hold of. Also available on twitter, i will reply as soon as. Thanks
 
 * Michel Bartz (mikushi, [github](https://github.com/mikushi)) - Accepting developers from all horizons and level, on any subjects ranging from architecture of PHP application, PHP internals, scalability and much more.
 
