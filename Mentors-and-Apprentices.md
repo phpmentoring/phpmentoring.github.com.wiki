@@ -204,6 +204,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Vova Miniof(skype: vovaminiof, [github](https://github.com/vovaminiof), [facebook](http://www.facebook.com/miniof)) - /*(epigraph) Hey guys, I'm from Ukraine so my english can be kinda weird for you :). */ I'm beginner PHP developer and today I understood that I need a mentor who will monitor my progress. My current goals is to learn how to work in team and improve my PHP. Yeah... this is pretty much all.
 
+* Patrick van Kouteren (pvankouteren, [github](https://github.com/pvankouteren), [twitter](http://twitter.com/pvankouteren)) - I'm an intermediate PHP developer, in search of more knowledge about structure: Design Patterns, QA and stuff related to that. I often find myself in doubt about choosing the right way to do things (application design considerations) to keep things testable and reusable in my professional career. In my personal projects I want to learn more about Symfony2 (starting with a workflow) and its derived microframework Silex (how to structure things right). Basically I often have specific questions in which I need the opinion of a more experienced developer to get to a solution which fits best.
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
