@@ -7,9 +7,12 @@ Once you have added yourself to the list, take a look through the list to see if
 Format:  
 ```* <Name Here>(<Username>, [github](https://github.com/<pagelink>)) - <'Note Here'>```
 
-* Abbey Jackson (marvellimited, [github](https://github.com/marvellimited), [twitter](http://twitter.com/abeyjackson)) - I'm a beginner/intermediate PHP developer. I understand the basics of PHP and MySQL. I'm Looking for a mentor to improve my PHP & Mysql knowledge. I'm online 20 hours per day, pretty easy to get a-hold of. Also available on twitter, i will reply as soon as. Thanks
+
 
 ## Currently Accepting an Apprentice
+
+* Abbey Jackson (marvellimited, [github](https://github.com/marvellimited), [twitter](http://twitter.com/abeyjackson)) - I'm a beginner/intermediate PHP developer. I understand the basics of PHP and MySQL. I'm Looking for a mentor to improve my PHP & Mysql knowledge. I'm online 20 hours per day, pretty easy to get a-hold of. Also available on twitter, i will reply as soon as. Thanks
+
 * Michel Bartz (mikushi, [github](https://github.com/mikushi)) - Accepting developers from all horizons and level, on any subjects ranging from architecture of PHP application, PHP internals, scalability and much more.
 
 * Shawn Biddle (shawncplus, [github](https://github.com/shawncplus)) - Accepting developers of any level: PHP, JS, nodejs, git, Vim, public speaking, open source. If it's on my github page I'm willing to teach it.
