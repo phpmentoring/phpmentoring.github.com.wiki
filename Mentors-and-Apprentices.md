@@ -41,8 +41,6 @@ Format:
 
 * Matt Frost (mfrost503, [github](https://github.com/mfrost503)) - Accepting beginner or intermediate developers in the areas of PHP, OOP, MySQL, Javascript.
 
-* Michael Indyk (mindyk, [github](https://github.com/mindyk)) - Accepting new developers looking to learn the basics of PHP, also little-experienced developers who want to talk about ideas and stuff.
-
 * Lineke Kerckhoffs-Willems (lineke, [github](https://github.com/lineke)) - With over 9 years of experience with PHP and some experience with teaching I would love to get involved and teach the things I know like PHP in general, OOP, Design Patterns, Quality Assurance, MySQL, etc.
 
 * Oliver Lorton (olorton, [github](https://github.com/olorton)) - Accepting complete beginner or someone who is struggling to get started.
@@ -227,3 +225,4 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 * dcousineau (mentor) / sica07 (apprentice) - Design patterns, PHP & JS best practices, jQuery, Backbone
 * ElizabethN (mentor) / Tocacar (apprentice) - writing
 * dcousineau (mentor) / dogmatic69 (apprentice) - JavaScript best practices, Backbone
+* mindyk (mentor) / vovaminiof (apprentice) - php backend development
