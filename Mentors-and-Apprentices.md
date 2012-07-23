@@ -10,6 +10,7 @@ Format:
 
 
 ## Currently Accepting an Apprentice
+* Michael Burgess (mjburgess, [github](https://github.com/mjburgess)). Lead Developer. Very experienced in OOP PHP, PHP5.3 & 4. Developers looking to break into modern php development will benefit most, or those trying to transition from another language (I know many, from Haskell to Scala to C). Will consider anyone though. Also president of a prominent public speaking society and physics masters student - if either of those would be useful.  
 
 * Abbey Jackson (Abbey Jackson, [github](https://github.com/marvellimited), [twitter](http://twitter.com/abeyjackson)) - I'm a beginner/intermediate PHP developer. I understand the basics of PHP and MySQL. I'm Looking for a mentor to improve my PHP & Mysql knowledge. I'm online 20 hours per day, pretty easy to get a-hold of. Also available on twitter, i will reply as soon as. Thanks
 
