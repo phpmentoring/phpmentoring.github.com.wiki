@@ -205,6 +205,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Daniel Augusto (dfaugusto, [github](https://github.com/dfaugusto), [twitter](http://twitter.com/dfaugusto)) - I am new to PHP development. I'm studying for about 8 months PHP frameworks (Especially Yii), CSS, jQuery to start developing web applications. I'm looking for a mentor to help me improve my knowledge in both development practices as part of the analysis and also on the Yii framework and Twitter Bootstrap.
 
+* Mei Gwilym (meigwilym, [github](https://github.com/meigwilym), [twitter](http://twitter.com/meigwilym)) - been doing PHP for about 6 years, but all self taught. Need soewone to take me to the next level and increase my confidence. North Wales, UK Based. 
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
