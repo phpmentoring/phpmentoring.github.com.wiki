@@ -210,7 +210,7 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Krishnakant (krishweb, github) I need a mentor to take me to new height of php programming. As of now I know php as a great web programming language.I need someone to mentor me for learning framework(any) and learn new techniques of programming,no matter how weird they might be ! currently have knowledge of php,jquery,css,html and java(with no industrial experience).
 
-* Tyler G - On a range of 1-5 for PHP expertise, I might be somewhere in the 2 area. I'm mostly looking for obvious things I should know and am not currently doing, which is probably a lot. I hardly use OOP with PHP, I'd like to have someone hold the reigns while I give that a whirl. Honestly I don't really know what I do or don't need, that's where I hope someone can come in and help out. Thanks! Currently have knowledge with: (X)HTML(5), css, javascript, and some nodejs. Thanks!
+* Tyler G - (github[http://github.com/malonn])On a range of 1-5 for PHP expertise, I might be somewhere in the 2 area. I'm mostly looking for obvious things I should know and am not currently doing, which is probably a lot. I hardly use OOP with PHP, I'd like to have someone hold the reigns while I give that a whirl. Honestly I don't really know what I do or don't need, that's where I hope someone can come in and help out. Thanks! Currently have knowledge with: (X)HTML(5), css, javascript, and some nodejs. Thanks!
 
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
