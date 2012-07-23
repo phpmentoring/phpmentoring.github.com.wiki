@@ -212,6 +212,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Tyler G - ([github](http://github.com/malonn)) On a range of 1-5 for PHP expertise, I might be somewhere in the 2 area. I'm mostly looking for obvious things I should know and am not currently doing, which is probably a lot. I hardly use OOP with PHP, I'd like to have someone hold the reigns while I give that a whirl. Honestly I don't really know what I do or don't need, that's where I hope someone can come in and help out. Thanks! Currently have knowledge with: (X)HTML(5), css, javascript, and some nodejs. Thanks!
 
+* Brett M -([github](https://github.com/BrettAMartin)) I am a Computer Science student going into my 3rd year, and I am wanting to go down the path towards web development more.  We have a sort of into to Web Development class, but we went over everything in such a shallow way that I still have a lot to learn.  I want to work a lot with PHP, and learn how to combine it with other web technologies to build full applications that are maintainable.  I have a good understanding of OOP and some mid-high level programming concepts, I am just looking for someone with real knowledge to lend me a hand.  Thanks!
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
