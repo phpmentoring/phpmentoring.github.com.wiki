@@ -208,6 +208,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Mei Gwilym (meigwilym, [github](https://github.com/meigwilym), [twitter](http://twitter.com/meigwilym)) - been doing PHP for about 6 years, but all self taught. Need soewone to take me to the next level and increase my confidence. North Wales, UK Based. 
 
+* Krishnakant (krishweb, github) I need a mentor to take me to new height of php programming. As of now I know php as a great web programming language.I need someone to mentor me for learning framework(any) and learn new techniques of programming,no matter how weird they might be ! currently have knowledge of php,jquery,css,html and java(with no industrial experience).
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
