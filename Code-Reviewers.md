@@ -5,8 +5,8 @@ Code Reviewers are responsible for reviewing the tutorial/exercise contributions
 Reviewing is a great way to teach and learn, so if you're interested in being a code reviewer get over to the phpmentoring channel in FreeNode and let someone know!
 
 ### Code Reviewers
-[Daniel Cousineau](http://github.com/dcousineau)
-[Matt Frost](http://github.com/mfrost503)
+* [Daniel Cousineau](http://github.com/dcousineau)
+* [Matt Frost](http://github.com/mfrost503)
 
 ### Pull Requests
 We're going to do the best we can to review and provide feedback as quickly as possible.  Keep in mind, requests come in from all over the world.
