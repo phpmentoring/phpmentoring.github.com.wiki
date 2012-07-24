@@ -214,6 +214,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Brett M -([github](https://github.com/BrettAMartin)) I am a Computer Science student going into my 3rd year, and I am wanting to go down the path towards web development more.  We have a sort of into to Web Development class, but we went over everything in such a shallow way that I still have a lot to learn.  I want to work a lot with PHP, and learn how to combine it with other web technologies to build full applications that are maintainable.  I have a good understanding of OOP and some mid-high level programming concepts, I am just looking for someone with real knowledge to lend me a hand.  Thanks!
 
+* Siddharth (siddharth, [github](https://github.com/siddharth), [twitter](http://twitter.com/s1d)) - I have been a PHP developer for the past 6 years but entirely self taught. I consider myself fairly good at making large databases myself but I need mentoring on design patterns etc in order to create better and more maintainable application architectures. I would also like to learn about scalability and APIs/web services and how to contribute to open source php projects.
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
