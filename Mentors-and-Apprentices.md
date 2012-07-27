@@ -12,7 +12,7 @@ Format:
 ## Currently Accepting an Apprentice
 * Michael Burgess (mjburgess, [github](https://github.com/mjburgess)). Lead Developer. Very experienced in OOP PHP, PHP5.3 & 4. Developers looking to break into modern php development will benefit most, or those trying to transition from another language (I know many, from Haskell to Scala to C). Will consider anyone though. Also president of a prominent public speaking society and physics masters student - if either of those would be useful.  
 
-* Michel Bartz (mikushi, [github](https://github.com/mikushi)) - Accepting developers from all horizons and level, on any subjects ranging from architecture of PHP application, PHP internals, scalability and much more.
+* Michel Bartz (mikushi, [github](https://github.com/mikushi)) - Accepting developers from all horizons and level, on any subjects ranging from architecture of PHP application, PHP internals, scalability, Redis and video streaming. I have multiple years experience in very high traffic environments, and love to share and spread my learnings.
 
 * Shawn Biddle (shawncplus, [github](https://github.com/shawncplus)) - Accepting developers of any level: PHP, JS, nodejs, git, Vim, public speaking, open source. If it's on my github page I'm willing to teach it.
 
