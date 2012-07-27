@@ -222,6 +222,7 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 * Siddharth (siddharth, [github](https://github.com/siddharth), [twitter](http://twitter.com/s1d)) - I have been a PHP developer for the past 6 years but entirely self taught. I consider myself fairly good at making large databases myself but I need mentoring on design patterns etc in order to create better and more maintainable application architectures. I would also like to learn about scalability and APIs/web services and how to contribute to open source php projects.
 
 ## Currently Paired
+* mjburgess (mentor) / gtklocker (apprentice) - OOP, PHP5.3
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
 * epixa/Court (mentor) / cordoval (apprentice) - php OOP and up
