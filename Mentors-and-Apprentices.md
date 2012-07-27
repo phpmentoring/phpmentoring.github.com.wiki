@@ -84,6 +84,7 @@ Format:
 
 * Gary Hockin (Spabby, [github](https://github.com/spabby), [twitter](http://twitter.com/spabbyphp)) - I'm a mid-level OO PHP coder working mainly with ZF1, ZF2 and Facebook (I also use a ton of jQuery). I'd love to mentor someone based in the UK, I'm based in Swansea. 
 
+* Corey Ballou (cballou, [github](https://github.com/cballou), [twitter](http://twitter.com/cballou)) - I'm an avid open source contributor and blogger with 5+ years experience developing custom applications and startups with MVC frameworks. Accepting PHP devs interested in MVC, OOP, Zend Framework, Kohana 3, best practices, security, database design, SQL, multi-environment development setups, deployment tactics, blogging, and online personal branding.
 
 ## Currently Accepting Mentors
 * **Julian Moreno** (merlyn333, [github](https://github.com/merlyn333), [twitter](http://twitter.com/merlyn333)) - I have used PHP since 8 months ago, wanting to learn about a framework like Simphony with NetBeans, security, git (github), PHPDocumentor, debugging, Model–View–Controller (MVC), server configuration and best practices do write PHP. My native language is Spanish.
