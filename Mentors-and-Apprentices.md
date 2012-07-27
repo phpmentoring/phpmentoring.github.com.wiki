@@ -85,6 +85,9 @@ Format:
 * Sam Holman (samholman, [github](https://github.com/samholman), [twitter](http://twitter.com/samh)) - Lead Developer / DevOps Engineer / Technical Director at yetti.co.uk. I'm from the UK, BSc in Computer Science from Hull Uni. Many years of programming experience - quite a few languages including lots and lots of PHP. Strong knowledge of PHP5, OOP, SPL, MVC, Design Patterns, Unit / Integration Testing (PHPUnit), Continuous Integration, performance analysis and debugging (XHProf, XDebug, New Relic), MySQL, Memcache, Redis, Apache, Nginx, Varnish, Puppet, Git, SVN, ReST APIs, development and deployment strategies. Always happy to help other developers who would like to improve their own code, best practice techniques, etc.
 
 ## Currently Accepting Mentors
+
+* Matheus Trierveiler (matheustri, [github](https://github.com/<pagelink>)) - I'm a begginer in PHP so I'm looking for a mentor to help me. I would like to improve my PHP knowledge and also I would like to improve my English I'm from Brazil and I still learning English so if there are somebody that would like to helpe I will agree. Thank you
+
 * Abbey Jackson (Abbey Jackson, [github](https://github.com/marvellimited), [twitter](http://twitter.com/abeyjackson)) - I'm a beginner/intermediate PHP developer. I understand the basics of PHP and MySQL. I'm Looking for a mentor to improve my PHP & Mysql knowledge. I'm online 20 hours per day, pretty easy to get a-hold of. Also available on twitter, i will reply as soon as. Thanks
 
 * **Julian Moreno** (merlyn333, [github](https://github.com/merlyn333), [twitter](http://twitter.com/merlyn333)) - I have used PHP since 8 months ago, wanting to learn about a framework like Simphony with NetBeans, security, git (github), PHPDocumentor, debugging, Model–View–Controller (MVC), server configuration and best practices do write PHP. My native language is Spanish.
