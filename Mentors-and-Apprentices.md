@@ -86,7 +86,7 @@ Format:
 
 
 ## Currently Accepting Mentors
-* **Julian Moreno** (merlyn333, [github](https://github.com/merlyn333), [twitter](http://twitter.com/merlyn333)) - I have used PHP since 8 months ago, wondering to learn about a framework like Simphony with NetBeans, security, git (github), PHPDocumentor, debugging, Model–View–Controller (MVC), server configuration and best practices do write PHP. My native language is Spanish.
+* **Julian Moreno** (merlyn333, [github](https://github.com/merlyn333), [twitter](http://twitter.com/merlyn333)) - I have used PHP since 8 months ago, wanting to learn about a framework like Simphony with NetBeans, security, git (github), PHPDocumentor, debugging, Model–View–Controller (MVC), server configuration and best practices do write PHP. My native language is Spanish.
 
 * Jason Myers(jasonamyers, [github](https://github.com/jasonamyers)) - I've used PHP off and on throughout my career as a tool in my Infrastructure (Cisco, EMC, VMware) role, but I'm looking to switch to PHP development fulltime.  I'm looking to learn in a TDD and OOP fashion.
 
