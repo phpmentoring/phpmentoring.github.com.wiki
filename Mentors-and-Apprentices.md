@@ -70,8 +70,6 @@ Format:
 
 * Harry Walter (haswalt/versionable, [github](https://github.com/haswalt)) - Accepting those interested in both learning from scrath PHP and those looking to improve their PHP knowledge. I specialize in high performance and scalable applications, test driven development and general PHP community help.I am also to mentor those looking to get into the PHP community and work world that need either a boost of tips for applying themselves to finding the right aspect of PHP for them.
 
-* Brandon Wamboldt (rogue_coder, [github](https://github.com/brandonwamboldt)) - Accepting complete beginner or intermediate PHP developers
-
 * Kathryn Reeve (BinaryKitten, [github](https://github.com/BinaryKitten)) - OOP, Doctrine 1.2 performance techniques, JavasScript, jQuery, git, Zend Framework 1, PHP lambdas & anonymous functions & other assorted intermediate level topics. 
 
 * Lee Walker (Sinless, [github](https://github.com/leewalkergm)) - Willing to assist anybody with learning basic to advanced PHP. OOP, MVC, PHP and AJAX
