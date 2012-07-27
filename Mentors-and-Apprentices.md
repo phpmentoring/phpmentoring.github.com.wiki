@@ -86,6 +86,8 @@ Format:
 
 ## Currently Accepting Mentors
 
+* Paul M (edlin1, [github](https://github.com/edline)) - I am trying to learn PHP the correct way and looking for someone who knows the ropes to help me get started. I have some background in LAMP (Web Hosting) and some experience blindly hacking away at scripts such as vBulletin and others but would really like to get to the point where I am fully versed in PHP. I've learned most of what I know from others since back in the BBS days and look forward to learning and hopefully at some point get to the point of helping guide others. Thanks in advance
+
 * Matheus Trierveiler (matheustri, [github](https://github.com/<pagelink>)) - I'm a begginer in PHP so I'm looking for a mentor to help me. I would like to improve my PHP knowledge and also I would like to improve my English I'm from Brazil and I still learning English so if there are somebody that would like to helpe I will agree. Thank you
 
 * Abbey Jackson (Abbey Jackson, [github](https://github.com/marvellimited), [twitter](http://twitter.com/abeyjackson)) - I'm a beginner/intermediate PHP developer. I understand the basics of PHP and MySQL. I'm Looking for a mentor to improve my PHP & Mysql knowledge. I'm online 20 hours per day, pretty easy to get a-hold of. Also available on twitter, i will reply as soon as. Thanks
