@@ -12,8 +12,6 @@ Format:
 ## Currently Accepting an Apprentice
 * Michael Burgess (mjburgess, [github](https://github.com/mjburgess)). Lead Developer. Very experienced in OOP PHP, PHP5.3 & 4. Developers looking to break into modern php development will benefit most, or those trying to transition from another language (I know many, from Haskell to Scala to C). Will consider anyone though. Also president of a prominent public speaking society and physics masters student - if either of those would be useful.  
 
-* Abbey Jackson (Abbey Jackson, [github](https://github.com/marvellimited), [twitter](http://twitter.com/abeyjackson)) - I'm a beginner/intermediate PHP developer. I understand the basics of PHP and MySQL. I'm Looking for a mentor to improve my PHP & Mysql knowledge. I'm online 20 hours per day, pretty easy to get a-hold of. Also available on twitter, i will reply as soon as. Thanks
-
 * Michel Bartz (mikushi, [github](https://github.com/mikushi)) - Accepting developers from all horizons and level, on any subjects ranging from architecture of PHP application, PHP internals, scalability and much more.
 
 * Shawn Biddle (shawncplus, [github](https://github.com/shawncplus)) - Accepting developers of any level: PHP, JS, nodejs, git, Vim, public speaking, open source. If it's on my github page I'm willing to teach it.
@@ -84,9 +82,11 @@ Format:
 
 * Gary Hockin (Spabby, [github](https://github.com/spabby), [twitter](http://twitter.com/spabbyphp)) - I'm a mid-level OO PHP coder working mainly with ZF1, ZF2 and Facebook (I also use a ton of jQuery). I'd love to mentor someone based in the UK, I'm based in Swansea. 
 
-* Corey Ballou (cballou, [github](https://github.com/cballou), [twitter](http://twitter.com/cballou)) - I'm an avid open source contributor and blogger with 5+ years experience developing custom applications and startups with MVC frameworks. Accepting PHP devs interested in MVC, OOP, Zend Framework, Kohana 3, best practices, security, database design, SQL, multi-environment development setups, deployment tactics, blogging, and online personal branding.
+* Corey Ballou (cballou, [github](https://github.com/cballou), [twitter](http://twitter.com/cballou)) - I'm an avid open source contributor and blogger with 5+ years experience developing custom applications and startups with MVC frameworks. I'm also well versed in both JavaScript and jQuery. Accepting PHP devs interested in MVC, OOP, Zend Framework, Kohana 3, best practices, security, database design, SQL, multi-environment development setups, deployment tactics, version control, jQuery, blogging, and online personal branding.
 
 ## Currently Accepting Mentors
+* Abbey Jackson (Abbey Jackson, [github](https://github.com/marvellimited), [twitter](http://twitter.com/abeyjackson)) - I'm a beginner/intermediate PHP developer. I understand the basics of PHP and MySQL. I'm Looking for a mentor to improve my PHP & Mysql knowledge. I'm online 20 hours per day, pretty easy to get a-hold of. Also available on twitter, i will reply as soon as. Thanks
+
 * **Julian Moreno** (merlyn333, [github](https://github.com/merlyn333), [twitter](http://twitter.com/merlyn333)) - I have used PHP since 8 months ago, wanting to learn about a framework like Simphony with NetBeans, security, git (github), PHPDocumentor, debugging, Model–View–Controller (MVC), server configuration and best practices do write PHP. My native language is Spanish.
 
 * Jason Myers(jasonamyers, [github](https://github.com/jasonamyers)) - I've used PHP off and on throughout my career as a tool in my Infrastructure (Cisco, EMC, VMware) role, but I'm looking to switch to PHP development fulltime.  I'm looking to learn in a TDD and OOP fashion.
