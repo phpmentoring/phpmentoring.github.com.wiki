@@ -86,6 +86,8 @@ Format:
 
 
 ## Currently Accepting Mentors
+* **Julian Moreno** (merlyn333, [github](https://github.com/merlyn333), [twitter](http://twitter.com/merlyn333)) - I have used PHP since 8 months ago, wondering to learn about a framework like Simphony with NetBeans, security, git (github), PHPDocumentor, debugging, Model–View–Controller (MVC), server configuration and best practices do write PHP. My native language is Spanish.
+
 * Jason Myers(jasonamyers, [github](https://github.com/jasonamyers)) - I've used PHP off and on throughout my career as a tool in my Infrastructure (Cisco, EMC, VMware) role, but I'm looking to switch to PHP development fulltime.  I'm looking to learn in a TDD and OOP fashion.
 
 * Stelios Nikas (steliosn, [github] (https://github.com/steliosn)) - I have some light experience with PHP and web dev/design but I have not written much of anything in a couple of years due to lack of time. So I am looking for a mentor to help me get back on track and up to speed. Ideally I would be more than willing to help with any projects you are working on to have a real life hands-on experience. Currently working as a Systems Eng (vmware & such) in the Boston area.
