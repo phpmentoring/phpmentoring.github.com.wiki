@@ -242,3 +242,4 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 * ElizabethN (mentor) / Tocacar (apprentice) - writing
 * dcousineau (mentor) / dogmatic69 (apprentice) - JavaScript best practices, Backbone
 * mindyk (mentor) / vovaminiof (apprentice) - php backend development
+* mikushi (mentor) / adsw12 (apprentice) - html5, css, js, OOP, MVC
