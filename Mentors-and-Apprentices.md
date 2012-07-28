@@ -228,6 +228,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Patrick Noonan (penoonan [github](https://github.com/penoonan), [twitter](http://www.twitter.com/PENoonan) - I am taking a "Web Applications Developer" course through a local community college and, although I haven't gotten to the unit on AJAX yet, I feel that mastering PHP will be the most sound investment of my time.  I want to learn best practices, ways to think about scalability and maintainability, Web services, APIs, more OOP concepts, design patterns, and generally how to create professional grade applications.  I'd like to do this through either real-world challenges, or through challenges that resemble real-world scenarios. But I'm open to other methodologies!  Thanks very much.
 
+* Sebastian (potask, [github](https://github.com/potask)) - I'm interested in PHP for about 4 years and everything I know, I taught myself from web and books. I'll start studies this year (software engineering on Politechnika Łódzka, Poland) and I want develop really good software in the future, so I wish I will know as much as I can about programming languages, that I'm interested in. For now, I want to learn about PHP architecture, unit testing, designing applications, and to get to know Symfony2 pretty well. Thanks!
+
 ## Currently Paired
 * mjburgess (mentor) / gtklocker (apprentice) - OOP, PHP5.3
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
