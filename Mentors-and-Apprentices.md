@@ -233,7 +233,9 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 * Nicholas (njkt, [github](https://github.com/njkt), [irc](njkt/nj|two) ) - Currently a developer for a Chinese company.  I speak no chinese yet so I don't have the opportunity for code review and job mentoring.  My web programming skills are lacking but coming up as I mainly focused on Java before moving here.  I would classify myself between beginner/intermediate in the realm of PHP and web development.  My goal is to improve my development skills with PHP OOP and CodeIgniter.
 
 * Joe (bcoden, [github](https://github.com/bcoden)) ) - Self taught programmer looking to refine my php skills and build bets practice habits with php and development in general. Personally, I would say that I am an advanced programmer based on whom I have worked with in the past.
- 
+
+* Gregor (gregormck, [github](https://github.com/gregormck), [Twitter](https://twitter.com/gregormckelvie)) ) - Looking for a mentor to help me get [this application](http://www.buildtracks.com) to the next level - I did about 85% of the programming. I have been learning PHP and Codeigniter for about 1.5 / 2 years and have a decent understanding of MVC. I'm looking to learn more about design patterns, test driven development and OOP principles. Interested in backbone.js and js in general too.
+
 ## Currently Paired
 * mjburgess (mentor) / gtklocker (apprentice) - OOP, PHP5.3
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
