@@ -238,6 +238,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Gregor (gregormck, [github](https://github.com/gregormck), [Twitter](https://twitter.com/gregormckelvie)) ) - Looking for a mentor to help me get [this application](http://www.buildtracks.com) to the next level - I did about 85% of the programming. I have been learning PHP and Codeigniter for about 1.5 / 2 years and have a decent understanding of MVC. I'm looking to learn more about design patterns, test driven development and OOP principles. Interested in backbone.js and js in general too.
 
+* Sytze Andreae (sytzeandreae, [github](https://github.com/sytzeandreae)) - I have been an actionscript 3 programmer for 3 years now. In February I started to do some freelance work, which is 100% of my work since the 1st of july. I have some basic knowledge of PHP, but it's rusty, very rusty. I have had some basic PHP on school about 3 years ago, but never really worked with it. Since I started freelancing, I want to boost this skill. My goals are: to create stable, well programmed websites and to be a successful freelancer.
+
 ## Currently Paired
 * mjburgess (mentor) / gtklocker (apprentice) - OOP, PHP5.3
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
