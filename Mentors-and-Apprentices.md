@@ -86,6 +86,8 @@ Format:
 
 ## Currently Accepting Mentors
 
+* Leon Stafford(leonstafford, [github](https://github.com/leonstafford)) - Though I've worked for web shops for many years before becoming a project manager, I never really learned the art of good application design. I am launching a very socially-minded company and want to create a highly scalable, ultra-lightweight integrated e-commerce, customer/technical support and logistics platform. Anyone interested in "reinventing a better wheel" with me and others as an open source project, mentorship will be appreciated. Aussie in Philippines.
+
 * Paul M (edlin1, [github](https://github.com/edline)) - I am trying to learn PHP the correct way and looking for someone who knows the ropes to help me get started. I have some background in LAMP (Web Hosting) and some experience blindly hacking away at scripts such as vBulletin and others but would really like to get to the point where I am fully versed in PHP. I've learned most of what I know from others since back in the BBS days and look forward to learning and hopefully at some point get to the point of helping guide others. Thanks in advance
 
 * Matheus Trierveiler (matheustri, [github](https://github.com/<pagelink>)) - I'm a begginer in PHP so I'm looking for a mentor to help me. I would like to improve my PHP knowledge and also I would like to improve my English I'm from Brazil and I still learning English so if there are somebody that would like to helpe I will agree. Thank you
