@@ -242,7 +242,7 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Sytze Andreae (sytzeandreae, [github](https://github.com/sytzeandreae)) - I have been an actionscript 3 programmer for 3 years now. In February I started to do some freelance work, which is 100% of my work since the 1st of july. I have some basic knowledge of PHP, but it's rusty, very rusty. I have had some basic PHP on school about 3 years ago, but never really worked with it. Since I started freelancing, I want to boost this skill. My goals are: to create stable, well programmed websites and to be a successful freelancer.
 
-* Geovane Rocha(geovanerocha, [github](https://github.com/geovanerocha)) - Beginner PHP Developer looking for a mentor to learn and increase habilities with OOP, Zend Framework, HTML5, CSS3 and jQuery.
+* Geovane Rocha(geovanerocha, [github](https://github.com/geovanerocha, [Twitter](https://twitter.com/geovanephp))) - Beginner PHP Developer looking for a mentor to learn and increase habilities with OOP, Zend Framework, HTML5, CSS3 and jQuery.
 
 ## Currently Paired
 * mjburgess (mentor) / gtklocker (apprentice) - OOP, PHP5.3
