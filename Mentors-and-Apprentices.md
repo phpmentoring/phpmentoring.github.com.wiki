@@ -86,7 +86,7 @@ Format:
 
 ## Currently Accepting Mentors
 
-* Ashwin Sureshkumar(acchu1986,[github](https://github.com/acchu1986))- I have worked briefly in php, not a lot of experience. I am interested in developing php webapps, php rest services, security and scaling. I have developed in Android for couple of apps. Did some small web apps in php just for learning purposes. 
+* Ashwin Sureshkumar(acchu1986,[github](https://github.com/acchu1986))- I have worked briefly in php, not a lot of experience. I am interested in developing php webapps, php rest services, security and scaling. I have developed in Android for couple of apps. Did some small web apps in php just for learning purposes. Would be great to get a mentor to take my ideas forward. 
 
 * Leon Stafford(leonstafford, [github](https://github.com/leonstafford)) - Though I've worked for web shops for many years before becoming a project manager, I never really learned the art of good application design. I am launching a very socially-minded company and want to create a highly scalable, ultra-lightweight integrated e-commerce, customer/technical support and logistics platform. Anyone interested in "reinventing a better wheel" with me and others as an open source project, mentorship will be appreciated. Aussie in Philippines.
 
