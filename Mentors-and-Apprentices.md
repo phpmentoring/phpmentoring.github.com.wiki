@@ -86,6 +86,8 @@ Format:
 
 ## Currently Accepting Mentors
 
+* Monica Rice(mishmomo, [github](https://github.com/mishmomo)) - I know a little PHP, but I'm pretty sure my knowledge is just the tip of the iceberg. I've seen the power in what PHP can accomplish and have found that I work really well with a mentor. Right now I'm in college for Comp. Sci, but PHP isn't in the curriculum. What little I already know was taught to me in OOP, and I am a bit familiar with MVC (but not in frameworks). I want to accelerate my studies so that I can contribute more to some amazing ideas that a colleague and I have come up with.
+
 * Ashwin Sureshkumar(acchu1986,[github](https://github.com/acchu1986))- I have worked briefly in php, not a lot of experience. I am interested in developing php webapps, php rest services, security and scaling. I have developed in Android for couple of apps. Did some small web apps in php just for learning purposes. Would be great to get a mentor to take my ideas forward. 
 
 * Leon Stafford(leonstafford, [github](https://github.com/leonstafford)) - Though I've worked for web shops for many years before becoming a project manager, I never really learned the art of good application design. I am launching a very socially-minded company and want to create a highly scalable, ultra-lightweight integrated e-commerce, customer/technical support and logistics platform. Anyone interested in "reinventing a better wheel" with me and others as an open source project, mentorship will be appreciated. Aussie in Philippines.
