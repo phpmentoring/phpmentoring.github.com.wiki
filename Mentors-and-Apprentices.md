@@ -54,8 +54,6 @@ Format:
 
 * Evert Pot (evrt, [github](https://github.com/evert)) - This sounds like fun and interesting; I think I may be able to provide hand regarding architecture of large web applications with all sorts of technologies.
 
-* Ben Ramsey (ramsey, [github](https://github.com/ramsey)) - Accepting developers of any level interested in PHP, OOP, API design, XML, REST, Git, development best practices, technical writing, and speaking.
-
 * Marcus Recck (recck, [github](https://github.com/recck)) - Accepting new developers looking to learn the basics of PHP, little-experienced developers wanting to practice better methods of problem solving, and developers looking to combine PHP and jQuery into their projects.
 
 * Davey Shafik (Davey, [github](https://github.com/dshafik)) - Accepting all level developers in all areas of userland PHP and related technologies (Javascript, jquery, MySQL, Gearmand, memcached, etc). Also willing to help with writing articles, podcasts etc. Intermediate+ would likely benefit most. Willing to accept an intermediate apprentice to join my junior and senior apprentices.
