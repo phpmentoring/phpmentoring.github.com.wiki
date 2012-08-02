@@ -247,7 +247,6 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 * Alexander Pletnev(RusAlex, [github](https://github.com/rusalex), [elance](https://www.elance.com/s/edit/rusalex/)) - PHP Elance freelancer, looking for a mentor to increase my experience grow speed. OS: Fedora, Shell: Bash, Editor: Vim, Database: MySQL, PHP Framework: Yii. 
 
 ## Currently Paired
-* mjburgess (mentor) / gtklocker (apprentice) - OOP, PHP5.3
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
 * epixa/Court (mentor) / cordoval (apprentice) - php OOP and up
