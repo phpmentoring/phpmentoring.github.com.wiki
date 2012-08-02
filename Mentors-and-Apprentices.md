@@ -246,7 +246,7 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Geovane Rocha(geovanerocha, [github](https://github.com/geovanerocha), [Twitter](https://twitter.com/geovanephp)) - Beginner PHP Developer looking for a mentor to learn and increase abilities with OOP, Zend Framework, HTML5, CSS3 and jQuery.
 
-* Alexander Pletnev(RusAlex, [github](https://github.com/rusalex), - PHP Elance freelancer, looking for a mentor to increase my experience grow speed. OS: Fedora, Shell: Bash, Editor: Vim, Database: MySQL, PHP Framework: Yii. 
+* Alexander Pletnev(RusAlex, [github](https://github.com/rusalex)) - PHP Elance freelancer, looking for a mentor to increase my experience grow speed. OS: Fedora, Shell: Bash, Editor: Vim, Database: MySQL, PHP Framework: Yii. 
 
 ## Currently Paired
 * mjburgess (mentor) / gtklocker (apprentice) - OOP, PHP5.3
