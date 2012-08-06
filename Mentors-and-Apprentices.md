@@ -249,6 +249,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Ryan Fowler(ryantfowler, [github](https://github.com/ryantfowler>)) - I currently work as a production developer, but wish to improve skills. I work on LAMP stack (RedHat, Apache, MySQL, PHP 5) developer looking to learn a good foundation for OOP, AJAX, and API Dev.
 
+* Mark Wetzel(mdwetzel, [github](https://github.com/mdwetzel) - I'm a beginner PHP developer trying to learn the absolute best practices with PHP. Spaghetti code drives me crazy, and this has made learning PHP quite difficult for me. Although I considered Ruby for its elegance, I very much want to become an expert in PHP for the job opportunities available. I'm not a complete noob, as I've worked with C#, Ruby, C and various markup languages in the past (as a hobbyist). Please help me become a successful freelancer who's not ashamed of his code!
+
 ## Currently Paired
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
