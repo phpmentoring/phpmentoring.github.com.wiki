@@ -253,7 +253,10 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Christoffer Holmstedt (christofferholmstedt, [github](https://github.com/christofferholmstedt), [Twitter](https://twitter.com/CHolmstedt)) - I've been using PHP for a couple of years and following the development of Zend Framework (1 & 2) the last years, looking forward to the upcoming 2.0 release. My biggest issue with any coding is the "getting things done" or the "ship it" part. I need mentoring concerning basic project planning (for my own projects), getting things done and refactoring PHP code.
 
+* Jesus Quezada Nin (jesusnin, [github](https://github.com/jesusnin), [Twitter](https://twitter.com/jesusnin) [gmail](jesusnin@gmail.com)) - I've been using PHP and MySQLfor a couple of years and want to learn development with Zend Framework, looking for a mentor help me to learn.  I have some issues with OOP. Excuseme for my bad english.
+
 ## Currently Paired
+* EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
 * epixa/Court (mentor) / cordoval (apprentice) - php OOP and up
