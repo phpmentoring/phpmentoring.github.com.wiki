@@ -82,6 +82,8 @@ Format:
 
 * Sam Holman (samholman, [github](https://github.com/samholman), [twitter](http://twitter.com/samh)) - Lead Developer / DevOps Engineer / Technical Director at yetti.co.uk. I'm from the UK, BSc in Computer Science from Hull Uni. Many years of programming experience - quite a few languages including lots and lots of PHP. Strong knowledge of PHP5, OOP, SPL, MVC, Design Patterns, Unit / Integration Testing (PHPUnit), Continuous Integration, performance analysis and debugging (XHProf, XDebug, New Relic), MySQL, Memcache, Redis, Apache, Nginx, Varnish, Puppet, Git, SVN, ReST APIs, development and deployment strategies. Always happy to help other developers who would like to improve their own code, best practice techniques, etc.
 
+* Marin Crnković (anorgan, [github](https://github.com/anorgan)) - Senior developer with 8 years of experience. Accepting all beginner / intermediate level PHP developers (and those trying to get there). Emphasis on OOP, TDD, MySQL, Project management, VCS, IDE programming but anything goes.
+
 ## Currently Accepting Mentors
 * Nico Vignola (NickWebbster, [github](https://github.com/NickWebbster)) - I'm a PHP beginner. I have some basics of PHP and MySQL, but never worked before with them. I worked with Javascript, HTML and CSS, all of them self taught learned. I would like to be capable of developing strong PHP web application, understanding in depth OOP, design patterns and PHP security. I'm a "web developer wanna be" and ready for the path.
 
