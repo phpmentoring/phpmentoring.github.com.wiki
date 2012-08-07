@@ -253,6 +253,13 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Jesus Quezada Nin (jesusnin, [github](https://github.com/jesusnin), [Twitter](https://twitter.com/jesusnin) [gmail](jesusnin@gmail.com)) - I've been using PHP and MySQLfor a couple of years and want to learn development with Zend Framework, looking for a mentor help me to learn.  I have some issues with OOP. Excuseme for my bad english.
 
+* Vlada Stanković (svlada, [github](https://github.com/svlada),[Blog](http://www.svlada.com/blog) ,[Twitter](https://twitter.com/svlada) [gmail](svlada@gmail.com)) - I am junior/mid-level software developer. My daily job requires java, spring and hibernate. I want to build pet project from backend to front-end using best practices. I would like mentor who can help me with advices from real experience. I would like to learn/expand knowledge from following areas: 
+1. Learning about how to scale applications on cheap and resource limited hardware
+2. Use Symfony 2 for backend
+3. Require.js and Backbone.js on frontend
+4. use python/celery for asynchronous task queue/job
+5. Use solr/sphing for full text search
+
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
