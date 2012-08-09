@@ -259,6 +259,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Bud Manz (manzwebdesigns, [github](https://github.com/manzwebdesigns), [blog](http://blog.manzwebdesigns.com), [twitter](https://twitter.com/manzwebdesigns), [facebook](http://www.facebook.com/manzwebdesigns)) - I am an intermediate PHP developer who is ready to move into the world of OOP design and best design practices.  I come from a functional (procedural) background, having experience in C, RPG II.  I also would like to learn about doing Unit Testing.  I am also intermediate in jQuery and regular javascript.
 
+* Rosie Harvey (zeeb, [github](https://github.com/zeeb), [twitter](http://twitter.com/zeeblet)) - I recently acquired my first proper tech job and a lot of it involves PHP - I studied it once at uni years ago but have mainly worked in Java with a dash of C and C++. I have a reasonable coding foundation in general but would benefit hugely from someone with experience pointing me in the right direction and giving advice, especially about things like good practice and scalability.
+
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
