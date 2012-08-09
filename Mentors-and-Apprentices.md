@@ -261,6 +261,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Rosie Harvey (zeeb, [github](https://github.com/zeeb), [twitter](http://twitter.com/zeeblet)) - I recently acquired my first proper tech job and a lot of it involves PHP - I studied it once at uni years ago but have mainly worked in Java with a dash of C and C++. I have a reasonable coding foundation in general but would benefit hugely from someone with experience pointing me in the right direction and giving advice, especially about things like good practice and scalability.
 
+* Jason Manheim (jasondpx, [github](https://github.com/jasondpx)) - Every bit of PHP I know comes from creating and tweaking WordPress themes. I have no formal training as far as coding is concerned so I am interested in learning and/or advancing my knowledge in OOP, creating frameworks, best practices, GIT workflows, HTML5, jQuery, CSS3...and all especially with WordPress theme development in mind.
+
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
