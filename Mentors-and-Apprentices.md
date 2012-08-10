@@ -268,6 +268,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Pasai Masaire (passaige,[github](https://github.com/passaige), Self taught beginner PHP developer.I started off tinkering on Joomla but because I wanted to develop web applications from the ground up, I progressed onto learning core php. My problem is I do not have any hands on experience in a "live" project. Therefore what I need is someone with the expertise to guide me through real-life php web application development utilising Laravel Framework covering OOP principles, templating, security, best practises and such. 
 
+* Mike Holman (softwaretech,[github](https://githum.com/softwaretech), I took one class of PHP about 3 years ago and have been using it ever since.  I enjoy using PHP and have been tying in with MySQL, AJAX, and jQuery.  I want to organize my code better and find better ways of coding.  There are plenty of areas for growth.  I would also like to get into using zend or some other framework from home.  I have two careers.  I'd like to switch my 80% of one career and 20% of developing to 80% developing and 20% other career.
+
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
