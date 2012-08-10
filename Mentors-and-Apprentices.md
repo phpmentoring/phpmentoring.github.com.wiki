@@ -263,6 +263,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * **Jason Manheim** (jasondpx, [github](https://github.com/jasondpx)) - Every bit of PHP I know comes from creating and tweaking WordPress themes. I have no formal training as far as coding is concerned so I am interested in learning and/or advancing my knowledge in OOP, creating frameworks, best practices, GIT workflows, HTML5, jQuery, CSS3...and all especially with **WordPress theme and plugin development** in mind.
 
+* Pasai Masaire (passaige,[github](https://github.com/passaige), Self taught beginner PHP developer.I started off tinkering on Joomla but because I wanted to develop web applications from the ground up, I progressed onto learning core php. My problem is I do not have any hands on experience in a "live" project. Therefore what I need is someone with the expertise to guide me through real-life php web application development utilising Laravel Framework covering OOP principles, templating, security, best practises and such. 
+
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
