@@ -293,3 +293,4 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 * mindyk (mentor) / vovaminiof (apprentice) - php backend development
 * mikushi (mentor) / adsw12 (apprentice) - html5, css, js, OOP, MVC
 * jakefolio (mentor) / jamesaanderson (apprentice) - OOP, frameworks, Rails 
+* mikushi (mentor) / NickWebbster (apprentice) - OOP, best practices, application architecture
