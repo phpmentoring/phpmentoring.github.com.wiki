@@ -44,6 +44,9 @@ Format:
 
 * Oliver Lorton (olorton, [github](https://github.com/olorton)) - Accepting complete beginner or someone who is struggling to get started.
 
+* Jacob Mather (jmather, [github](https://github.com/jmather)) - I am looking to help intermediate developers
+in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScript/jQuery, freelancing.
+
 * Scott Mattocks (scottmattocks, [github](https://github.com/scottmattocks)) - I am looking to take on an apprentice who wants to improve their overall development skills and wants to build quality software from the ground up. It doesn't matter to me if the technology is front end, back end or anywhere in the middle. By providing guidance and feedback, I hope to improve my own interpersonal, architecture and development skills at the same time.
 
 * Peter Meth (mrpmeth, [github](https://github.com/pmeth)) - Accepting beginner or intermediate developers on topics such as PHP, OOP, MySQL, General Database concepts, HTML, CSS.
