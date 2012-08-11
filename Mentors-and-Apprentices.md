@@ -270,6 +270,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Mike Holman (softwaretech,[github](https://githum.com/softwaretech)) - I took one class of PHP about 3 years ago and have been using it ever since.  I enjoy using PHP and have been tying in with MySQL, AJAX, and jQuery.  I want to organize my code better and find better ways of coding.  There are plenty of areas for growth.  I would also like to get into using zend or some other framework from home.  I have two careers.  I'd like to switch my 80% of one career and 20% of developing to 80% developing and 20% other career.
 
+* Michael Kumar (xxc_michael, [github](https://github.com/xxaxxo)) - Self taught PHP developer. Procedural coder for 5 years, started learning OOP year and a half ago but only ended with basics. Mainly using CodeIgniter (from 1.5 years). I would like to expand my OOP knowledge and incorporate it more in my workflow. I've developed several apps and built an online shop. Short term goal - start thinking the OOP way and remove my procedural thinking when creating a new project, learn several patterns. Long term goal - ZEND.
+
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
