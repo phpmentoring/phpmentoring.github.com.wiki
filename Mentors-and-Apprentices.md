@@ -38,8 +38,6 @@ Format:
 
 * Sebastian Frohm (dasfisch, [github](https://github.com/dasfisch/) - Accepting developers of any level that are willing to learn; looking to start with PHP; or just want to talk about development strategies, scalability, front to end architecture, coding standards, or anything else said person can think of.
 
-* Matt Frost (mfrost503, [github](https://github.com/mfrost503)) - Accepting beginner or intermediate developers in the areas of PHP, OOP, MySQL, Javascript.
-
 * Lineke Kerckhoffs-Willems (lineke, [github](https://github.com/lineke)) - With over 9 years of experience with PHP and some experience with teaching I would love to get involved and teach the things I know like PHP in general, OOP, Design Patterns, Quality Assurance, MySQL, etc.
 
 * Oliver Lorton (olorton, [github](https://github.com/olorton)) - Accepting complete beginner or someone who is struggling to get started.
@@ -300,3 +298,4 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 * mikushi (mentor) / NickWebbster (apprentice) - OOP, best practices, application architecture
 * anorgan (mentor) / mishmomo (apprentice) - OOP, Zend Framework, MVC
 * scottmattocks (mentor) / softwaretech (apprentice) - Code organization, coding efficiency, frameworks
+* mfrost503 (mentor) / jasonamyers (apprentice) - TDD, OOP, Design Patterns
