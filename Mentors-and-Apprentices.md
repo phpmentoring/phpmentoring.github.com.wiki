@@ -301,3 +301,4 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 * anorgan (mentor) / mishmomo (apprentice) - OOP, Zend Framework, MVC
 * scottmattocks (mentor) / softwaretech (apprentice) - Code organization, coding efficiency, frameworks
 * mfrost503 (mentor) / jasonamyers (apprentice) - TDD, OOP, Design Patterns
+* tobiassjosten (mentor) / gregormck (apprentice) - TDD, OOP, best practices
