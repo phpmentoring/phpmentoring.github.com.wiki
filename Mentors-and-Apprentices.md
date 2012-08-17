@@ -85,6 +85,8 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 * Marin Crnković (anorgan, [github](https://github.com/anorgan)) - Senior developer with 8 years of experience. Accepting all beginner / intermediate level PHP developers (and those trying to get there). Emphasis on OOP, TDD, MySQL, Project management, VCS, IDE programming but anything goes.
 
+* Flavius Aspra (flavius, [github](https://github.com/flavius)) - Having experience with different programming languages, techniques and frameworks and being self-taught for over a decade, currently a student, I am happy to help anyone improving their programming techniques. I'm a git, vim, and GNU/Linux fanatic, I have founded a PHP programming course (in Romanian) and I'd like to try doing it in English too. I have some experience with PHP internals, but I think it should be rewritten in Golang. Emphasis is on OOP design, practices and patterns. Other keywords: C/C++, Python, Java, Qt4, TDD, SQL.
+
 ## Currently Accepting Mentors
 * Lucas Vasconcelos (lucasvscn, [github](https://github.com/lucasvscn)) - I've been working with PHP since 2003 but still feel like a beginner. I have some OO knowledge, I also worked with PRADO Framework, Code Igniter, WordPress and most of applications I've made were database-driven. I'm looking for someone who can help me to learn modern OOP technics and TDD along with some framework (possibly Yii or ZF).
 
