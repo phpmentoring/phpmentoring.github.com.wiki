@@ -272,6 +272,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Michael Kumar (xxc_michael, [github](https://github.com/xxaxxo)) - Self taught PHP developer. Procedural coder for 5 years, started learning OOP year and a half ago but only ended with basics. Mainly using CodeIgniter (from 1.5 years). I would like to expand my OOP knowledge and incorporate it more in my workflow. I've developed several apps and built an online shop. Short term goal - start thinking the OOP way and remove my procedural thinking when creating a new project, learn several patterns. Long term goal - ZEND.
 
+* Gary Douglas ( darkness, [github](https://github.com/darkness)) - I'm looking to expand my knowledge of php 5.4 OOP, SPL, especially Iterators.  I'm self-taught, and mostly started learning OOP and MVC by learning to use CodeIgniter.  I'm very interested in using Laravel for an upcoming project.  I've never had a day job using PHP, but have taken the occasional freelance project for friends or my own stuff.
+
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
