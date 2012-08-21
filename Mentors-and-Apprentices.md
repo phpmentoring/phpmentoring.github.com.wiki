@@ -26,7 +26,7 @@ Format:
 
 * U-Zyn Chua (uzyn, [github](https://github.com/uzyn)) - Accepting complete beginner or intermediate PHP developers, especially in CakePHP.
 
-* Chris Cornutt (enygma, [github](https://github.com/enygma)) - Accepting developers on all levels, beginner to experienced, on topics about PHP or PHP+Javascript combos. Also available for mentoring on development related topics (testing, deployment, architecture, etc).
+* Chris Cornutt (enygma, [github](https://github.com/enygma)) - Accepting developers on all levels, beginner to experienced, on topics about PHP or PHP+Javascript combos and web application security. Also available for mentoring on development related topics (testing, deployment, architecture, etc).
 
 * Daniel Cousineau (dcousineau, [github](https://github.com/dcousineau)) - Accepting developers of beginning to intermediate level in PHP, JavaScript for PHP developers (jQuery, Underscore, Backbone, etc), speaking (from User Groups to Large Conferences), etc.
 
