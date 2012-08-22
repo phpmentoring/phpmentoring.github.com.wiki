@@ -87,6 +87,9 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 * Flavius Aspra (flavius, [github](https://github.com/flavius)) - Having experience with different programming languages, techniques and frameworks and being self-taught for over a decade, currently a student, I am happy to help anyone improving their programming techniques. I'm a git, vim, and GNU/Linux fanatic, I have founded a PHP programming course (in Romanian) and I'd like to try doing it in English too. I have some experience with PHP internals, but I think it should be rewritten in Golang. Emphasis is on OOP design, practices and patterns. Other keywords: C/C++, Python, Java, Qt4, TDD, SQL.
 
+* Michelangelo van Dam (DragonBe, [github](https://github.com/dragonbe)) - Started in 2001 with PHP after 4 years development in Java and Perl and have been at it since. I develop and design mostly enterprise applications with Zend Framework, and have a passion for quality assurance and unit testing. 
+I'm accepting all developers looking to improve their testing skills and want to improve the quality of their codebase.
+
 ## Currently Accepting Mentors
 * Lucas Vasconcelos (lucasvscn, [github](https://github.com/lucasvscn)) - I've been working with PHP since 2003 but still feel like a beginner. I have some OO knowledge, I also worked with PRADO Framework, Code Igniter, WordPress and most of applications I've made were database-driven. I'm looking for someone who can help me to learn modern OOP technics and TDD along with some framework (possibly Yii or ZF).
 
