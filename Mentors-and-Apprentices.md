@@ -276,6 +276,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Gary Douglas ( darkness, [github](https://github.com/darkness)) - I'm looking to expand my knowledge of php 5.4 OOP, SPL, especially Iterators.  I'm self-taught, and mostly started learning OOP and MVC by learning to use CodeIgniter.  I'm very interested in using Laravel for an upcoming project.  I've never had a day job using PHP, but have taken the occasional freelance project for friends or my own stuff.
 
+* Shivaji Nathe (ShivajiN, [github](https://github.com/ShivajiN)) - I am an intermediate PHP developer, Looking for more knowledge about Design Patterns, OOP development, Zend Framework, Zend Certification etc.
+
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
