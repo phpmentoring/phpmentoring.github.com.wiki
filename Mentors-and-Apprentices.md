@@ -281,6 +281,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Shivaji Nathe (ShivajiN, [github](https://github.com/ShivajiN)) - I am an intermediate PHP developer, Looking for more knowledge about Design Patterns, OOP development, Zend Framework, Zend Certification etc.
 
+* gitetsu (gitetsu, [github](https://github.com/gitetsu)) - I am Japanese web developer and I have been working with PHP about 3 years. I understand the basics of MVC development. To improve my skills to the next level, I would like to learn about Modern PHP development, better application architecture, OOP, TDD.
+
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
