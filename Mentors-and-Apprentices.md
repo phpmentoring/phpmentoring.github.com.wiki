@@ -10,6 +10,7 @@ Format:
 
 
 ## Currently Accepting an Apprentice
+
 * Michael Burgess (mjburgess, [github](https://github.com/mjburgess)). Lead Developer. Very experienced in OOP PHP, PHP5.3 & 4. Developers looking to break into modern php development will benefit most, or those trying to transition from another language (I know many, from Haskell to Scala to C). Will consider anyone though. Also president of a prominent public speaking society and physics masters student - if either of those would be useful.  
 
 * Michel Bartz (mikushi, [github](https://github.com/mikushi)) - Accepting developers from all horizons and level, on any subjects ranging from architecture of PHP application, PHP internals, scalability, Redis and video streaming. I have multiple years experience in very high traffic environments, and love to share and spread my learnings.
@@ -93,6 +94,9 @@ I'm accepting all developers looking to improve their testing skills and want to
 * Pedro Barbosa (ptdorf, [github](https://github.com/ptdorf/)) - Doing PHP development for the last 6 years, half of them with the Zend Framework. 1 and 2. I'm a big fan of TDD, 100% code coverage and design patterns. I'm here also for the challenge of helping others to create the smallest and fastest piece of code that works.
 
 ## Currently Accepting Mentors
+
+* Shane McCormick (scm22ri, [github](https://github.com/scm22ri), [twitter](https://twitter.com/scm22ri)) I am a novice at PHP and MYSQL. I am currently learning using youtube videos, but this is inadequate. I have reached a plateau with this type of instruction and need further quality direction. I am interested in developing websites using this php and MYSQL programming languages.  I'd like to increase my knowledge so I can be more self sufficient.  I am basically an open book and would work very hard for the understanding mentor.
+
 * Lucas Vasconcelos (lucasvscn, [github](https://github.com/lucasvscn)) - I've been working with PHP since 2003 but still feel like a beginner. I have some OO knowledge, I also worked with PRADO Framework, Code Igniter, WordPress and most of applications I've made were database-driven. I'm looking for someone who can help me to learn modern OOP technics and TDD along with some framework (possibly Yii or ZF).
 
 * Nico Vignola (NickWebbster, [github](https://github.com/NickWebbster)) - I'm a PHP beginner. I have some basics of PHP and MySQL, but never worked before with them. I worked with Javascript, HTML and CSS, all of them self taught learned. I would like to be capable of developing strong PHP web application, understanding in depth OOP, design patterns and PHP security. I'm a "web developer wanna be" and ready for the path.
