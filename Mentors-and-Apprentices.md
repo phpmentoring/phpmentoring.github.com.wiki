@@ -298,18 +298,19 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 * auroraeosrose (mentor - senior) / mgdm (apprentice - senior) - internals, extensions
 * auroraeosrose (mentor - senior) / pocketpc (apprentice - beginner) - git and github, html5, css, php basics, architecture, testing
 * elazar (mentor) / davimoreira (apprentice) - OOP, frameworks, best practices
+* elazar (mentor) / keelerm84 (apprentice) - Architecture, web services, frameworks
+* elazar (mentor) / conord (apprentice) - Design patterns, best practices, git
 * ramsey (mentor) / jwoodcock (apprentice) - OOP, git, best practices
 * EricHogue (mentor) / wissem (apprentice) - TDD, OOP, PHP architecture 
 * dogmatic69 (mentor) / BigHeadCreations (apprentice) - CakePHP, OOP
 * mfrost503 (mentor) / mindyk (apprentice) - OOP, Frameworks, best practices
+* mfrost503 (mentor) / jasonamyers (apprentice) - TDD, OOP, Design Patterns
 * EricHogue (mentor) / dprvig (apprentice) - TDD, OOP, CI
-* elazar (mentor) / keelerm84 (apprentice) - Architecture, web services, frameworks
 * Davey (mentor) / EricHogue (apprentice) - Career, Best practices, public speaking
 * ElizabethN (mentor) / pschwisow (apprentice) - writing, public speaking, community building
 * ElizabethN (mentor) / sprunka (apprentice) - writing, public speaking, community building
-* elazar (mentor) / conord (apprentice) - Design patterns, best practices, git
-* dcousineau (mentor) / sica07 (apprentice) - Design patterns, PHP & JS best practices, jQuery, Backbone
 * ElizabethN (mentor) / Tocacar (apprentice) - writing
+* dcousineau (mentor) / sica07 (apprentice) - Design patterns, PHP & JS best practices, jQuery, Backbone
 * dcousineau (mentor) / dogmatic69 (apprentice) - JavaScript best practices, Backbone
 * mindyk (mentor) / vovaminiof (apprentice) - php backend development
 * mikushi (mentor) / adsw12 (apprentice) - html5, css, js, OOP, MVC
@@ -317,5 +318,5 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 * mikushi (mentor) / NickWebbster (apprentice) - OOP, best practices, application architecture
 * anorgan (mentor) / mishmomo (apprentice) - OOP, Zend Framework, MVC
 * scottmattocks (mentor) / softwaretech (apprentice) - Code organization, coding efficiency, frameworks
-* mfrost503 (mentor) / jasonamyers (apprentice) - TDD, OOP, Design Patterns
 * tobiassjosten (mentor) / gregormck (apprentice) - TDD, OOP, best practices
+* cballou (mentor) Alan Contreras (apprentice) - Security (Wordpress, AJAX), Wordpress plugin development
