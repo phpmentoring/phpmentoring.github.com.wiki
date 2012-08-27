@@ -91,8 +91,6 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 * Michelangelo van Dam (DragonBe, [github](https://github.com/dragonbe)) - Started in 2001 with PHP after 4 years development in Java and Perl and have been at it since. I develop and design mostly enterprise applications with Zend Framework, and have a passion for quality assurance and unit testing. 
 I'm accepting all developers looking to improve their testing skills and want to improve the quality of their codebase.
 
-* Pedro Barbosa (ptdorf, [github](https://github.com/ptdorf/)) - Doing PHP development for the last 6 years, half of them with the Zend Framework. 1 and 2. I'm a big fan of TDD, 100% code coverage and design patterns. I'm here also for the challenge of helping others to create the smallest and fastest piece of code that works.
-
 ## Currently Accepting Mentors
 
 * Shane McCormick (scm22ri, [github](https://github.com/scm22ri), [twitter](https://twitter.com/scm22ri)) I am a novice at PHP and MYSQL. I am currently learning using youtube videos, but this is inadequate. I have reached a plateau with this type of instruction and need further quality direction. I am interested in developing websites using this php and MYSQL programming languages.  I'd like to increase my knowledge so I can be more self sufficient.  I am basically an open book and would work very hard for the understanding mentor.
