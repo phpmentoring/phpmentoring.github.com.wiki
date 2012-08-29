@@ -291,7 +291,7 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Matt Frost (mfrost503, [github](https://github.com/mfrost503)) - Looking to expand my knowledge on the production of RESTful APIs - I have a fundamental understanding of Design Patterns, but am looking to get more comfortable with them in the PHP context.
 
-* Tina Caton (skybluecoder, [github](https://github.com/skybluecoder)) - Self-Taught Prog beginner, (15 yrs SysAdmin exper.) Structuring self-development plan. Currenctly, reading Murach PHP & Defn Drupal 7 books. Goals include basics then on to OOP, MVC, a framework and CMS.
+* Tina Caton (skybluecoder, [github](https://github.com/skybluecoder)) - Self-Taught Prog beginner, (15 yrs SysAdmin exper.) Structuring self-development plan. Reading Murach PHP & Defn Drupal 7 books (building library). Goals include basics then on to OOP, MVC, a framework and CMS.
 
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
