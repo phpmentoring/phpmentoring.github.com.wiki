@@ -9,7 +9,7 @@ Format:
 
 
 
-## Currently Accepting an Apprentice
+## Mentors Currently Accepting an Apprentice
 
 * Michael Burgess (mjburgess, [github](https://github.com/mjburgess)). Lead Developer. Very experienced in OOP PHP, PHP5.3 & 4. Developers looking to break into modern php development will benefit most, or those trying to transition from another language (I know many, from Haskell to Scala to C). Will consider anyone though. Also president of a prominent public speaking society and physics masters student - if either of those would be useful.  
 
@@ -93,7 +93,7 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * Matthew Iversen (Ivoz, [github](https://github.com/Ivoz), [StackOverflow](http://stackoverflow.com/users/925231/ivo)) - Half way through Engineering Degree. I love PHP because I love the web and something about its pragmatism, but I've also done enough Java, Python and C to give me a thorough knowledge of OO programming, and enough functional languages (Lisp, Haskell) to know they can help over an OO approach. Currently well versed in CakePHP. Willing to help people with their personal projects, learn Cake, or have a chat about how to go about things! Say hi to me on freenode IRC, I'm usually `Ivoz` there on #archlinux, #cakephp, or #phpmentoring!
 
-## Currently Accepting Mentors
+## Apprentices Currently Accepting Mentors
 
 * Shane McCormick (scm22ri, [github](https://github.com/scm22ri), [twitter](https://twitter.com/scm22ri)) I am a novice at PHP and MYSQL. I am currently learning using youtube videos, but this is inadequate. I have reached a plateau with this type of instruction and need further quality direction. I am interested in developing websites using this php and MYSQL programming languages.  I'd like to increase my knowledge so I can be more self sufficient.  I am basically an open book and would work very hard for the understanding mentor.
 
