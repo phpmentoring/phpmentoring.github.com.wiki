@@ -293,7 +293,7 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Tina Caton (skybluecoder, [github](https://github.com/skybluecoder)) - Self-Taught Prog beginner, (15 yrs SysAdmin exper.) Structuring self-development plan. Reading Murach PHP & Defn Drupal 7 books (building library). Goals include basics then on to OOP, MVC, a framework and CMS.
 
-* Alex Villalta (chapeen, [github](https://github.com/chapeen)) - I have 5 years experience in classic ASP and VB6. I have bad programming methods and structures habits by learning beginner OOP PHP,HTML5 all web development in general.
+* Alex Villalta (chapeen, [github](https://github.com/chapeen)) - I have 5 years experience in classic ASP and VB6. I have bad programming methods and structures habits. Woul like to learn OOP PHP,HTML5 and all web development in general.
 
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
