@@ -295,6 +295,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Alex Villalta (chapeen, [github](https://github.com/chapeen)) - I have 5 years experience in classic ASP and VB6. I have bad programming methods and structures habits. Woul like to learn OOP PHP,HTML5 and all web development in general.
 
+* Mark Jones (will2power, [github](https://github.com/will2power)). I have been immersed in the web design and development world since 1992 (dear sweet jebus I feel old), but since that time my skills have always developed based on necessity of the job at hand (primarily freelance work here and there). While I am confident in my own skills and abilities, I know full well that a plethora of best practices exist that I could, and should, be learning. I have only been working with PHP for the past year and I really enjoy it. I would love to learn more and really dig into all that PHP has to offer. 
+
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
