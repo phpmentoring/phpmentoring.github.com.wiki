@@ -11,6 +11,8 @@ Format:
 
 ## Mentors Currently Accepting an Apprentice
 
+* Brian McGarvie (criix, [github](https://github.com/mjburgess)). Lead Developer, been working with PHP from PHP3 - around 12 or more years. Willing to help out all levels from beginner to those transitioning from other platforms. Experienced in architecture of extremely complex and scalable sites, as well as simple stuff. Happy to give guidance to all thing webby and PHP-related (design patterns, source control, fluffy UI & UX stuff, database design etc etc).
+
 * Michael Burgess (mjburgess, [github](https://github.com/mjburgess)). Lead Developer. Very experienced in OOP PHP, PHP5.3 & 4. Developers looking to break into modern php development will benefit most, or those trying to transition from another language (I know many, from Haskell to Scala to C). Will consider anyone though. Also president of a prominent public speaking society and physics masters student - if either of those would be useful.  
 
 * Michel Bartz (mikushi, [github](https://github.com/mikushi)) - Accepting developers from all horizons and level, on any subjects ranging from architecture of PHP application, PHP internals, scalability, Redis and video streaming. I have multiple years experience in very high traffic environments, and love to share and spread my learnings.
