@@ -299,7 +299,7 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Mark Jones (will2power, [github](https://github.com/will2power)). I have been immersed in the web design and development world since 1992 (dear sweet jebus I feel old), but since that time my skills have always developed based on necessity of the job at hand (primarily freelance work here and there). While I am confident in my own skills and abilities, I know full well that a plethora of best practices exist that I could, and should, be learning. I have only been working with PHP for the past year and I really enjoy it. I would love to learn more and really dig into all that PHP has to offer.
 
-* Robert Strobel (leborts, [github](https://github.com/leborts)). I need some help with a few projects including Laravel and Code Igniter look to get over the hump and learn new things. I work on a mac and have a development environment setup. 
+* Robert Strobel (leborts, [github](https://github.com/leborts)). I need some help with a few projects using Laravel and Code Igniter looking to get over the hump and learn new things. I work on a mac and have a development environment setup. 
 
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
