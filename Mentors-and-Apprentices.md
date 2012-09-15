@@ -301,6 +301,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Robert Strobel (leborts, [github](https://github.com/leborts)). I need some help with a few projects using Laravel and Code Igniter. Looking to get over the hump and learn new things. I work on a mac and have a development environment setup. 
 
+* Pedro Fornaza (pedrofornaza, [github](https://github.com/pedrofornaza), [twitter](https://twitter.com/pedrofornaza)). I'm a brazilian guy, passionate by the web and software development and started working on by 2 years ago. I like all related to the Web, in specially, HTML, CSS, JS, PHP, HTTP, REST, and other stuff like OOP, TDD, Frameworks, etc. I want to improve my skills in all these areas and maybe in the future be a mentor. :)
+
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
