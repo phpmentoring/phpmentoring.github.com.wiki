@@ -330,7 +330,6 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 * mikushi (mentor) / adsw12 (apprentice) - html5, css, js, OOP, MVC
 * jakefolio (mentor) / jamesaanderson (apprentice) - OOP, frameworks, Rails 
 * mikushi (mentor) / NickWebbster (apprentice) - OOP, best practices, application architecture
-* anorgan (mentor) / mishmomo (apprentice) - OOP, Zend Framework, MVC
 * scottmattocks (mentor) / softwaretech (apprentice) - Code organization, coding efficiency, frameworks
 * tobiassjosten (mentor) / gregormck (apprentice) - TDD, OOP, best practices
 * cballou (mentor) Alan Contreras (apprentice) - Security (Wordpress, AJAX), Wordpress plugin development
