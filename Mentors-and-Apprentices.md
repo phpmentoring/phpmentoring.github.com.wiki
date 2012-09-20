@@ -95,6 +95,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * Matthew Iversen (Ivoz, [github](https://github.com/Ivoz), [StackOverflow](http://stackoverflow.com/users/925231/ivo)) - Half way through Engineering Degree. I love PHP because I love the web and something about its pragmatism, but I've also done enough Java, Python and C to give me a thorough knowledge of OO programming, and enough functional languages (Lisp, Haskell) to know they can help over an OO approach. Currently well versed in CakePHP. Willing to help people with their personal projects, learn Cake, or have a chat about how to go about things! Say hi to me on freenode IRC, I'm usually `Ivoz` there on #archlinux, #cakephp, or #phpmentoring!
 
+* Agustin Villalba (aguvillalba, [github](https://github.com/aguvillalba), [twitter](https://twitter.com/phpsblog)) - I am a 5 years experienced PHP developer self-taught and I love challenges. I think I can help beginners or mid-level developers. I have many experience in CodeIgniter framework (CI), MySQL database design, design patterns, Javascript/jQuery, CSS 2 or 3, and HTML5 and 4.
+
 ## Apprentices Currently Accepting Mentors
 
 * Agustin Villalba (aguvillalba, [github](https://github.com/aguvillalba), [twitter](https://twitter.com/phpsblog)) - I am a 5 years experienced PHP developer and I am looking for an advanced mentoring. I have experience in pure PHP and in CodeIgniter framework and I'm very familiar to MVC, Front Controller and many patterns but I think you always can learn more. I am pretty sure that here there are a lot of people that know much more than me and can help me to improve my PHP skills.
