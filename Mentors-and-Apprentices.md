@@ -99,7 +99,7 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
-* Igor Flista (iflista, [github](https://github.com/iflista), [twitter](https://twitter.com/iflista)) - I'm inexperienced PHP developer living in Ukraine. My PHP learning experience consists of two books [PHP For The Web](http://www.peachpit.com/store/product.aspx?isbn=0132575167) and [PHP Solutions](http://www.apress.com/9781430232490) translation [PHP: The Right Way](http://www.phptherightway.com) into Ukrainian and few custom modules built for [Drupal](http://drupal.org). I need mentor to help me build essential qualities as developer to become future PHP rockstar.
+* Igor Flista (iflista, [github](https://github.com/iflista), [twitter](https://twitter.com/iflista)) - I'm inexperienced PHP developer living in Ukraine. My PHP learning experience consists of two books [PHP For The Web](http://www.peachpit.com/store/product.aspx?isbn=0132575167) and [PHP Solutions](http://www.apress.com/9781430232490), translation [PHP: The Right Way](http://www.phptherightway.com) into Ukrainian and few custom modules I built for [Drupal](http://drupal.org). I need mentor to help me build essential qualities as developer to become future PHP rockstar.
 
 * Agustin Villalba (aguvillalba, [github](https://github.com/aguvillalba), [twitter](https://twitter.com/phpsblog)) - I am a 5 years experienced PHP developer and I am looking for an advanced mentoring. I have experience in pure PHP and in CodeIgniter framework and I'm very familiar to MVC, Front Controller and many patterns but I think you always can learn more. I am pretty sure that here there are a lot of people that know much more than me and can help me to improve my PHP skills.
 
