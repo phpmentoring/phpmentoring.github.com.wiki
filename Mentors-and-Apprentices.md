@@ -5,7 +5,7 @@ If your email address is not available via your GitHub profile, please leave it 
 Once you have added yourself to the list, take a look through the list to see if anyone might be a good match for you. We'll try to match people up, but your best bet is to help yourself.
 
 Format:  
-```* <Name Here>(<Username>, [github](https://github.com/<pagelink>)) - <'Note Here'>```
+```* <Bosire Aggrey>(<mikebos>, [github](https://github.com/mikebos)) - <'I am a self taught intermediate php developer. I'm Looking for a mentor to help me advance PHP,Mysql,jquery,twitter bootstrap,test driven development,OOP and design patterns skills. I am currently using laravel framework. I'm also seeking mentorship regarding freelancing and running tech startups'>```
 
 
 
