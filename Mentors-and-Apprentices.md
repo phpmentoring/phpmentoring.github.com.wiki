@@ -309,6 +309,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Pedro Fornaza (pedrofornaza, [github](https://github.com/pedrofornaza), [twitter](https://twitter.com/pedrofornaza)). I'm a brazilian guy, passionate by the web and software development and started working on by 2 years ago. I like all related to the Web, in specially, HTML, CSS, JS, PHP, HTTP, REST, and other stuff like OOP, TDD, Frameworks, etc. I want to improve my skills in all these areas and maybe in the future be a mentor. :)
 
+* Boabramah Ernest (bomateq, [github](https://github.com/bomateq)), [twitter](https://twitter.com/kwasiboab)).Have been developing with php for a year now all creating website. I will like to take things to the next level. php architecture,testing,security,REST etc
+
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
