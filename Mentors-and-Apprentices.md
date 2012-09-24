@@ -143,8 +143,6 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * ceegu (ceegu, [github](https://github.com/ceegu) - I am a medium php developer wanting to work with a better programmer and learn from him. I'm interested in Symfony, laravel and solid oop design.
 
-* Yitzchok (coderabbi, [github](https://github.com/coderabbi)) - I am self-taught mid-level freelance php developer whose primary clients are a pair of large legacy enterprise web applications (I also build projects in CodeIgniter, but the two enterprise applications represent 70% of my work).  Between being self-taught, working primarily alone & spending most of my time with legacy code, I operate in something of a vacuum and feel as though my growth has plateaued. While I want to maintain my current clients and continue to grow my freelance portfolio & client base, I also feel a strong drive to elevate my skillset to the next level and feel as though I would benefit greatly from outside direction.  I would be interested in a senior mentor with whom to discuss approaches to specific problems, and who would advise me regarding best practices & software architecture and assist in guiding my growth within the profession.
-
 * Luis Cordova (cordoval, [github](http://github.com/cordoval) - I am developer with hardware background trying to improve PHP OOP skills in developing scalable apps. I would like to be matched to Court Ewig :D
 
 * Paul Court (gargoyle, [github](https://github.com/gargoyle)) - Self taught medium/advanced level PHP developer. Looking to fill some gaps in my knowledge when it comes to software architecture, testing and continuous integration.
