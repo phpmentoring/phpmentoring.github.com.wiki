@@ -313,6 +313,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * John Richardson (johnrich85, [github](https://github.com/johnrich85)), [twitter](https://twitter.com/weebtuts)). I've been using PHP for a couple of years now on and off, but feel i lack a real depth of knowledge. I would like to start writing applications using an MVC framework - currently working with Codeigniter but I am open to other suggestions. My aim is to start writing some practice applications after work each evening, and would like someone who could review my code or offer advice.
 
+* Jennifer A Scroggins (ravenwilde, [github](https://github.com/ravenwilde)) - I am a largely self taught web designer proficient in XHTML & CSS and I am starting to get into HTML5 & CSS3. Since I use Wordpress as a foundation for my websites I also want to learn PHP. I've been doing a lot of reading and I am beginning to understand the basic foundations but I really need someone I can run stuff by and have look at my code when I get stuck. Advice about development for Wordpress would also be greatly appreciated. Thank you :)
+
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
