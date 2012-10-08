@@ -321,6 +321,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Kim Prince (KimPrince, [github] (https://github.com/KimPrince)) - Experienced IT consultant based in Sydney, Australia (http://www.kimprince.com).  Have been working in a hands-on capacity with PHP for around 2 years.  Hoping to change the world with a great application but needing to consolidate skills.  Working with Zend Framework, jQuery, CSS and HTML.  Particularly interested in practical experience with patterns and domain modelling.
 
+* Wellington Freire (wellfreire, [github](https://github.com/wellfreire)) - Currently I'm a Junior PHP Developer, from Brazil/Sao Paulo, intending to get hired in next future in a good developing team. So I'm specially interested on evolve my OOP skills, learning about best practices on developing high level systems with the less use of frameworks or even without any of them. I have a reading list which includes some books about OOP and Design Patterns, and would be great having a mentor who could guide my studies and help with good practical tips about these subjects. Of course there are many other subjects I'm interested in, like Webservices, REST, TDD and so on, but first of all I need feel myself secure on working with OOP. Sorry for some possible english mistakes.
+
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
