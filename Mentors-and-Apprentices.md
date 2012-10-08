@@ -315,6 +315,9 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Jennifer A Scroggins (ravenwilde, [github](https://github.com/ravenwilde)) - I am a largely self taught web designer proficient in XHTML & CSS and I am starting to get into HTML5 & CSS3. Since I use Wordpress as a foundation for my websites I also want to learn PHP. I've been doing a lot of reading and I am beginning to understand the basic foundations but I really need someone I can run stuff by and have look at my code when I get stuck. Advice about development for Wordpress would also be greatly appreciated. Thank you :)
 
+* Kim Prince (KimPrince, [github] (https://github.com/KimPrince)) - Experienced IT consultant based in Sydney, Australia (http://www.kimprince.com).  Have been working in a hands-on capacity with PHP for around 2 years.  Hoping to change the world with a great application but needing to consolidate skills.  Working with Zend Framework, jQuery, CSS and HTML.  Particularly interested in practical experience with patterns and domain modelling.
+
+
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
