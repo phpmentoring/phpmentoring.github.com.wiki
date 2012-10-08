@@ -321,7 +321,6 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Kim Prince (KimPrince, [github] (https://github.com/KimPrince)) - Experienced IT consultant based in Sydney, Australia (http://www.kimprince.com).  Have been working in a hands-on capacity with PHP for around 2 years.  Hoping to change the world with a great application but needing to consolidate skills.  Working with Zend Framework, jQuery, CSS and HTML.  Particularly interested in practical experience with patterns and domain modelling.
 
-
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
