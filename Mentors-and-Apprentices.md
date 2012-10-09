@@ -323,6 +323,9 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Wellington Freire (wellfreire, [github](https://github.com/wellfreire)) - Currently I'm a Junior PHP Developer, from Brazil/Sao Paulo. I'm specially interested on evolve my OOP skills, learning about best practices on developing high level systems with the less use of frameworks or even without any of them. I have a reading list which includes some books about OOP and Design Patterns, and would be great having a mentor who could guide my studies and help with good practical tips about these subjects. Of course there are many other subjects I'm interested in, like Webservices, REST, TDD and so on, but first of all I need feel myself secure on working with OOP. Sorry for some possible english mistakes.
 
+* Dan OBoyle (Selfcommit, [github](https://github.com/selfcommit)) - Working as a systems admin that likes to code, I have a solid grasp on non Object Oriented PHP, but would really like to grow into understanding best practices for professional PHP use.   I'm extremely interested in better understanding PHP as it applies to javascript, jquery and ajax interactions.  
+I've built several in house solutions for work, and am very familiar with the Vanilla forums project. 
+
 ## Currently Paired
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
