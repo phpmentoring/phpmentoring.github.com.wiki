@@ -99,6 +99,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* Tyler Etters (tyleretters, [github](https://github.com/tyleretters)), tyler@cubicleninjas.com - Chicago based & twenty-something; BFA in Graphic Design & jumped ship to join the development world. I'm self taught. I've built several webapps, an iPad webapp or two, and dozens (hundreds?) of websites. Dream in code, etc. I'm the lead developer at Cubicle Ninjas. I have some pretty heavy responsibilities and even heavier ambitions. I consider myself a n00b and strive to learn something new everyday. Some of my tools include OSX, PHP5.4, LAMP, JS, SASS, git, BBedit, Alfred and post-rock. I'm just getting into unit testing and proper documentation techniques. I think I'm looking for a compassionate and brutal mentor, but could be wrong. Ideally I'd love to meet weekly in person, starting immediately. I'm interested in learning advanced OOP, application design, database architecture, unit testing, best practices, and deployment techniques (the fun stuff!). Compensation is on the table.
+
 * Dan Wade (danjswade, [github] (https://github.com/danjswade)) - I'm 28 self taught on HTML and CSS. I've only just started looking at PHP so am very new and a total beginner, however I pick things up very quickly and am VERY keen to learn. I'm currently an account but one day hope to make the move over.
 Currently I'm using online tutorials to further my knowledge, using [PHP Essentials] (http://www.techotopia.com/index.php/PHP_Essentials) as my starting block. 
 So I would be very grateful for a mentor who would like to help me grow and nurture my potential.
