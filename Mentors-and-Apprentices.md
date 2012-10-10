@@ -107,8 +107,6 @@ So I would be very grateful for a mentor who would like to help me grow and nurt
 
 * Mike Henken (mikehenken, [github](https://github.com/mikehenken)) - I am a 22 year old self taught intermediate php developer. I have been working with php full time for about a year and a half. I have been working with web design for about 5 years. I had to learn php quite quickly for my current job, and in doing so I did not learn as much as I could about design patterns, structures, organization and general proper coding standards. I am sharp and more than willing to learn. I am very interested in open source software and already have 12 open source scripts on GitHub which I developed. I am in charge of quite a large application at my current job, and at its current state, I am rather nervous about future expansion. I would love some mentoring on how to improve this system and also in what ways my public repos can be improved. I would greatly appreciate having the opportunity of learning from a more experienced programmer.
 
-* Igor Flista (iflista, [github](https://github.com/iflista), [twitter](https://twitter.com/iflista)) - I'm inexperienced PHP developer living in Ukraine. My PHP learning experience consists of two books [PHP For The Web](http://www.peachpit.com/store/product.aspx?isbn=0132575167) and [PHP Solutions](http://www.apress.com/9781430232490), translation [PHP: The Right Way](http://www.phptherightway.com) into Ukrainian and few custom modules I built for [Drupal](http://drupal.org). I need mentor to help me build essential qualities as developer to become future PHP rockstar.
-
 * Agustin Villalba (aguvillalba, [github](https://github.com/aguvillalba), [twitter](https://twitter.com/phpsblog)) - I am a 5 years experienced PHP developer and I am looking for an advanced mentoring. I have experience in pure PHP and in CodeIgniter framework and I'm very familiar to MVC, Front Controller and many patterns but I think you always can learn more. I am pretty sure that here there are a lot of people that know much more than me and can help me to improve my PHP skills.
 
 * Shane McCormick (scm22ri, [github](https://github.com/scm22ri), [twitter](https://twitter.com/scm22ri)) I am a novice at PHP and MYSQL. I am currently learning using youtube videos, but this is inadequate. I have reached a plateau with this type of instruction and need further quality direction. I am interested in developing websites using this php and MYSQL programming languages.  I'd like to increase my knowledge so I can be more self sufficient.  I am basically an open book and would work very hard for the understanding mentor.
@@ -329,6 +327,7 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 I've built several in house solutions for work, and am very familiar with the Vanilla forums project. 
 
 ## Currently Paired
+* elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
