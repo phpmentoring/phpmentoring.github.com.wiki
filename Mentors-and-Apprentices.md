@@ -328,6 +328,8 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 * Dan OBoyle (Selfcommit, [github](https://github.com/selfcommit)) - Working as a systems admin that likes to code, I have a solid grasp on non Object Oriented PHP, but would really like to grow into understanding best practices for professional PHP use.   I'm extremely interested in better understanding PHP as it applies to javascript, jquery and ajax interactions.  
 I've built several in house solutions for work, and am very familiar with the Vanilla forums project. 
 
+* Connie Ribas (IndieConnie, [github](https://github.com/IndieConnie)) - I have been building my WordPress sites and running into PHP challenges. I feel like the websites are held together with baling wire and duct tape. The way I see it, I need to be able to read PHP and understand what it is doing and be able to go in and un-muck it when needed, or edit it to make stuff work together. Probably would be good to learn some CSS too. And I want to do it all well - with long term in mind, so best practices. I have taken an Intro to Programming class a long time ago. I dig tediosity.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
