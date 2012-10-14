@@ -330,6 +330,8 @@ I've built several in house solutions for work, and am very familiar with the Va
 
 * Connie Ribas (IndieConnie, [github](https://github.com/IndieConnie)) - I have been building my WordPress sites and running into PHP challenges. I feel like the websites are held together with baling wire and duct tape. The way I see it, I need to be able to read PHP and understand what it is doing and be able to go in and un-muck it when needed, or edit it to make stuff work together. Probably would be good to learn some CSS too. And I want to do it all well - with long term in mind, so best practices. I have taken an Intro to Programming class a long time ago. I dig tediosity.
 
+* Mike Funk (mikedfunk, [github](https://github.com/mikedfunk)) - I'm an intermediate web developer with lots of experience in CodeIgniter and JQuery. I'd like to take my skills to the next level and learn things like Zend Framework, Nginx, MongoDB, Oauth2, Chef, Vim, Redis, Node.js, Ruby on Rails, Selenium, and get better at Git, QUnit, and PHPUnit. I'm eager to learn and teachable.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
