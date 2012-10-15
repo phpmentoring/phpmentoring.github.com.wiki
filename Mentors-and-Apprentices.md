@@ -332,6 +332,8 @@ I've built several in house solutions for work, and am very familiar with the Va
 
 * Mike Funk (mikedfunk, [github](https://github.com/mikedfunk)) - I'm an intermediate web developer with lots of experience in CodeIgniter and JQuery. I'd like to take my skills to the next level and learn things like Zend Framework, Nginx, MongoDB, Oauth2, Chef, Vim, Redis, Node.js, Ruby on Rails, Selenium, and get better at Git, QUnit, and PHPUnit. I'm eager to learn and teachable.
 
+* Gonzalo González Mora (GonzaloGM, [github](https://github.com/GonzaloGM)) - I'm a self-taught web designer with knowledge in HTML+CSS who has dabbled in PHP (also self-taught), trying to learn it the right way. My interests are OOP, design patterns, best practices, debugging and testing, security, version control and web development related stuff like Javascript, jQuery, database design, SQL, Git, Wordpress development, etc. My goal is to be a front-end developer with a strong understanding of PHP.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
