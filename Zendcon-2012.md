@@ -4,3 +4,4 @@ If you're going to be attending zendcon 2012 or will be in the area (we can go h
 
 * Elizabeth M Smith
 * Jeff Carouth
+* Evan Coury
