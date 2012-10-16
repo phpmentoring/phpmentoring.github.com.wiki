@@ -341,7 +341,6 @@ I've built several in house solutions for work, and am very familiar with the Va
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
-* enygma (mentor) / diegoholiveira (apprentice) - php architecture / testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
 * epixa/Court (mentor) / cordoval (apprentice) - php OOP and up
 * epixa/Court (mentor) / ceegu (apprentice) - Symfony2, OOP, git and project workflow
