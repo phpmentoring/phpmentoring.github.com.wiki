@@ -5,7 +5,7 @@ If your email address is not available via your GitHub profile, please leave it 
 Once you have added yourself to the list, take a look through the list to see if anyone might be a good match for you. We'll try to match people up, but your best bet is to help yourself.
 
 Format:  
-```* <Name Here>(<Username>, [github](https://github.com/<pagelink>)) - <'Note Here'>```
+```* <Tonis Laasik>(<kalevipoeg>, [github](https://github.com/<pagelink>)) - <'lf a mentor who has time to help a dude, who is trying to learn PHP after work. (uber noob here :p)'>```
 
 
 
