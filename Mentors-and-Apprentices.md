@@ -338,6 +338,8 @@ I've built several in house solutions for work, and am very familiar with the Va
 
 * Gonzalo González Mora (GonzaloGM, [github](https://github.com/GonzaloGM)) - I'm a self-taught web designer with knowledge in HTML+CSS who has dabbled in PHP (also self-taught), trying to learn it the right way. My interests are OOP, design patterns, best practices, debugging and testing, security, version control and web development related stuff like Javascript, jQuery, database design, SQL, Git, Wordpress development, etc. My goal is to be a front-end developer with a strong understanding of PHP.
 
+* Mayur Patil (ramlaxman,[github](https://github.com/ramlaxman),[stackoverflow](http://stackoverflow.com/users/1528044/rammayur),[twitter](https://twitter.com/RamMayur),[g+](https://plus.google.com/u/0/107426396312814346345/)) - I'm a ME computer engineering student and interested in learning tweaks and turns of PHP with novice self-learned knowledge of HTML+CSS and bit of Java. I am interested in learning new things.My goal is to become "expert" in Java and PHP. Seeking for great people guidance.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
@@ -367,4 +369,5 @@ I've built several in house solutions for work, and am very familiar with the Va
 * mikushi (mentor) / NickWebbster (apprentice) - OOP, best practices, application architecture
 * scottmattocks (mentor) / softwaretech (apprentice) - Code organization, coding efficiency, frameworks
 * tobiassjosten (mentor) / gregormck (apprentice) - TDD, OOP, best practices
-* cballou (mentor) Alan Contreras (apprentice) - Security (Wordpress, AJAX), Wordpress plugin development
+* cballou (mentor)/ Alan Contreras (apprentice) - Security (Wordpress, AJAX), Wordpress plugin development
+* mcgarvie (mentor)/ ramlaxman(apprentice)- All about PHP development,OOP, frameworks.
