@@ -15,8 +15,11 @@ Chris Hartjes, IRC: GrmpyProgrammer, Blog: [The Keyboard][the_keyboard], Twitter
 [the_keyboard]: http://www.littlehart.net/atthekeyboard/
 [twitter_grmpyprogrammer]: https://twitter.com/grmpyprogrammer
 
+Davey Shafik, IRC: dshafik, Blog: [DaveyShafik.com][daveyshafik], Twitter: [@dshafik][twitter_dshafik]
+[daveyshafik]: http://daveyshafik.com
+[twitter_dshafik]: https://twitter.com/dshafik
+
 Jacob Mather, IRC: jmather, Blog: [It's Majax][its_majax], Twitter: [@thejmather][twitter_thejmather]
 [its_majax]: http://jmather.com
 [twitter_thejmather]: https://twitter.com/thejmather
-
 
