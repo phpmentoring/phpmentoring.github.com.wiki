@@ -23,3 +23,6 @@ Jacob Mather, IRC: jmather, Blog: [It's Majax][its_majax], Twitter: [@thejmather
 [its_majax]: http://jmather.com
 [twitter_thejmather]: https://twitter.com/thejmather
 
+Eric Hogue, IRC: EricHogue, Blog: [erichogue.ca][erichogue], Twitter: [@ehogue][twitter_ehogue]
+[erichogue]: http://erichogue.ca/
+[twitter_ehogue]: https://twitter.com/ehogue
