@@ -1,5 +1,5 @@
 # Mentors and Apprentices
-If you are interested in mentoring or being mentored, please [add your name](https://github.com/phpmentoring/phpmentoring.github.com/wiki/Mentors-and-Apprentices/_edit) to the respective list below, including a short description of your goals in being a mentor or apprentice. Signing up puts you under no obligation to accept a mentor or apprentice; it simply gives us an indication of who might be interested.  
+If you are interested in mentoring or being mentored, please [Mark Marino](https://github.com/phpmentoring/phpmentoring.github.com/wiki/Mentors-and-Apprentices/_edit) to the respective list below, including a short description of your goals in being a mentor or apprentice. Signing up puts you under no obligation to accept a mentor or apprentice; it simply gives us an indication of who might be interested.  
 If your email address is not available via your GitHub profile, please leave it here, or make yourself available in the [IRC channel](http://webchat.freenode.net/?channels=phpmentoring&uio=MTE9MjI2dd).
 
 Once you have added yourself to the list, take a look through the list to see if anyone might be a good match for you. We'll try to match people up, but your best bet is to help yourself.
@@ -96,6 +96,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 * Agustin Villalba (aguvillalba, [github](https://github.com/aguvillalba), [twitter](https://twitter.com/phpsblog)) - I am a 5 years experienced PHP developer self-taught and I love challenges. I think I can help beginners or mid-level developers. I have many experience in CodeIgniter framework (CI), MySQL database design, design patterns, Javascript/jQuery, CSS 2 or 3, and HTML5 and 4.
 
 ## Apprentices Currently Accepting Mentors
+
+* **Mark Marino** [twitter] (http://twitter.com/_MarkMarino) I am an IT/web development student with basic knowledge of HTML and CSS. I've dabbled in Java (eclipse), and a bit more in .NET (VB). I just recently tried PHP on NetBeans and was instantly hooked. I've been following some videos on lynda.com, and am looking to dive into PHP full-force. I run a WordPress blog, but have no interest in design. Anyone who's looking to mentor someone like a blank sheet of paper, I'm your guy. I'm a hard-working, determined self-starter.  
 
 * **Andre Venter** (thinkadoo, [github](https://github.com/thinkadoo)) - I have worked with PHP 5 for 3 years mostly for backend tasks. I am familiar with MySQL. I have used CodeIgniter but need help with good architecture decision making. I would like to be good at OOP and TDD. I would also like to learn to work in a more "current" way - PHP 5.4. Maybe a Micro Framework and Packagist approach (I am focussed and determined to contribute to open source projects).
 
