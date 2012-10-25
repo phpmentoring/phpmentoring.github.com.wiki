@@ -33,7 +33,7 @@ Format:
 
 * Daniel Cousineau (dcousineau, [github](https://github.com/dcousineau)) - Accepting developers of beginning to intermediate level in PHP, JavaScript for PHP developers (jQuery, Underscore, Backbone, etc), speaking (from User Groups to Large Conferences), etc.
 
-* Joseph Crawford (jcrawford, [github](https://github.com/jcrawford)) - accepting beginner / intermediate php developers who wish to advance skills further.  Can teach basic to advanced PHP but will also venture down OOP and Design Patterns if and when the apprentice is ready.
+* Joseph Crawford (jcrawford, [github](https://github.com/jcrawford)) - accepting beginner / intermediate php developers who wish to advance skills further.  Can teach basic to advanced PHP but will also venture down OOP and Design Patterns if and when the apprentice is ready.  I can also cover topics such as Basic/Intermediate PHPUnit, PHPDocumentor, Writing clean code.
 
 * Pim Elshoff (pelshoff, [github](https://github.com/pelshoff)) - Accepting beginner and intermediate developers. I'm interested in teaching clean code practises and can help with programming and writing about OOP and PHP.
 
