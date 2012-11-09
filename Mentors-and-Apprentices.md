@@ -344,6 +344,8 @@ I've built several in house solutions for work, and am very familiar with the Va
 
 * **itsMontoya** ([github](https://github.com/itsmontoya)) - I'm primarily a front end developer who specializes in Javascript. I am passionate about learning and I would like my backend skills to match my front-end abilities. I am most interested in learning about Authentication systems.
 
+* Oliver (orose, [github](https://github.com/oprose)) - Been doing PHP for a while, but need to find someone to help push my skills to the next level. Never used Git for anything but version control is not a total mystery. Need to make the jump to non-trivial OOP, and pick up any required background knowledge.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
