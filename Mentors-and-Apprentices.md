@@ -95,6 +95,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* **Alejandro Botero**(thegoodvibe, [github](https://github.com/thegoodvibe)) - I graduated with a major in Information systems. I have dabbled with Java, and finally ending with learning PHP for a temporary work project. I know enough of the language, but i want to build some experience with real life projects, and honestly have no idea where to start. Completely self-taught, and I enjoy working on any programming project. Any other questions I will gladly answer, and looking forward to being mentored and hopefully one day returning the favor.
+
 * **Mark Marino** [twitter] (http://twitter.com/_MarkMarino) I am an IT/web development student with basic knowledge of HTML and CSS. I've dabbled in Java (eclipse), and a bit more in .NET (VB). I just recently tried PHP on NetBeans and was instantly hooked. I've been following some videos on lynda.com, and am looking to dive into PHP full-force. I run a WordPress blog, but have no interest in design. Anyone who's looking to mentor someone like a blank sheet of paper, I'm your guy. I'm a hard-working, determined self-starter.  
 
 * **Andre Venter** (thinkadoo, [github](https://github.com/thinkadoo)) - I have worked with PHP 5 for 3 years mostly for backend tasks. I am familiar with MySQL. I have used CodeIgniter but need help with good architecture decision making. I would like to be good at OOP and TDD. I would also like to learn to work in a more "current" way - PHP 5.4. Maybe a Micro Framework and Packagist approach (I am focussed and determined to contribute to open source projects).
