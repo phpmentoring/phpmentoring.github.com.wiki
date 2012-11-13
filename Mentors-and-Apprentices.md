@@ -348,7 +348,7 @@ I've built several in house solutions for work, and am very familiar with the Va
 
 * Oliver (orose, [github](https://github.com/oprose)) - Been doing PHP for a while, but need to find someone to help push my skills to the next level. Never used Git for anything but version control is not a total mystery. Need to make the jump to non-trivial OOP, and pick up any required background knowledge.
 
-* <Tom Sullivan>(<tommyent>, [github](https://github.com/tommyent>)) - I currently do sys admin, front end development and build drupal sites. My php skills consist of hacking things together to get them to work. I want to learn to write clean and clear code so I can start being more productive/efficient and would love to really start giving back to the communities that have given me so much. Interested in best practices, coding standards, OOP, and everything in between.
+* Tom Sullivan ([github](https://github.com/tommyent)) - I currently do sys admin, front end development and build drupal sites. My php skills consist of hacking things together to get them to work. I want to learn to write clean and clear code so I can start being more productive/efficient and would love to really start giving back to the communities that have given me so much. Interested in best practices, coding standards, OOP, and everything in between.
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
