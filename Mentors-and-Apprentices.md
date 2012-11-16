@@ -350,6 +350,8 @@ I've built several in house solutions for work, and am very familiar with the Va
 
 * Tom Sullivan ([github](https://github.com/tommyent)) - I currently do sys admin, front end development and build drupal sites. My php skills consist of hacking things together to get them to work. I want to learn to write clean and clear code so I can start being more productive/efficient and would love to really start giving back to the communities that have given me so much. Interested in best practices, coding standards, OOP, and everything in between.
 
+* **anomander** ([github](https://github.com/hostyle)) - Located in Western Europe, the sole coder in a small web company using procedural php for the past 8 years. I've been stuck using php 4.x for far too long. For my own sanity, I need to move onto php5 and get to grips with OOP, unit testing, design patterns, MVC, git and other modern practices. I'm completely self taught and usually a fast learner, but I am finding some aspects of OOP completely baffling. I've been reading "PHP 5 Objects, Patterns, and Practice: Matt Zandstra" and I understand a lot of the how, but very little of the why. If someone can help me figure that out I'm pretty sure the rest will come more easily. I'm not looking for a hand holder, just someone to discuss concepts and perhaps suggest projects that will help me get a grasp on what I am missing.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
