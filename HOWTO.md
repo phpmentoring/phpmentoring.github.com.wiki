@@ -14,6 +14,6 @@ Mentoring is not too dissimilar from dating. Which makes PHPMentoring a bit like
 * Be Patient. We all have some sembalance of a life and might be busy.
 * Be Prompt. A corollary to the previous one, try to be as prompt as possible getting back to the person that contacted you, they are busy as well and have made the effort to reach out to you.
 
-## What Next
+## What's Next
 
 Once you have found a mentor or apprentice the two of you need to sit down and outline the goals of your time together. What you hope to learn/teach, how often and when you two could meet. This is outlined more fully at http://phpmentoring.org/guidelines.html
