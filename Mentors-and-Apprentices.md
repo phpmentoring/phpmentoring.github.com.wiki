@@ -360,6 +360,8 @@ I've built several in house solutions for work, and am very familiar with the Va
 
 * **Praveen R** (praveenbhat, [github](https://github.com/praveenbhat))Hello, I am a front end designer and I have been dabbling with some programming in python. But PHP for me has been tough and I am not able to continue beyond creating functions, maybe it is because I am unable to focus. So I need someone to mentor me. Any help will appreciated. I can be reached on praveenbhat75 AT gmail DOT com
 
+* **Alex V** ([github](https://github.com/nameIdNull)) I've been working in the web development industry for 2 years now and I find myself overwhelmed by the things that are happening in this domain. I am a self taught programmer that works mostly with PHP build-in MVC frameworks (codeigniter, symfony) and Javascript libraries (jQuery, backbone). I wish to learn how to choose a good design pattern,  make efficient architectures for applications and start working in a test driven development environment. 
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
