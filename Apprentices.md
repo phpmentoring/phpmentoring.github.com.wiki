@@ -11,6 +11,8 @@ Format:
 
 ## Mentors Currently Accepting an Apprentice
 
+* Lee-Irvin Farmer (leeirvin, [github](https://github.com/leeirvin)). Junior Web Developer, recently started learning/coding PHP and have about six months working experience. I am asking on any mentor willing to help me in gaining not only confidence but also structure in my coding skills. I am keen on any help I can get and in the bright future also help others in need.
+
 * Brian McGarvie (mcgarvie, [github](https://github.com/mcgarvie)). Lead Developer, been working with PHP from PHP3 - around 12 or more years. Willing to help out all levels from beginner to those transitioning from other platforms. Experienced in architecture of extremely complex and scalable sites, as well as simple stuff. Happy to give guidance to all thing webby and PHP-related (design patterns, source control, fluffy UI & UX stuff, database design etc etc).
 
 * Nilam Doctor (nilamdoc, [github](https://github.com/nilamdoc)). Freelance, Business Lead, I am 50+ and working in the web world since I was 24. It has been an experience. I want to share what I have learned. You can call me on any platform. I will be able to guide you. Have been working from India on many projects. Recently I am on Lithium, MongoDB.
