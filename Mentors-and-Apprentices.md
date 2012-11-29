@@ -11,8 +11,6 @@ Format:
 
 ## Mentors Currently Accepting an Apprentice
 
-* Lee-Irvin Farmer (leeirvin, [github](https://github.com/Lee-Irvin)). Junior Web Developer, recently started learning/coding PHP and have about six months working experience. I am asking on any mentor willing to help me in gaining not only confidence but also structure in my coding skills. I am keen on any help I can get and in the bright future also help others in need.
-
 * Brian McGarvie (mcgarvie, [github](https://github.com/mcgarvie)). Lead Developer, been working with PHP from PHP3 - around 12 or more years. Willing to help out all levels from beginner to those transitioning from other platforms. Experienced in architecture of extremely complex and scalable sites, as well as simple stuff. Happy to give guidance to all thing webby and PHP-related (design patterns, source control, fluffy UI & UX stuff, database design etc etc).
 
 * Nilam Doctor (nilamdoc, [github](https://github.com/nilamdoc)). Freelance, Business Lead, I am 50+ and working in the web world since I was 24. It has been an experience. I want to share what I have learned. You can call me on any platform. I will be able to guide you. Have been working from India on many projects. Recently I am on Lithium, MongoDB.
@@ -366,6 +364,8 @@ I've built several in house solutions for work, and am very familiar with the Va
 * **Praveen R** (praveenbhat, [github](https://github.com/praveenbhat))Hello, I am a front end designer and I have been dabbling with some programming in python. But PHP for me has been tough and I am not able to continue beyond creating functions, maybe it is because I am unable to focus. So I need someone to mentor me. Any help will appreciated. I can be reached on praveenbhat75 AT gmail DOT com
 
 * **Alex V** ([github](https://github.com/nameIdNull)) I've been working in the web development industry for 2 years now and I find myself overwhelmed by the things that are happening in this domain. I am a self taught programmer that works mostly with PHP build-in MVC frameworks (codeigniter, symfony) and Javascript libraries (jQuery, backbone). I wish to learn how to choose a good design pattern,  make efficient architectures for applications and start working in a test driven development environment. 
+
+* Lee-Irvin Farmer (leeirvin, [github](https://github.com/Lee-Irvin)). Junior Web Developer, recently started learning/coding PHP and have about six months working experience. I am asking on any mentor willing to help me in gaining not only confidence but also structure in my coding skills. I am keen on any help I can get and in the bright future also help others in need.
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
