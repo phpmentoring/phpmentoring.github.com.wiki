@@ -382,6 +382,7 @@ I've built several in house solutions for work, and am very familiar with the Va
 * EricHogue (mentor) / wissem (apprentice) - TDD, OOP, PHP architecture 
 * dogmatic69 (mentor) / BigHeadCreations (apprentice) - CakePHP, OOP
 * mfrost503 (mentor) / mindyk (apprentice) - OOP, Frameworks, best practices
+* mfrost503 (mentor) / tyleretters (apprentice) - World Domination
 * mfrost503 (mentor) / jasonamyers (apprentice) - TDD, OOP, Design Patterns
 * EricHogue (mentor) / dprvig (apprentice) - TDD, OOP, CI
 * Davey (mentor) / EricHogue (apprentice) - Career, Best practices, public speaking
