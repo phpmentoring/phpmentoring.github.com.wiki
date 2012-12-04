@@ -368,6 +368,10 @@ I've built several in house solutions for work, and am very familiar with the Va
 * Lee-Irvin Farmer (leeirvin, [github](https://github.com/Lee-Irvin)). Junior Web Developer, recently started learning/coding PHP and have about six months working experience. I am asking on any mentor willing to help me in gaining not only confidence but also structure in my coding skills. I am keen on any help I can get and in the bright future also help others in need.
 
 * Mohammad Danish (DanisHack, [github](https://github.com/DanisHack)). I am a computer science and mathematics student and i love web. I have experience with C, and core & advanced Java, i mostly code using java. I am currently working on two facebook apps using php. I have basic knowledge of php but i am looking to hone my skills in php to a expert level. Api development, mashup development, web services, web intelligence, Big data, interests me. I really want to dive into PHP to make my web development experience more robust. I want to learn different frameworks(Zend, Symfony), mangoDB, CakePHP etc etc etc..
+
+* **Eric** (coderabbi, [github](https://github.com/coderabbi)). I am an aspiring intermediate web application developer seeking a mentor to offer guidance specifically in the areas of general best practices, Object-Oriented PHP, Test-Driven Development and Architectural Design Patterns.  Though self-taught, I have several years experience working with MVC frameworks developing web applications and currently maintain two legacy enterprise applications in addition to serving as the technical lead on a new SaaS project.  I feel, however, that I am trapped in the freelance/remote bubble and require interaction with a seasoned professional in order to grow my craft further, a goal to which I am fully committed.
+
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
