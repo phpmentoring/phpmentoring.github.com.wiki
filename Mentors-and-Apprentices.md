@@ -371,6 +371,8 @@ I've built several in house solutions for work, and am very familiar with the Va
 
 * **Eric** (coderabbi, [github](https://github.com/coderabbi)). I am an aspiring intermediate web application developer seeking a mentor to offer guidance specifically in the areas of general best practices, Object-Oriented PHP, Test-Driven Development, Design Patterns, Enterprise/Web Application Architecture and Scaling.  Though self-taught, I have several years experience working with MVC frameworks developing web applications and currently maintain two legacy enterprise applications in addition to serving as the technical lead on a new SaaS project.  I feel, however, that I am trapped in the freelance/remote bubble and require interaction with a seasoned professional in order to grow my craft further, a goal to which I am fully committed.
 
+* **Mike D.** (poisonarms, [github](https://github.com/poisonarms) [email](mailto:madunay@gmail.com)) I am a 25 year old self taught developer. I have been writing code for the past 2 years. I would consider myself intermediate and I am just looking to better my skill set in PHP. I specifically would like to learn standards of designing applications for deployment and maintenance. I would like to learn how to secure my scripts. The most advanced script I have written is a small blog engine which is quite insecure, but comes with an installation script. I eventually would like to learn enough to the point that I am comfortable applying for a development job and feel as though I would be able to meet deadlines.
+
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
