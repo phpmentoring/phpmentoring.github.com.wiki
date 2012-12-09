@@ -373,6 +373,9 @@ I've built several in house solutions for work, and am very familiar with the Va
 
 * **Mike D.** (poisonarms, [github](https://github.com/poisonarms) [email](mailto:ekimdunaway@gmail.com)) I am a 25 year old self taught developer. I have been writing code for the past 2 years. I would consider myself intermediate and I am just looking to better my skill set in PHP. I specifically would like to learn standards of designing applications for deployment and maintenance. I would like to learn how to secure my scripts. The most advanced script I have written is a small blog engine which is quite insecure, but comes with an installation script. I eventually would like to learn enough to the point that I am comfortable applying for a development job and feel as though I would be able to meet deadlines.
 
+* **Weldan Jamili** (weldan, [github](https://github.com/weldan) [email](mailto:mweldan@gmail.com) [weblog](http://mweldan.com)) 
+I prefer myself as a coder. Self taught, been working with PHP as programmer since 2010. jQuery fan boy. I would consider myself as beginner. Looking forward to know about design pattern and testing driven development. Looking forward to get experiences working with professional.   
+
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
