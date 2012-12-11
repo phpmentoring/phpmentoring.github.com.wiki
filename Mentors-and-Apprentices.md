@@ -380,6 +380,9 @@ I prefer myself as a coder. Self taught, been working with PHP as programmer sin
 
 * **Angel Guevara** (faryshta, [github](https://github.com/faryshta) [email](mailto:angeldelcaos@gmail.com)) - Self taught programmer looking to formalize my knowledge and expand it as far as it can. I want to learn about Design Patterns, NoSQL, the new OOP in php 5.3 and 5.4 but mostly learn the good practices on several fields and being able to help too. I have worked without frameworks for many years, I started to learn to use RainTPL  and RainFramework recently and I contribute a little in those projects but I want to be able to do more.
 
+* **Daan Janssens** (Quitta, [github](https://github.com/DJanssens) ) - 
+I'm student at my university with a bachelor degree and working on my master degree as I speak. I learned alot of programming languages.(to name a few: c++,java,haskell,lisp,prolog) and learned alot of theoretical stuff like networking, distributed systems, algortihms,.. But I lack some webprogramming skills, because we never went deep into that. I have used php/sql/html/css and some js before, but it was more or less trial and error. I want to do better then that! I'm looking for a mentor who can guide me trough this. It would also be awesome if my mentor has some opensource experience, that he/she is willing to share. Kind regards. Daan
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
