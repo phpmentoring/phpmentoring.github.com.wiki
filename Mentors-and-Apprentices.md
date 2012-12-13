@@ -383,6 +383,9 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Kilian Schuster (DuRa, [github](https://github.com/pwnz0r)) - I'm a 21 year old self-taught PHP Developer from Germany with 2 years of experience. I have some skills in Front-End development with HTML and CSS, OOP PHP, some basic skills in Javascript with jQuery, MySQL and Debian. I've already written a basic MVC-Framework with some basic functions like DB Management with PDO, a little Session Management and some kind of SEO-Link Management. I would like to learn some more about test-driven development, especially with PHPUnit, strategies of implement security mechanisms, proper use of OOP Javascript with using jQuery, Database concepts, Best-practises in PHP and so on.
 
+* Margaret Staples (deadlugosi, [github](https://github.com/mstaples)) - I have a bizarre smattering of experience but just started attempting to take myself seriously as a programmer about a year and a half ago.  I've been working on a single project in the Symfony2 framework since October of last year (a web game).  A mentor with a strong understanding of Symfony2 and javascript as well as php would be really great.  I know there's all sorts of 'fundamentals' I'm probably unaware of and I'd really like help figuring out what those are and finding the best resources to correct my deficiencies.
+
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
