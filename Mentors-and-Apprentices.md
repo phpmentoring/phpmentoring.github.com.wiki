@@ -98,7 +98,7 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
-* **Akshay Katyal** ([github](http://github.com/MrDhat) [twitter](http://www.twitter.com/MrDHat) [email](mailto:ktyaks@gmail.com)) . I am a novice PHP developer looking for a mentor who can help with OOP principles in PHP and share some good practices. I would also like to learn about design patterns and how APIs are designed in PHP 
+* **Akshay Katyal** (MrDHat, [github](http://github.com/MrDhat), [twitter](http://www.twitter.com/MrDHat), [email](mailto:ktyaks@gmail.com)) . I am a novice PHP developer looking for a mentor who can help with OOP principles in PHP and share some good practices. I would also like to learn about design patterns and how APIs are designed in PHP 
 
 * **Joseph Crawford** ([github](http://github.com/jcrawford) [twitter](http://www.twitter.com/josephcrawford) [email](mailto:info@josephcrawford.com))  I am looking for a mentor who could train me on Zend Framework 2.  I am a contributor and have used Zend Framework 1 but was by far an internal expert.  I would love to be able to understand as much as you could teach me about Zend Framework 2.  While you mentor me I will also be contributing to the project.  I have just started contributing but have made the Zend Http Client work properly with Cookie Persistance.  If you think you would be a good teacher please contact me.  NOTE:  I am not looking for someone to just say hey go do this, I am looking for someone to have 1 on 1 sessions with me going over components in ZF2 and then I can take that information and start working on a a few things to learn.
 
