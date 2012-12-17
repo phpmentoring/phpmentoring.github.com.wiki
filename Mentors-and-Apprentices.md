@@ -389,6 +389,7 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Margaret Staples (deadlugosi, [github](https://github.com/mstaples)) - I have a bizarre smattering of experience but just started attempting to take myself seriously as a programmer about a year and a half ago.  I've been working on a single project in the Symfony2 framework since October of last year (a web game).  A mentor with a strong understanding of Symfony2 and javascript as well as php would be really great.  I know there's all sorts of 'fundamentals' I'm probably unaware of and I'd really like help figuring out what those are and finding the best resources to correct my deficiencies.
 
+* Fernando Venturello (fossilk, [github](https://github.com/fossilk)) - Looking forward to getting my ass kicked on PHP: Performance, Security and Scalability. I feel I have learned some bad habits along the way and need someone else's insight and brains to be able to get a better appreciation and understanding of the latest that PHP has to offer.
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
