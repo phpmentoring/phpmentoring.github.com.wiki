@@ -391,6 +391,9 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Fernando Venturello (fossilk, [github](https://github.com/fossilk)) - Looking forward to getting my ass kicked on PHP: Performance, Security and Scalability. I feel I have learned some bad habits along the way and need someone else's insight and brains to be able to get a better appreciation and understanding of the latest that PHP has to offer.
 
+Manish Basdeo(manvimal, [github](https://github.com/manvimal)) - Web developer in a development company. Aiming to become become acquainted with evolving technologies and improve skills in jquery, php and css. As well as refine my skills to become the best 
+
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
@@ -427,4 +430,3 @@ I'm student at my university with a bachelor degree and working on my master deg
 * nilamdoctor (mentor) / praveenbhat (apprentice) - PHP basics along with CakePHP.
 * jmather(mentor) / coderabbi(apprentice) - Object-Oriented PHP Architecture & Design Patterns, Test-Driven Development & Career Guidance
 
-Manish Basdeo(manvimal, [github](https://github.com/manvimal)) - Web developer in a development company. Aiming to become become acquainted with evolving technologies and improve skills in jquery, php and css 
