@@ -426,3 +426,5 @@ I'm student at my university with a bachelor degree and working on my master deg
 * jcrawford (mentor) / Wafix (apprentice) - Covering the basics of PHP and mentoring to advance level to intermediate, we will then discuss moving to advanced php mentoring.
 * nilamdoctor (mentor) / praveenbhat (apprentice) - PHP basics along with CakePHP.
 * jmather(mentor) / coderabbi(apprentice) - Object-Oriented PHP Architecture & Design Patterns, Test-Driven Development & Career Guidance
+
+Manish Basdeo(manvimal, [github](https://github.com/manvimal)) - Web developer in a development company. Aiming to become become acquainted with evolving technologies and improve skills in jquery, php and css 
