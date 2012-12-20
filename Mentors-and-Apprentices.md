@@ -396,6 +396,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Manish Basdeo(manvimal, [github](https://github.com/manvimal)) - Web developer in a development company. Aiming to become become acquainted with evolving technologies and improve skills in jquery, php and css. As well as refine my skills to become the best 
 
+* Vinicius Tiago Tavares (jedipinguim, [github](https://github.com/jedipinguim)) - I'm new to PHP world. I would like to increase my knowledge in Best Practices, OO and Symphony.
+
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
