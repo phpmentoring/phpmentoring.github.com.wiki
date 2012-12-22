@@ -398,6 +398,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Vinicius Tiago Tavares (jedipinguim, [github](https://github.com/jedipinguim)) - I'm new to PHP world. I would like to increase my knowledge in Best Practices, OO and Symphony.
 
+* Randi Miller (randi2kewl, [github](https://github.com/randi2kewl)) - Just started my first job working with actual code, yet still in school. I am looking to take my skills to the next level. I would like to learn more about frameworks, learning more about building scalable applications, and get help jumping into some open source projects. I am trying to figure out what my goals should be, so help there would be nice too.
+
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
