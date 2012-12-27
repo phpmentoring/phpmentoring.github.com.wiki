@@ -3,6 +3,6 @@ John Grissom(HeKontrolls, [github](https://github.com/hybridwebdesign)) - <I wou
 
 KimSia([github](https://github.com/simkimsia)) - I want to sign up as Apprentice and Mentor. I have basic PHP skills and I taught PHP web programming in polytechnics. I am probably above a beginner level but less than an expert.
 
-I would like to better my skills in PHP especially when it comes to using PHP quality assurance tools and automated deployment and integration. You can contact me via [twitter](https://twitter.com/SimKimSia) or [G+][https://plus.google.com/111509997047726623122/posts/p/pub]
+I would like to better my skills in PHP especially when it comes to using PHP quality assurance tools and automated deployment and integration. You can contact me via [twitter](https://twitter.com/SimKimSia) or [G+](https://plus.google.com/111509997047726623122/posts/p/pub)
 My time zone is UTC +8.
 
