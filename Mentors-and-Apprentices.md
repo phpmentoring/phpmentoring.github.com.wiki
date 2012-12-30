@@ -96,8 +96,9 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * Agustin Villalba (aguvillalba, [github](https://github.com/aguvillalba), [twitter](https://twitter.com/phpsblog)) - I am a 5 years experienced PHP developer self-taught and I love challenges. I think I can help beginners or mid-level developers. I have many experience in CodeIgniter framework (CI), MySQL database design, design patterns, Javascript/jQuery, CSS 2 or 3, and HTML5 and 4.
 
-## Apprentices Currently Accepting Mentors
+* John Deery (johndeery, [github](https://github.com/JohnDeery) - I have 8 years of experience developing in the *AMP stack (On Windows, Mac and Linux servers) along with jQuery. I am currently working in a classic ASP environment, which gives a nice perspective when coming back to PHP. I am also experienced in developing from ground up using Photoshop, HTML (regular and the new HTML5 stuff), CSS 3, etc. In my spare time I am also an Adjunct Professor in this stuff. If you want to learn to be a well rounded developer, I want to help you.
 
+## Apprentices Currently Accepting Mentors
 
 * **Bob Mahogan** (Mahogan, [github](https://github.com/mahogan)) - Beginner wanting to learn PHP, javascript and other server side functions and web developing.  Experienced with web design using Serif WebPlus, but want to learn how to incorporate higher level programming and coding.  I have many scripts for existing projects and desire to learn how they work and how to customize them to better for web applications.
 
