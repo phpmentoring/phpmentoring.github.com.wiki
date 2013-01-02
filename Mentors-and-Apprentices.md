@@ -405,6 +405,7 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Jonathan Chhabra (Sonicrida, [github](https://github.com/Sonicrida)) - Currently in a web development internship. It's a lot of html and css stuff and I'm looking for a bit of guidance in the areas that I won't be dealing with much there including php, web applications, and wordpress development. I haven't used much php before besides trying to fool around with phpbb plugins a long while ago. I'm also interested in tons of other things and I'm currently trying to teach myself javascript. I've fooled around a bit with ruby and I know a bit of java. I am also interested in any advice pertaining to freelancing or general web design concepts. I'm very open to learning whatever there is for me to learn.
 
+* Dan O'Brien (ThrawnMan, [github](https://github.com/ThrawnMan)) - Self taught, limited understanding of PHP, lacking a solid foundation of OOP or how to structure/organize code.  I've made minor changes to Wordpress plugins and toyed around with APIs from a few different sites, I use a XAMPP setup for testing.  Recently I've looked at Yii framework but open to learning anything.  Interested in both back and front-end programming.
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
