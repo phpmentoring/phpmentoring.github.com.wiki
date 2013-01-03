@@ -407,6 +407,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Dan O'Brien (ThrawnMan, [github](https://github.com/ThrawnMan)) - Self taught, limited understanding of PHP, lacking a solid foundation of OOP or how to structure/organize code.  I've made minor changes to Wordpress plugins and toyed around with APIs from a few different sites, I use a XAMPP setup for testing.  Recently I've looked at Yii framework but open to learning anything.  Interested in both back and front-end programming.
 
+* Leonardo Zavala (<dlz21>, [github](https://github.com/dlz21)) - I have had light experiences with HTML, CSS, JAVA, C#, and PHP. I have been using and developing with the Drupal 7 CMS for the past 6 months. This has given me a chance to dive into a bit of PHP, and although I have done some minor things such as altering forms, and adding CSS classes through PHP, I feel the need to dive much deeper into PHP and learn do things from scratch not just copy/paste/change here or there. My primary goal is to be able to code useful scripts by the summer. My secondary goal is to be able to create my own modules for Drupal by the end of the year. As for long-term goal I would really like to become fluent with programming to create anything that I set my mind to.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
@@ -442,4 +444,3 @@ I'm student at my university with a bachelor degree and working on my master deg
 * jcrawford (mentor) / Wafix (apprentice) - Covering the basics of PHP and mentoring to advance level to intermediate, we will then discuss moving to advanced php mentoring.
 * nilamdoctor (mentor) / praveenbhat (apprentice) - PHP basics along with CakePHP.
 * jmather(mentor) / coderabbi(apprentice) - Object-Oriented PHP Architecture & Design Patterns, Test-Driven Development & Career Guidance
-
