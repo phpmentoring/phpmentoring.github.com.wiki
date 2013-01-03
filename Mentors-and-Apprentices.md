@@ -409,6 +409,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Leonardo Zavala (<dlz21>, [github](https://github.com/dlz21)) - I have had light experiences with HTML, CSS, JAVA, C#, and PHP. I have been using and developing with the Drupal 7 CMS for the past 6 months. This has given me a chance to dive into a bit of PHP, and although I have done some minor things such as altering forms, and adding CSS classes through PHP, I feel the need to dive much deeper into PHP and learn do things from scratch not just copy/paste/change here or there. My primary goal is to be able to code useful scripts by the summer. My secondary goal is to be able to create my own modules for Drupal by the end of the year. As for long-term goal I would really like to become fluent with programming to create anything that I set my mind to.
 
+* **Leam Hall** (IRC:leitz, [github](https://github.com/LeamHall)) What am I looking for in the relationship? Feedback on places my code/skills needs improvement. Guidance on "What to learn next" given my skills and goals. Saying "Go practice some more X and add that to your code" every couple weeks is fine. More [boring detail](https://github.com/LeamHall/LHHealthTracker/wiki/Personal-Goals)
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
