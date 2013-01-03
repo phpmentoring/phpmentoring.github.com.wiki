@@ -102,6 +102,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* **Satish Poul** (satishpoul, [github](https://github.com/satishpoul)) - First of all i am a Beginner in Github so first goal is to learn this Github process and then after that Core php, java-script, OOPS. i am already working on some projects have enough knowledge of PHP and OOPS so that at least can make normal dynamic sites.But its all based on my own knowledge by self-learning . so want to upgrade my coding like professionals or standard.
+
 * **Bob Mahogan** (Mahogan, [github](https://github.com/mahogan)) - Beginner wanting to learn PHP, javascript and other server side functions and web developing.  Experienced with web design using Serif WebPlus, but want to learn how to incorporate higher level programming and coding.  I have many scripts for existing projects and desire to learn how they work and how to customize them to better for web applications.
 
 * **Akshay Katyal** (MrDHat, [github](http://github.com/MrDhat), [twitter](http://www.twitter.com/MrDHat), [email](mailto:ktyaks@gmail.com)) . I am a novice PHP developer looking for a mentor who can help with OOP principles in PHP and share some good practices. I would also like to learn about design patterns and how APIs are designed in PHP 
