@@ -59,7 +59,7 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 * Marcus Recck (recck, [github](https://github.com/recck)) - Accepting new developers looking to learn the basics of PHP, little-experienced developers wanting to practice better methods of problem solving, and developers looking to combine PHP and jQuery into their projects.
 
-* Davey Shafik (Davey, [github](https://github.com/dshafik)) - Accepting all level developers in all areas of userland PHP and related technologies (Javascript, jquery, MySQL, Gearmand, memcached, etc). Also willing to help with writing articles, podcasts etc. Intermediate+ would likely benefit most. Willing to accept an intermediate apprentice to join my junior and senior apprentices.
+* ~~Davey Shafik (Davey, [github](https://github.com/dshafik)) - Accepting all level developers in all areas of userland PHP and related technologies (Javascript, jquery, MySQL, Gearmand, memcached, etc). Also willing to help with writing articles, podcasts etc. Intermediate+ would likely benefit most. Willing to accept an intermediate apprentice to join my junior and senior apprentices.~~
 
 * Beau Simensen (simensen, [github](https://github.com/simensen), [@kirkryyn](https://twitter.com/kirkryyn)) - All level developers wanting to build small things. I'm a big proponent for writing framework agnostic libraries and hope to spread my love for them with more people.
 
