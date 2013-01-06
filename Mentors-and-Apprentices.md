@@ -413,6 +413,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * **Leam Hall** (IRC:leitz, [github](https://github.com/LeamHall)) What am I looking for in the relationship? Feedback on places my code/skills needs improvement. Guidance on "What to learn next" given my skills and goals. Saying "Go practice some more X and add that to your code" every couple weeks is fine. More [boring detail](https://github.com/LeamHall/LHHealthTracker/wiki/Personal-Goals)
 
+* Pablo Bernardo ([twitter] (https://twitter.com/voylinux), [github](https://github.com/voylinux)) - I am a  PHP developer, GNU/Linux lover and user and dream on being a VIM expert ;). I have about a year of experience in PHP but as I have made a lot of self-learning I would like to have a mentor to improve my OPP and MVC and specially learn best practices on coding, git, deployment...and VIM. I fell I need to solve some of my "self-learning mistakes".  So, how well make everyday PHP coding tasks. I would like to learn from and learn from someone who also likes PHP, Linux and VIM. Would you like to help me?
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
