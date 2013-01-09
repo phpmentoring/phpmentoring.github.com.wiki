@@ -102,6 +102,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * **Qasim Shabbir** (qasimshabbir, [github](https://github.com/qasimshabbir),[twitter] (https://twitter.com/qasimshabbir)) - I am a Web Developer with overall 13 years of Development and specifically 5 years of PHP Development experience. Worked on many MVC platforms and technology like Java, .NET, Coldfusion, and Oracle Siebel. I am happy to help anyone improving their programming techniques, improvement tips, short-terms careers goals, MVC Framework knowledge, Design Patterns, Project Management, Estimations and Proposal writing.
 
+* Michael Maclean (mgdm, [github](https://github.com/mgdm)) - I'm a developer who has been using PHP for around 10 years, and does a bit of work around PECL extensions, notably Cairo, Pango and my own non-PECL OpenCV extension. I'm happy to help anyone who would like to work on PHP extensions in C - though I'm not quite advanced enough to know much about the core of the engine.
+
 ## Apprentices Currently Accepting Mentors
 
 * **Ignace Knops** (ignace, [github](https://github.com/satishpoul)) - Well versed in both PHP and OOP. My goal here is to find someone who can clear up some of the remaining (harder) questions I still have.
