@@ -424,6 +424,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 * Don Li ([github](https://github.com/dodoflying)) - I'm a PHP programmer with over one year experiences. I can use PHP to solve most of the problems I need to solve. The problem with me is that I feel my code quality is bad - The style, the design, the performance. Sometimes when the size of the codes got bigger and bigger, I have a feeling that I could not handle my own programmes. I really need someone who could help me to improve.
 * **Qasim Shabbir** (qasimshabbir, [github](https://github.com/qasimshabbir),[twitter] (https://twitter.com/qasimshabbir)) - I am a Web Developer with overall 13 years of Development and specifically 5 years of PHP Development experience. Worked on many MVC platforms and technology like Java, .NET, Coldfusion, and Oracle Siebel. I am keen to learn in Object-Oriented PHP Architecture & Design Patterns, Test-Driven Development, Application Life Cycle Management (ALM).
 
+* **Wally Lawless** (wallylawless, [github](https://github.com/wallylawless), [Twitter](http://twitter.com/wallylawless)) - I've been working with PHP for a long time (9 years), mostly with legacy applications.  Looking to expand my experience with O-O design, TDD, and generally work with people that are smarter and more experienced than than me.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
