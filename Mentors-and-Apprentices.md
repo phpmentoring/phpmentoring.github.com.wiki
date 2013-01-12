@@ -461,3 +461,4 @@ I'm student at my university with a bachelor degree and working on my master deg
 * jcrawford (mentor) / Wafix (apprentice) - Covering the basics of PHP and mentoring to advance level to intermediate, we will then discuss moving to advanced php mentoring.
 * nilamdoctor (mentor) / praveenbhat (apprentice) - PHP basics along with CakePHP.
 * jmather(mentor) / coderabbi(apprentice) - Object-Oriented PHP Architecture & Design Patterns, Test-Driven Development & Career Guidance
+* elazar(mentor) / deadlugosi(apprentice) - Being a better developer
