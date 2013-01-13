@@ -462,3 +462,4 @@ I'm student at my university with a bachelor degree and working on my master deg
 * nilamdoctor (mentor) / praveenbhat (apprentice) - PHP basics along with CakePHP.
 * jmather(mentor) / coderabbi(apprentice) - Object-Oriented PHP Architecture & Design Patterns, Test-Driven Development & Career Guidance
 * elazar(mentor) / deadlugosi(apprentice) - Being a better developer
+* fhferreira(fhferreira, [github](https://github.com/fhferreira) - I am a medium php developer wanting to work with a better programmer and learn from him. I'm interested in Laravel, Symfony, Zend, TDD, Enviroments, Architecture, web services, design patterns, best practices and Solid OOP design.
