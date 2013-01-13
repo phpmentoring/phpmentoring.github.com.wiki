@@ -426,7 +426,10 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * **Wally Lawless** (wallylawless, [github](https://github.com/wallylawless), [Twitter](http://twitter.com/wallylawless)) - I've been working with PHP for a long time (9 years), mostly with legacy applications.  Looking to expand my experience with O-O design, TDD, and generally work with people that are smarter and more experienced than than me.
 
-* **Gary Johnson** (gmgj, [github] (https://github.com/gmgj)) - I am experienced programmer looking for an experienced PHP developer to ask about intermediate to advanced PHP topics. I am currently working my way through the {[http://www.bostonphp.org/messages/boards/ ...](http://www.bostonphp.org/messages/boards/thread/29308442?thread=29308442)) PHP Advanced and Object Oriented programming. I have strong JS, DHTML, CSS experience.  I have developed middleware (email gateways, ODBC drivers, Database Backends) program in C, C++ and a host of other languages.  I also am interested in unit and integration testing, error trapping and fallback resolution and coding conventions and ZEND. I am trying to use PHP coding standard PSR-2. [Personal Site](http://garyjohnsoninfo.info)     
+* **Gary Johnson** (gmgj, [github] (https://github.com/gmgj)) - I am experienced programmer looking for an experienced PHP developer to ask about intermediate to advanced PHP topics. I am currently working my way through the {[http://www.bostonphp.org/messages/boards/ ...](http://www.bostonphp.org/messages/boards/thread/29308442?thread=29308442)) PHP Advanced and Object Oriented programming. I have strong JS, DHTML, CSS experience.  I have developed middleware (email gateways, ODBC drivers, Database Backends) program in C, C++ and a host of other languages.  I also am interested in unit and integration testing, error trapping and fallback resolution and coding conventions and ZEND. I am trying to use PHP coding standard PSR-2. [Personal Site](http://garyjohnsoninfo.info)   
+
+* **Nicolas Medeiros** (nicolasiugo, [github] (https://github.com/nicolasiugo)) - I am a programmer with experience developing in PHP. I am currently looking for help to start using continuous integration, unit testing and automated functional testing, with the goal of improving the quality of software developed by my team.
+  
 
 
 ## Currently Paired
