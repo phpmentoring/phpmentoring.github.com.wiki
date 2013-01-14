@@ -434,6 +434,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Javier Cadiz (kdys, [github](https://github.com/jcadiz), [twitter](http://twitter.com/jcadiz)) - I have 3 years of experience in web development. I'm very interested in DevOps, OOP, MVC, Design Patterns, TDD, Continuos Integration, Vagrant, Git, REST APIs and any kind of development and deployment strategies. I'm focusing right now in PHP development (CodeIgniter, Laravel) as well as any other kind of exciting development platforms such as Rails, JavaScriptMVC (Backbone, EmberJS, AngularJS), Node. I love startups projects, build kick-ass web applications and learn a lot of new things. Finally i'm interested too in expand my leader/speaker/writer skills and contribute to open source projects.
 
+* **Marcelo** Henrique (bissuh, [github](https://github.com/bissu), [twitter](http://twitter.com/bissuh)) - New PHP/Zend developer, medium Front-End developer and algorithms lover. Founder at [Ingresse](http://www.ingresse.com/), an online ticketing service in Brazil. I am looking for ways to build a pretty cleaner code and elaborate efficient operations for high demand web applications.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
