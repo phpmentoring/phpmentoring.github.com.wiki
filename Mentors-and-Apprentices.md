@@ -432,6 +432,8 @@ I'm student at my university with a bachelor degree and working on my master deg
   
 * fhferreira(fhferreira, [github](https://github.com/fhferreira) - I am a medium php developer wanting to work with a better programmer and learn from him. I'm interested in Laravel, Symfony, Zend, TDD, Enviroments, Architecture, web services, design patterns, best practices and Solid OOP design.
 
+* Javier Cadiz (kdys, [github](https://github.com/jcadiz), [twitter](http://twitter.com/jcadiz)) - I have 3 years of experience in web development. I'm very interested in DevOps, OOP, MVC, Design Patterns, TDD, Continuos Integration, Vagrant, Git, REST APIs and any kind of development and deployment strategies. I'm focusing right now in PHP development (CodeIgniter, Laravel) as well as any other kind of exciting development platforms such as Rails, JavaScriptMVC (Backbone, EmberJS, AngularJS), Node. I love startups projects, build kick-ass web applications and learn a lot of new things. Finally i'm interested too in expand my leader/speaker/writer skills and contribute to open source projects.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
@@ -468,4 +470,3 @@ I'm student at my university with a bachelor degree and working on my master deg
 * nilamdoctor (mentor) / praveenbhat (apprentice) - PHP basics along with CakePHP.
 * jmather(mentor) / coderabbi(apprentice) - Object-Oriented PHP Architecture & Design Patterns, Test-Driven Development & Career Guidance
 * elazar(mentor) / deadlugosi(apprentice) - Being a better developer
-* Javier Cadiz (kdys, [github](https://github.com/jcadiz), [twitter](http://twitter.com/jcadiz)) - I have 3 years of experience in web development. I'm very interested in DevOps, OOP, MVC, Design Patterns, TDD, Continuos Integration, Vagrant, Git, REST APIs and any kind of development and deployment strategies. I'm focusing right now in PHP development (CodeIgniter, Laravel) as well as any other kind of exciting development platforms such as Rails, JavaScriptMVC (Backbone, EmberJS, AngularJS), Node. I love startups projects, build kick-ass web applications and learn a lot of new things. Finally i'm interested too in expand my leader/speaker/writer skills and contribute to open source projects.
