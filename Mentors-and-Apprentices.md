@@ -430,7 +430,7 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * **Nicolas Medeiros** (nicolasiugo, [github] (https://github.com/nicolasiugo)) - I am a programmer with experience developing in PHP. I am currently looking for help to start using continuous integration, unit testing and automated functional testing, with the goal of improving the quality of software developed by my team.
   
-
+* fhferreira(fhferreira, [github](https://github.com/fhferreira) - I am a medium php developer wanting to work with a better programmer and learn from him. I'm interested in Laravel, Symfony, Zend, TDD, Enviroments, Architecture, web services, design patterns, best practices and Solid OOP design.
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
@@ -468,4 +468,3 @@ I'm student at my university with a bachelor degree and working on my master deg
 * nilamdoctor (mentor) / praveenbhat (apprentice) - PHP basics along with CakePHP.
 * jmather(mentor) / coderabbi(apprentice) - Object-Oriented PHP Architecture & Design Patterns, Test-Driven Development & Career Guidance
 * elazar(mentor) / deadlugosi(apprentice) - Being a better developer
-* fhferreira(fhferreira, [github](https://github.com/fhferreira) - I am a medium php developer wanting to work with a better programmer and learn from him. I'm interested in Laravel, Symfony, Zend, TDD, Enviroments, Architecture, web services, design patterns, best practices and Solid OOP design.
