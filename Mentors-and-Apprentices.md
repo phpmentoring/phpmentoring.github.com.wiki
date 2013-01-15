@@ -436,6 +436,9 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * **Marcelo** Henrique (bissuh, [github](https://github.com/bissu), [twitter](http://twitter.com/bissuh)) - New PHP/Zend developer, medium Front-End developer and algorithms lover. Founder at [Ingresse](http://www.ingresse.com/), an online ticketing service in Brazil. I am looking for ways to build a pretty cleaner code and elaborate efficient operations for high demand web applications.
 
+* **Sarah Nevett** (squev, https://github.com/squev, mail: sarah.nevett@gmail.com) - New developer using PHP, Bash, and MySQL to automate jobs. Am currently the only programmer within my work so would be nice to have a helping hand when I get stuck!  
+
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
