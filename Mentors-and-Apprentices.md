@@ -440,6 +440,7 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Marc Bertran (cbcram, GitHub (https://github.com/cbcram)) - I've been using PHP, JavaScript (jQuery) and MySQL for years. Always developing microprojects for friends, and when I've tried to develope larger projects I've found a great lack of knowledge. I'd like to improve on the best practices, OOP, patterns, unit tests, RESTful, Zend Frameworks. I'm not used to Github so also leave my mail: cbcram@gmail.com
 
+* **Tom Robison** (tjr9898, https://github.com/tjr9898) - Self-taught junior developer.  I am working on integrating more OOP and TDD into my projects.
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
