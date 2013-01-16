@@ -430,7 +430,7 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * **Nicolas Medeiros** (nicolasiugo, [github] (https://github.com/nicolasiugo)) - I am a programmer with experience developing in PHP. I am currently looking for help to start using continuous integration, unit testing and automated functional testing, with the goal of improving the quality of software developed by my team.
   
-* fhferreira(fhferreira, [github](https://github.com/fhferreira) - I am a medium php developer wanting to work with a better programmer and learn from him. I'm interested in Laravel, Symfony, Zend, TDD, Enviroments, Architecture, web services, design patterns, best practices and Solid OOP design.
+* Flávio Ferreira(fhferreira, [github](https://github.com/fhferreira) - I am a medium php developer wanting to work with a better programmer and learn from him. I'm interested in Laravel, Symfony, Zend, TDD, Enviroments, Architecture, web services, design patterns, best practices and Solid OOP design.
 
 * Javier Cadiz (kdys, [github](https://github.com/jcadiz), [twitter](http://twitter.com/jcadiz)) - I have 3 years of experience in web development. I'm very interested in DevOps, OOP, MVC, Design Patterns, TDD, Continuos Integration, Vagrant, Git, REST APIs and any kind of development and deployment strategies. I'm focusing right now in PHP development (CodeIgniter, Laravel) as well as any other kind of exciting development platforms such as Rails, JavaScriptMVC (Backbone, EmberJS, AngularJS), Node. I love startups projects, build kick-ass web applications and learn a lot of new things. Finally i'm interested too in expand my leader/speaker/writer skills and contribute to open source projects.
 
