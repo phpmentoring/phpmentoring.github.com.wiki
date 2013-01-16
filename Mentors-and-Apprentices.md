@@ -438,6 +438,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * **Sarah Nevett** (squev, https://github.com/squev, mail: sarah.nevett@gmail.com) - New developer using PHP, Bash, and MySQL to automate jobs. Am currently the only programmer within my work so would be nice to have a helping hand when I get stuck!  
 
+* Marc Bertran (cbcram, GitHub (https://github.com/cbcram)) - I've been using PHP, JavaScript (jQuery) and MySQL for years. Always developing microprojects for friends, and when I've tried to develope larger projects I've found a great lack of knowledge. I'd like to improve on the best practices, OOP, patterns, unit tests, RESTful, Zend Frameworks. I'm not used to Github so also leave my mail: cbcram@gmail.com
+
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
