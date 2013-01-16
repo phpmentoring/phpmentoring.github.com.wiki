@@ -477,3 +477,4 @@ I'm student at my university with a bachelor degree and working on my master deg
 * nilamdoctor (mentor) / praveenbhat (apprentice) - PHP basics along with CakePHP.
 * jmather(mentor) / coderabbi(apprentice) - Object-Oriented PHP Architecture & Design Patterns, Test-Driven Development & Career Guidance
 * elazar(mentor) / deadlugosi(apprentice) - Being a better developer
+* dragonbe (mentor) / nicolasiugo (apprentice) - Quality Assurance, Unit Testing, Continuous Integration and PSR standards
