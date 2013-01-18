@@ -106,7 +106,7 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
-* Randy Cramer (randya, [github](https://github.com/randya)) - I'm just starting out in server sided scripting, and haven't really done too much at all. I've done all of my learning in Html, Css, Javascript/Jquery thus far by the web, and am pretty comfortable with my progress in all, and would like to move forward into Php and use of Mysql. My immediate goals are building applications that can be embedded into other people's websites, and using API so that each embedded application has unique data per site that it's applied to. I'd like to consult about "what" I need to focus on, and then as well get some help with that topic along the way. Many thanks!
+* **Randy Cramer** (randya, [github](https://github.com/randya), [email](mailto:randya.cramer@gmail.com)) - I'm just starting out in server sided scripting, and haven't really done too much at all. I've done all of my learning in Html, Css, Javascript/Jquery thus far by the web, and am pretty comfortable with my progress in all, and would like to move forward into Php and use of Mysql. My immediate goals are building applications that can be embedded into other people's websites, and using API so that each embedded application has unique data per site that it's applied to. I'd like to consult about "what" I need to focus on, and then as well get some help with that topic along the way. Many thanks!
 
 * **Ignace Knops** (ignace, [github](https://github.com/satishpoul)) - Well versed in both PHP and OOP. My goal here is to find someone who can clear up some of the remaining (harder) questions I still have.
 
@@ -486,4 +486,3 @@ I'm student at my university with a bachelor degree and working on my master deg
 * elazar(mentor) / deadlugosi(apprentice) - Being a better developer
 * dragonbe (mentor) / nicolasiugo (apprentice) - Quality Assurance, Unit Testing, Continuous Integration and PSR standards
 * jcarouth (mentor) / wallylawless (apprentice) - OOP, TDD, Architecture
-
