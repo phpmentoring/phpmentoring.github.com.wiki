@@ -482,3 +482,4 @@ I'm student at my university with a bachelor degree and working on my master deg
 * elazar(mentor) / deadlugosi(apprentice) - Being a better developer
 * dragonbe (mentor) / nicolasiugo (apprentice) - Quality Assurance, Unit Testing, Continuous Integration and PSR standards
 * jcarouth (mentor) / wallylawless (apprentice) - OOP, TDD, Architecture
+* **Jesús Román** (JesuxDelian, [github](https://github.com/JesuxDelian)) - Hello. My profession is electronic but some years I've in love of computer programming and have been studying myself. now seek to learn from a professional in order to work in this profession that I love. My English is not very good, but also so I can learn the language and help you learn Spanish. I wait for a mentor. _Thank you_.
