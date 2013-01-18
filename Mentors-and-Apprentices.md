@@ -108,6 +108,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * **Ignace Knops** (ignace, [github](https://github.com/satishpoul)) - Well versed in both PHP and OOP. My goal here is to find someone who can clear up some of the remaining (harder) questions I still have.
 
+* **Jesús Román** (JesuxDelian, [github](https://github.com/JesuxDelian)) - Hello. My profession is electronic but some years I've in love of computer programming and have been studying myself. now seek to learn from a professional in order to work in this profession that I love. My English is not very good, but also so I can learn the language and help you learn Spanish. I wait for a mentor. _Thank you_.
+
 * **Satish Poul** (satishpoul, [github](https://github.com/satishpoul), [email](mailto:satish.poul@gmail.com)) - First of all i am a Beginner in Github so first goal is to learn this Github process and then after that Core php, java-script, OOPS. i am already working on some projects have enough knowledge of PHP and OOPS so that at least can make normal dynamic sites.But its all based on my own knowledge by self-learning . so want to upgrade my coding like professionals or standard.
 
 * **Bob Mahogan** (Mahogan, [github](https://github.com/mahogan)) - Beginner wanting to learn PHP, javascript and other server side functions and web developing.  Experienced with web design using Serif WebPlus, but want to learn how to incorporate higher level programming and coding.  I have many scripts for existing projects and desire to learn how they work and how to customize them to better for web applications.
@@ -482,4 +484,4 @@ I'm student at my university with a bachelor degree and working on my master deg
 * elazar(mentor) / deadlugosi(apprentice) - Being a better developer
 * dragonbe (mentor) / nicolasiugo (apprentice) - Quality Assurance, Unit Testing, Continuous Integration and PSR standards
 * jcarouth (mentor) / wallylawless (apprentice) - OOP, TDD, Architecture
-* **Jesús Román** (JesuxDelian, [github](https://github.com/JesuxDelian)) - Hello. My profession is electronic but some years I've in love of computer programming and have been studying myself. now seek to learn from a professional in order to work in this profession that I love. My English is not very good, but also so I can learn the language and help you learn Spanish. I wait for a mentor. _Thank you_.
+
