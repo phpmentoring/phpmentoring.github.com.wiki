@@ -448,6 +448,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * **Tom Robison** (tjr9898, [github](https://github.com/tjr9898)) - Self-taught junior developer.  I am working on integrating more OOP and TDD into my projects.
 
+* Daniel H Pavey (spacecadet9, [github](https://github.com/spacecadet9)) - Have been working with PHP for around 3 or 4 years.  Really want to up my game and go from being a middle weight developer to top flight! Predominantly want to master OOP development.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
