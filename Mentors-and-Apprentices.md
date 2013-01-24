@@ -298,7 +298,7 @@ My goal is to become an PHP developer mid-weight at the end of this year. I am v
 
 * Sebastian (potask, [github](https://github.com/potask)) - I'm interested in PHP for about 4 years and everything I know, I taught myself from web and books. I'll start studies this year (software engineering on Politechnika Łódzka, Poland) and I want develop really good software in the future, so I wish I will know as much as I can about programming languages, that I'm interested in. For now, I want to learn about PHP architecture, unit testing, designing applications, and to get to know Symfony2 pretty well. Thanks!
 
-* Nicholas (njkt, [github](https://github.com/njkt), [irc](njkt/nj|two) ) - Currently a developer for a Chinese company.  I speak no chinese yet so I don't have the opportunity for code review and job mentoring.  My web programming skills are lacking but coming up as I mainly focused on Java before moving here.  I would classify myself between beginner/intermediate in the realm of PHP and web development.  My goal is to improve my development skills with PHP OOP and CodeIgniter.
+* Nicholas (njkt, [github](https://github.com/njkt), [irc](njkt/nj|vpn) ) - Freelance developer.  To keep this short I want to learn to write tests and testable applications better and I want to learn to write OO code much better than I do now.
 
 * Joe (bcoden, [github](https://github.com/bcoden)) ) - Self taught programmer looking to refine my php skills and build bets practice habits with php and development in general. Personally, I would say that I am an advanced programmer based on whom I have worked with in the past.
 
