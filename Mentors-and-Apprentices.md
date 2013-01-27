@@ -63,7 +63,7 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 * Beau Simensen (simensen, [github](https://github.com/simensen), [@kirkryyn](https://twitter.com/kirkryyn)) - All level developers wanting to build small things. I'm a big proponent for writing framework agnostic libraries and hope to spread my love for them with more people.
 
-* Tobias Sjösten (tobiassjosten, [github](https://github.com/tobiassjosten)) - Writing code is a lot of fun but it's also just a small part of software development. I would love to mentor the whole range between agile methodology, programming careers, tool set building, technical writing and of course high quality code architecture.
+* ~~Tobias Sjösten (tobiassjosten, [github](https://github.com/tobiassjosten)) - Writing code is a lot of fun but it's also just a small part of software development. I would love to mentor the whole range between agile methodology, programming careers, tool set building, technical writing and of course high quality code architecture.~~
 
 * Jake Smith (jakefolio, [github](https://github.com/jakefolio)) - Accepting developers of any level interested in PHP, Ruby/Rails for PHP Developers, HTML5/CSS3 and javascript.
 
