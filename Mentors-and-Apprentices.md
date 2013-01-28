@@ -452,6 +452,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Daniel H Pavey (spacecadet9, [github](https://github.com/spacecadet9)) - Have been working with PHP for around 3 or 4 years.  Really want to up my game and go from being a middle weight developer to top flight! Predominantly want to master OOP development.
 
+* **Tetteh Emmanuel** (imanuelgh, [github](https://github.com/imanuelgh)) - I am a self-taught beginner developer in OOP, PHP, HTML,CSS ,love UNIX shell scritping. I chose OOP and PHP begining of last last year and have been doing all i can to learn but i still have alot of lapses. I am currently part of group assigned to write a plugin in ELGG which is purely php base. And no matter how hard i try with my passion for php, i am not able to make strides. I really need a mentor, i will have all the time and dedication to move from a novice, intermediate and become a advance developer, and also menthor others.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
