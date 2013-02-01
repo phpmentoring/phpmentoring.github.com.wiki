@@ -503,3 +503,4 @@ I'm student at my university with a bachelor degree and working on my master deg
 * elazar(mentor) / deadlugosi(apprentice) - Being a better developer
 * dragonbe (mentor) / nicolasiugo (apprentice) - Quality Assurance, Unit Testing, Continuous Integration and PSR standards
 * jcarouth (mentor) / wallylawless (apprentice) - OOP, TDD, Architecture
+* jcarouth (mentor) / anomander (apprentice) - programming like its no longer 2004
