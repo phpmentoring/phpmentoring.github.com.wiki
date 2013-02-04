@@ -11,7 +11,7 @@ Format:
 
 ## Mentors Currently Accepting an Apprentice
 
-* Nazish Tahir (LuciferSam87, [github] (https://github.com/LuciferSam87). Looking for a mentor who can guide me through my quest for mastering php. Possess sufficient profeciency in programming languages like Java, C#, C++, VB and HTML. Currently acquiring a degree in information technologies. 
+* Nazish Tahir (LuciferSam87, [github] (https://github.com/LuciferSam87)). Looking for a mentor who can guide me through my quest for mastering php. Possess sufficient profeciency in programming languages like Java, C#, C++, VB and HTML. Currently acquiring a degree in information technologies. 
 
 * Ole Aass (oaass, [github](https://github.com/oaass)). Interested in helping developers who want's to learn the actual PHP language and not just frameworks. I have been working with PHP and MySQL for over a decade.
 
