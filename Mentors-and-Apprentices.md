@@ -11,7 +11,7 @@ Format:
 
 ## Mentors Currently Accepting an Apprentice
 
-* Nazish Tahir (LuciferSam87, [github] (https://github.com/LuciferSam87)). Looking for a mentor who can guide me through my quest for mastering php. Possess sufficient profeciency in programming languages like Java, C#, C++, VB and HTML. Currently acquiring a degree in information technologies. 
+
 
 * Ole Aass (oaass, [github](https://github.com/oaass)). Interested in helping developers who want's to learn the actual PHP language and not just frameworks. I have been working with PHP and MySQL for over a decade.
 
@@ -111,6 +111,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 * Christopher Martin (cgmartin, [github](https://github.com/cgmartin)) - As the old Latin proverb goes, "By learning you will teach, by teaching you will learn." Having done enterprise web development for over a decade, I'm interested in helping developers of any level learn PHP and web best practices. I am currently an active contributor to Zend Framework 2, but have broad technical knowledge with frontend JavaScript libraries and other backend frameworks. Come up with a project to collaborate on and let's learn together.
 
 ## Apprentices Currently Accepting Mentors
+
+* Nazish Tahir (LuciferSam87, [github] (https://github.com/LuciferSam87)). Looking for a mentor who can guide me through my quest for mastering php. Possess sufficient profeciency in programming languages like Java, C#, C++, VB and HTML. Currently acquiring a degree in information technologies. 
 
 * Artem Bondarenko (nickdoesmatter, [github] (https://github.com/Nickdoesmatter), [email] (bonartyom@gmail.com)) - Currently I work as a translator (English/Russian) but recently I've decided to change my occupation to become a web developer. I just want to create nice things myself. I've read a couple of books for beginners including Head First 'HTML with CSS and XHTML' and Head First 'PHP and MySQL'. Now I'been reading 'PHP and MySQL Web Development' (4th Edition) and I'm almost done with it. At this point, I want to learn to write clear, efficient and secure code in 'pure php' with no framework stuff, but following all best practices. So I would be very appreciate for any help in this field from experienced php programmers/web developers. I'm based in a town near Moscow, Russia.
 
