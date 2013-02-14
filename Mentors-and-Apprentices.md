@@ -13,6 +13,7 @@ Format:
 
 
 
+* Hemendra kumar (hemc, [github](https://github.com/hemendra619)). I have little experience in PHP and Yii framework want to explore OOP and TDD and Architecture
 * Ole Aass (oaass, [github](https://github.com/oaass)). Interested in helping developers who want's to learn the actual PHP language and not just frameworks. I have been working with PHP and MySQL for over a decade.
 
 * Brian McGarvie (mcgarvie, [github](https://github.com/mcgarvie)). Lead Developer, been working with PHP from PHP3 - around 12 or more years. Willing to help out all levels from beginner to those transitioning from other platforms. Experienced in architecture of extremely complex and scalable sites, as well as simple stuff. Happy to give guidance to all thing webby and PHP-related (design patterns, source control, fluffy UI & UX stuff, database design etc etc).
@@ -516,5 +517,3 @@ I'm student at my university with a bachelor degree and working on my master deg
 * jcarouth (mentor) / wallylawless (apprentice) - OOP, TDD, Architecture
 * jcarouth (mentor) / anomander (apprentice) - programming like its no longer 2004
 * mvbrakel (mentor) / pvankouteren (apprentice) - Application and Framework architecture, OOP and PHP development in general
-
-* Hemendra kumar (hemc, [github](https://github.com/hemendra619)). I have little experience in PHP and Yii framework want to explore OOP and TDD and Architecture
