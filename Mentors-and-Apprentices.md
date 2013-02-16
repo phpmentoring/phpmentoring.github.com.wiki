@@ -112,7 +112,7 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
-* Fernando Basso (FernandoBasso, [github](https://github.com/FernandoBasso)). I am a self-taught php programmer and love linux, vim, and opensource in general. I know the basics of php and OOP. My goal is to become an excellent php programmer, always using good programming practices and design patterns. At my daily job I have to work with php, sql, javascript, css and html. 
+* Fernando Basso (FernandoBasso, [github](https://github.com/FernandoBasso)). I am a self-taught php programmer (from brazil) and love linux, vim, and opensource in general. I know the basics of php and OOP. My goal is to become an excellent php programmer, always using good programming practices and design patterns. At my daily job I have to work with php, sql, javascript, css and html. Mostly "available" on irc (#vim, #php, #phpmentoring, and others as FernandoBasso) or gtalk (the same email available at my github profile).
 
 * Nazish Tahir (LuciferSam87, [github] (https://github.com/LuciferSam87)). Looking for a mentor who can guide me through my quest for mastering php. Possess sufficient profeciency in programming languages like Java, C#, C++, VB and HTML. Currently acquiring a degree in information technologies. 
 
