@@ -11,7 +11,7 @@ Format:
 
 ## Mentors Currently Accepting an Apprentice
 
-
+* Fernando Basso (FernandoBasso, [github](https://github.com/FernandoBasso)). I am a self-taught php programmer and love linux, vim, and opensource in general. I know the basics of php and OOP. My goal is to become an excellent php programmer, always using good programming practices and design patterns. At my daily job I have to work with php, sql, javascript, css and html. 
 
 * Hemendra kumar (hemc, [github](https://github.com/hemendra619)). I have little experience in PHP and Yii framework want to explore OOP and TDD and Architecture
 * Ole Aass (oaass, [github](https://github.com/oaass)). Interested in helping developers who want's to learn the actual PHP language and not just frameworks. I have been working with PHP and MySQL for over a decade.
