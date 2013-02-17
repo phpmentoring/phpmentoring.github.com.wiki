@@ -112,6 +112,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* Harlin Seritt (Harlin, [github](https://github.com/hseritt)). Have worked as a system admin for the last 10 years. Am interested in moving towards software as programming was my major and I enjoy it as a passion. Made the professional switch from hardware/OS towards software and am currently working as a support tech for a major J2EE ECM product. I've rediscovered PHP (am proficient with Python, Java and most database technologies), would like to learn best practices for it and implementing JavaScript to build better user interfaces. Have worked with Open Source software since the late 90's.
+
 * Fernando Basso (FernandoBasso, [github](https://github.com/FernandoBasso)). I am a self-taught php programmer (from brazil) and love linux, vim, and opensource in general. I know the basics of php and OOP. My goal is to become an excellent php programmer, always using good programming practices and design patterns. At my daily job I have to work with php, sql, javascript, css and html. Mostly "available" on irc (#vim, #php, #phpmentoring, and others as FernandoBasso) or gtalk (the same email available at my github profile).
 
 * Nazish Tahir (LuciferSam87, [github] (https://github.com/LuciferSam87)). Looking for a mentor who can guide me through my quest for mastering php. Possess sufficient profeciency in programming languages like Java, C#, C++, VB and HTML. Currently acquiring a degree in information technologies. 
