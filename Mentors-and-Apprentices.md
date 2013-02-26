@@ -114,6 +114,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* Kevin Zita (KZISME/Kyzz), [github]((https://github.com/kzisme)) - Looking to learn the basics of PHP and possibly frameworks.  I have trouble taking what I know and creating something with that knowledge.  
+
 * Tamara Acuña (Tamago-chan, [github](https://github.com/Tamago-chan)) - I've been learning PHP for a while and i think i know the basics but i'm not sure where to go from here, i would like someone to help me to move foward, thanks.
 
 * Harlin Seritt (Harlin, [github](https://github.com/hseritt)). Have worked as a system admin for the last 10 years. Am interested in moving towards software as programming was my major and I enjoy it as a passion. Made the professional switch from hardware/OS towards software and am currently working as a support tech for a major J2EE ECM product. I've rediscovered PHP (am proficient with Python, Java and most database technologies), would like to learn best practices for it and implementing JavaScript to build better user interfaces. Have worked with Open Source software since the late 90's.
