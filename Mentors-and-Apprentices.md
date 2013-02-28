@@ -11,6 +11,7 @@ Format:
 
 ## Mentors Currently Accepting an Apprentice
 
+* Kyle Hudson (kylehudson, [github](https://github.com/kylejmhudson)) - Eight years of professional application development. Accepting developers of all levels looking for guidance in PHP, OOP, design patterns, TDD, web application architecture, git, jQuery, Frameworks (Zend, CodeIgniter, Laravel), MySQL, MongoDB, scalable applications and distributed systems. Consult on anything cloud or security related.
 
 * Hemendra kumar (hemc, [github](https://github.com/hemendra619)). I have little experience in PHP and Yii framework want to explore OOP and TDD and Architecture
 * Ole Aass (oaass, [github](https://github.com/oaass)). Interested in helping developers who want's to learn the actual PHP language and not just frameworks. I have been working with PHP and MySQL for over a decade.
@@ -489,8 +490,6 @@ I'm student at my university with a bachelor degree and working on my master deg
 * Beth Tucker Long (e3betht, [github](https://github.com/e3betht)) - I would love to find someone to push me to keep learning new things. I get super excited about things at conferences, and then real life sets in when I get home, and I don't follow through. I am especially interested in best practices for APIs/REST, security, and utilizing HTML5/JavaScript, but am open to just about anything that keeps challenging me to learn more. 
 
 * Joy Lin (jlin, [github](https://github.com/Joylin)) - Two years of self taught development experience with emphasis on mobile web apps and streaming video deployments and metrics.  Love the work. Want to develop better practices for planning and coding using javascript, jQuery, php, and MySql. Better OOP skills and design patterns are high on my learning priority list.  
-
-* Kyle Hudson (kylehudson, [github](https://github.com/kylejmhudson)) - Eight years of professional application development. Accepting developers of all levels looking for guidance in PHP, OOP, design patterns, TDD, web application architecture, git, jQuery, Frameworks (Zend, CodeIgniter, Laravel) N1+ MySQL, MongoDB, scalable applications and distributed systems. Consult on anything cloud or security related.
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
