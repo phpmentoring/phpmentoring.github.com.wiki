@@ -489,7 +489,7 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Joy Lin (jlin, [github](https://github.com/Joylin)) - Two years of self taught development experience with emphasis on mobile web apps and streaming video deployments and metrics.  Love the work. Want to develop better practices for planning and coding using javascript, jQuery, php, and MySql. Better OOP skills and design patterns are high on my learning priority list.  
 
-* Mario Martinez> (mariohn, [github](https://github.com/mariohn)) - Looking for a mentor to help me learn PHP and any frameworks that the mentor is willing to teach. I have basic HTML/CSS knowledge and have played around with PHP but would consider myself a beginner.
+* Mario Martinez (mariohn, [github](https://github.com/mariohn)) - Looking for a mentor to help me learn PHP and any frameworks that the mentor is willing to teach. I have basic HTML/CSS knowledge and have played around with PHP but would consider myself a beginner. I want a mentor that can guide me and push me to learn. 
 
 
 ## Currently Paired
