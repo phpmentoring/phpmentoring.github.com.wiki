@@ -4,8 +4,6 @@ If your email address is not available via your GitHub profile, please leave it 
 
 Once you have added yourself to the list, take a look through the list to see if anyone might be a good match for you. We'll try to match people up, but your best bet is to help yourself.
 
-Format:  
-```* <Real Name> (<Online Handle>, [github](https://github.com/<pagelink>)) - <Description of your goals in finding a mentor/apprentice>```
 
 
 
@@ -490,6 +488,9 @@ I'm student at my university with a bachelor degree and working on my master deg
 * Beth Tucker Long (e3betht, [github](https://github.com/e3betht)) - I would love to find someone to push me to keep learning new things. I get super excited about things at conferences, and then real life sets in when I get home, and I don't follow through. I am especially interested in best practices for APIs/REST, security, and utilizing HTML5/JavaScript, but am open to just about anything that keeps challenging me to learn more. 
 
 * Joy Lin (jlin, [github](https://github.com/Joylin)) - Two years of self taught development experience with emphasis on mobile web apps and streaming video deployments and metrics.  Love the work. Want to develop better practices for planning and coding using javascript, jQuery, php, and MySql. Better OOP skills and design patterns are high on my learning priority list.  
+
+* Mario Martinez> (mariohn, [github](https://github.com/mariohn)) - Looking for a mentor to help me learn PHP and any frameworks that the mentor is willing to teach. I have basic HTML/CSS knowledge and have played around with PHP but would consider myself a beginner.
+
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
