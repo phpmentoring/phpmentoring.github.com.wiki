@@ -491,6 +491,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Mario Martinez (mariohn, [github](https://github.com/mariohn)) - Looking for a mentor to help me learn PHP and any frameworks that the mentor is willing to teach. I have basic HTML/CSS knowledge and have played around with PHP but would consider myself a beginner. I want a mentor that can guide me and push me to learn. 
 
+* Kris Tryber (Ktryber, [github](https://github.com/ktryber), [Treehouse](http://teamtreehouse.com/kristryber)) – I am on a journey of learning web development, currently I have taught myself HTML, CSS and CSS3 (not 100% comfortable with CSS3 yet).  I have also begun teaching myself PHP because WordPress development really interests me, whether it is themes or plugins. I have gone through multiple PHP tutorials and I am currently a member of [Treehouse](http://teamtreehouse.com/kristryber).  I have all the basics down but I want to immerse myself in putting this knowledge to work on specific tasks whether it be writing a program or simply building a website utilizing PHP. My end goal is to have the ability to handle freelance work in terms of web programming, design and WordPress. I would love to pair up with a mentor that would be interested in having an apprentice shadow them while possibly helping out with some beginner/intermediate level tasks to gain experience.  I am a self starter and I am currently self employed and have a good amount of free time to dedicate to learning a new skill. 
+
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
