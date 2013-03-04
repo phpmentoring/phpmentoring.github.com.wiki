@@ -113,7 +113,7 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
-* Umar Sajid (Umar), [github] (https://github.com/umarsajid) I don't know enough PHP at the moment to do anything useful with it. What I generally do is make mistake in my coding such as not entering the correct name for the variable and then looking for it for hours and not finding it. I eventually ask for help and then someone else helps me to correct my coding. I want to build a simple website about anything but then add in features to expand it. I want to build a website that makes use of PHP and MySQL.
+* Umar Sajid (Umar), [github]((https://github.com/umarsajid)), email((umarsajid+github@gmail.com)) - I don't know enough PHP at the moment to do anything useful with it. What I generally do is make mistake in my coding such as not entering the correct name for the variable and then looking for it for hours and not finding it. I eventually ask for help and then someone else helps me to correct my coding. I want to build a simple website about anything but then add in features to expand it. I want to build a website that makes use of PHP and MySQL.
 
 * Kevin Zita (KZISME/Kyzz), [github]((https://github.com/kzisme)) - Looking to learn the basics of PHP and possibly frameworks.  I have trouble taking what I know and creating something with that knowledge.  
 
