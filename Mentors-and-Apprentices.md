@@ -113,6 +113,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* Josh Englishbee, [github]((http://github.com/joshwaaaa), [email](josh.englishbee@gmail.com)) - I've completed 3 of the 4 courses required for the O'Reilly PHP/SQL Programming Certificate. The courses have taught me what I feel like is the basic framework of PHP/MySQL, but none of the object oriented side. That I've been learning on my own, and I have a relatively solid grasp of it. I'm eager to become well versed at PHP and let it pave the way for me to learn other programming languages.
+
 * Umar Sajid (Umar), [github]((https://github.com/umarsajid), [email](umarsajid+github@gmail.com)) - I don't know enough PHP at the moment to do anything useful with it. What I generally do is make mistake in my coding such as not entering the correct name for the variable and then looking for it for hours and not finding it. I eventually ask for help and then someone else helps me to correct my coding. I want to build a simple website about anything but then add in features to expand it. I want to build a website that makes use of PHP and MySQL.
 
 * Kevin Zita (KZISME/Kyzz), [github]((https://github.com/kzisme)) - Looking to learn the basics of PHP and possibly frameworks.  I have trouble taking what I know and creating something with that knowledge.  
