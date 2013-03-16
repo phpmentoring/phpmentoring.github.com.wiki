@@ -500,6 +500,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Alexander Weinandt (hooptiempls, [github](https://github.com/hooptiempls)) - I am need of a mentor to guide me in the ways of PHP. I have what I call a little bit of knowledge in a lot of different areas. I do consider myself to be an absolute beginner.
 
+* Ante Kresic (akresic, [github](https://github.com/redeyedsphinx)) - Looking for a mentor that can take my development skills to the next level. I have some experience in PHP but lack in architecture/development process skills. Wanting to learn TDD, OOP, CI and all other important acronyms :) CET timezone.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
