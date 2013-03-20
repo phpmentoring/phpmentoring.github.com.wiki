@@ -111,6 +111,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * Beth Tucker Long (e3betht, [github](https://github.com/e3betht)) - I'm looking to help others because so many in the community have helped/inspired me. I teach intro PHP classes, so I am happy to take on a beginner. I'm also always happy to mentor anyone on getting involved in the community and/or starting a user group. I can also help with speaking at conferences or doing technical writing. I am not a framework person, so I won't be much help with that.
 
+* Ashley Hindle (theahindle, smellnoser, [github](https://github.com/smellynose)) - I've been professionally developing with PHP and MySQL with Linux for 7ish years. Can definitely help a beginner with PHP/MySQL/HTML/CSS/JS/jQuery/LinuxSysadmin/LinuxBash/APIs/RTMP Streaming/Wowza. Primary experience is with PHP5, but have used many other languages and technologies. I'm always trying to progress professionally and learn new technologies.
+
 ## Apprentices Currently Accepting Mentors
 
 * Josh Englishbee, ([github](http://github.com/joshwaaaa), [email](josh.englishbee@gmail.com)) - I've completed 3 of the 4 courses required for the O'Reilly PHP/SQL Programming Certificate. The courses have taught me what I feel like is the basic framework of PHP/MySQL, but none of the object oriented side. That I've been learning on my own, and I have a relatively solid grasp of it. I'm eager to become well versed at PHP and let it pave the way for me to learn other programming languages.
@@ -503,6 +505,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 * Ante Kresic (akresic, [github](https://github.com/redeyedsphinx)) - Looking for a mentor that can take my development skills to the next level. I have some experience in PHP but lack in architecture/development process skills. Wanting to learn TDD, OOP, CI and all other important acronyms :) CET timezone.
 
 * CJ Davis (crevax, [github](https://github.com/Crevax)) - I am a 22 year old recent college graduate who earned a CIS degree in Programming. I feel as though my schooling has done little to help me start working on practical applications, and have a difficulty working through online tutorials. I have played around with web development using PHP and Android development, but am not satisfied with my progress in either. I'm mainly interested in building custom websites for small businesses without having to relying on a full CMS like Drupal or Wordpress. 
+
+* Ashley Hindle (theahindle, [github](https://github.com/smellynose)) - Been professionally developing in PHP for 7ish years, but haven't had the opportunities to use best practices as often as I'd like.  Looking for a knowledgeable developer for advice on progressing/moving forward and to use as a kind of awesome soundboard.
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
