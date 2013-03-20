@@ -111,7 +111,7 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * Beth Tucker Long (e3betht, [github](https://github.com/e3betht)) - I'm looking to help others because so many in the community have helped/inspired me. I teach intro PHP classes, so I am happy to take on a beginner. I'm also always happy to mentor anyone on getting involved in the community and/or starting a user group. I can also help with speaking at conferences or doing technical writing. I am not a framework person, so I won't be much help with that.
 
-* Ashley Hindle (theahindle, smellnoser, [github](https://github.com/smellynose)) - I've been professionally developing with PHP and MySQL with Linux for 7ish years. Can definitely help a beginner with PHP/MySQL/HTML/CSS/JS/jQuery/LinuxSysadmin/LinuxBash/APIs/RTMP Streaming/Wowza. Primary experience is with PHP5, but have used many other languages and technologies. I'm always trying to progress professionally and learn new technologies.
+* Ashley Hindle (theahindle, [github](https://github.com/smellynose)) - I've been professionally developing with PHP and MySQL with Linux for 7ish years. Can definitely help a beginner with PHP/MySQL/HTML/CSS/JS/jQuery/LinuxSysadmin/LinuxBash/APIs/RTMP Streaming/Wowza. Primary experience is with PHP5, but have used many other languages and technologies. I'm always trying to progress professionally and learn new technologies.
 
 ## Apprentices Currently Accepting Mentors
 
