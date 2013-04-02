@@ -508,6 +508,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Ashley Hindle (theahindle, [github](https://github.com/smellynose)) - Been professionally developing in PHP for 7ish years, but haven't had the opportunities to use best practices as often as I'd like.  Looking for a knowledgeable developer for advice on progressing/moving forward and to use as a kind of awesome soundboard.
 
+* Joel Kelly (joelkelly, [github] (https://github.com/joelkelly)) - I have many years of experience in getting things done whatever way I can. I am much more interested in getting things done the right way. Up until this point I am self taught and I am looking to get a better core understanding of PHP as a language as well as best practices and TDD.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
