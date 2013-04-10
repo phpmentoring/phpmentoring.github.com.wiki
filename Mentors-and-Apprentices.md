@@ -5,7 +5,7 @@ If your email address is not available via your GitHub profile, please leave it 
 Once you have added yourself to the list, take a look through the list to see if anyone might be a good match for you. We'll try to match people up, but your best bet is to help yourself.
 
 Format:  
-```* <Samuel Hicks> (<3amgrind>, [github](https://github.com/<SamHicks>)) - < I have a website written in PHP and would love to understand the language more. I am mostly business development but I'm eager to learn more about programming. Specifically looking for guidance in PHP and mySQL and or CodeIgniter>```
+```* <**Samuel Hicks**> (<3amgrind>, [github](https://github.com/<SamHicks>)) - < I have a website written in PHP and would love to understand the language more. I am mostly business development but I'm eager to learn more about programming. I’m specifically looking for guidance in PHP and mySQL and or CodeIgniter. I recently interviewed with Tech Stars and Techwildcatters and some more startup accelerators.>```
 
 ## Mentors Currently Accepting an Apprentice
 
