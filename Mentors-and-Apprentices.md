@@ -9,6 +9,8 @@ Format:
 
 ## Mentors Currently Accepting an Apprentice
 
+* Kannan Rajendiran (kannanru, [github](https://github.com/kannanru)) - I would be glad to help someone who are struggling to get some mentor. I have 7+ years of experience in web development. Currently leading 6 members of team as a Team Lead/System Architect. I could help some to pick right technology for their project. Familiar in architecting the software. Technologies: HTML5, PHP, Code Igniter, Zend Framework. 
+
 * Kyle Hudson (kylehudson, [github](https://github.com/kylejmhudson)) - Eight years of professional application development. Accepting developers of all levels looking for guidance in PHP, OOP, design patterns, TDD, web application architecture, git, jQuery, Frameworks (Zend, CodeIgniter, Laravel), MySQL, MongoDB, scalable applications and distributed systems. Consult on anything cloud or security related.
 
 * Hemendra kumar (hemc, [github](https://github.com/hemendra619)). I have little experience in PHP and Yii framework want to explore OOP and TDD and Architecture
@@ -112,6 +114,7 @@ I'm accepting all developers looking to improve their testing skills and want to
 * Beth Tucker Long (e3betht, [github](https://github.com/e3betht)) - I'm looking to help others because so many in the community have helped/inspired me. I teach intro PHP classes, so I am happy to take on a beginner. I'm also always happy to mentor anyone on getting involved in the community and/or starting a user group. I can also help with speaking at conferences or doing technical writing. I am not a framework person, so I won't be much help with that.
 
 * Ashley Hindle (theahindle, [github](https://github.com/smellynose)) - I've been professionally developing with PHP and MySQL with Linux for 7ish years. Can definitely help a beginner with PHP/MySQL/HTML/CSS/JS/jQuery/LinuxSysadmin/LinuxBash/APIs/RTMP Streaming/Wowza. Primary experience is with PHP5, but have used many other languages and technologies. I'm always trying to progress professionally and learn new technologies.
+
 
 ## Apprentices Currently Accepting Mentors
 
