@@ -529,6 +529,7 @@ I'm student at my university with a bachelor degree and working on my master deg
 * dogmatic69 (mentor) / BigHeadCreations (apprentice) - CakePHP, OOP
 * mfrost503 (mentor) / mindyk (apprentice) - OOP, Frameworks, best practices
 * mfrost503 (mentor) / tyleretters (apprentice) - World Domination
+* tyleretters (mentor) / David Carlsten - Fundamentals, Web Development, Computer Science
 * mfrost503 (mentor) / jasonamyers (apprentice) - TDD, OOP, Design Patterns
 * EricHogue (mentor) / dprvig (apprentice) - TDD, OOP, CI
 * Davey (mentor) / EricHogue (apprentice) - Career, Best practices, public speaking
