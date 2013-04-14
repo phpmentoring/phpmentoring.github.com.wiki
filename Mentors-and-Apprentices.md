@@ -513,7 +513,7 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Joel Kelly (joelkelly, [github] (https://github.com/joelkelly)) - I have many years of experience in getting things done whatever way I can. I am much more interested in getting things done the right way. Up until this point I am self taught and I am looking to get a better core understanding of PHP as a language as well as best practices and TDD.
 
-* Kamron B. (kamronb, [github] (https://github.com/kamronb)) - I am an amateur Web Designer, I've been using HTML and CSS and The GIMP to design web pages for over 8 years. I have always wanted to learn PHP and MySQL to expand my knowledge in Web Design. I am also interested in learning C/C++ and Python. I taught myself HTML and CSS and have been trying to do the same with PHP but I have found that it is a bit more complex than HTML. I would really love to get this over with and would be very appreciative of any assistance I get.
+* **Kamron B**. (kamronb, [github] (https://github.com/kamronb)) - I am an amateur Web Designer, I've been using HTML and CSS and The GIMP to design web pages for over 8 years. I have always wanted to learn PHP and MySQL to expand my knowledge in Web Design. I am also interested in learning C/C++ and Python. I taught myself HTML and CSS and have been trying to do the same with PHP but I have found that it is a bit more complex than HTML. I would really love to get this over with and would be very appreciative of any assistance I get.
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
