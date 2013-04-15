@@ -516,6 +516,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * **Kamron B**. (kamronb, [github] (https://github.com/kamronb)) - I am an amateur Web Designer, I've been using HTML and CSS and The GIMP to design web pages for over 8 years. I have always wanted to learn PHP and MySQL to expand my knowledge in Web Design. I am also interested in learning C/C++ and Python. I taught myself HTML and CSS and have been trying to do the same with PHP but I have found that it is a bit more complex than HTML. I would really love to get this over with and would be very appreciative of any assistance I get.
 
+* **John Fischelli** ([github](https://github.com/johnfischelli)) - As a self taught developer working in small Agencies, I've been coding in a vacuum far too long. I'm a fairly experienced front-end developer but find myself more and more interested in the server side technologies. I'd love some mentoring in OOP, PHP Design Patterns, Laravel, Git, Project Workflow, and how to work as a member of a development team. I would love any help a mentor could provide.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
