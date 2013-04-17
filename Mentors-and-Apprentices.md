@@ -518,6 +518,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * **John Fischelli** ([github](https://github.com/johnfischelli)) - As a self taught developer working in small Agencies, I've been coding in a vacuum far too long. I'm a fairly experienced front-end developer but find myself more and more interested in the server side technologies. I'd love some mentoring in OOP, PHP Design Patterns, Laravel, Git, Project Workflow, and how to work as a member of a development team. I would love any help a mentor could provide.
 
+* **Luna Solas** ([github](https://github.com/nexospace)) - I am an architect (buildings) and I am currently shifting career towards web development. I have basic programming knowledge thanks to an intensive 1000 hours Web Development programming course last year. Right now I am starting to work on developing well code WordPress themes. I would like to implement OOP, understand Design Patterns and improve my basic PHP, SQL, JQuery, Ajax, JSON (I really don't know what JSON is all about...) knowledge following right practices and standards. For me it is very important that my code can be reusable, understandable, easy to maintain and than can be shared. I am learning a lot by practicing and researching. It would be great if someone could help me to step further in this wonderful web development world.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
