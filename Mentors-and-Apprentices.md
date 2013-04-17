@@ -115,7 +115,7 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * Ashley Hindle (theahindle, [github](https://github.com/smellynose)) - I've been professionally developing with PHP and MySQL with Linux for 7ish years. Can definitely help a beginner with PHP/MySQL/HTML/CSS/JS/jQuery/LinuxSysadmin/LinuxBash/APIs/RTMP Streaming/Wowza. Primary experience is with PHP5, but have used many other languages and technologies. I'm always trying to progress professionally and learn new technologies.
 
-* Juan Treminio (jtreminio, [github](https://github.com/jtreminio), [twitter](http://twitter.com/juantreminio)) - I am a developer with a heavy focus on testing, testable code and talking about testing (unit/integration/behavioral using PHPUnit/Behat). I am available for anyone from entry to mid level for mentoring.
+* Juan Treminio (jtreminio, [github](https://github.com/jtreminio), [twitter](http://twitter.com/juantreminio)) - I am a developer with a heavy focus on testing, testable code and talking about testing (unit/integration/behavioral using PHPUnit/Behat). I am available for anyone from entry to mid level for mentoring in topics such as OOP, design patterns (MVC, Dependency Injection [DI], Dependency Injection Containers [DIC], Inversion of Control, etc), unit/integration/behavioral testing, setting up a proper development environment (ex: a virtual machine)
 
 ## Apprentices Currently Accepting Mentors
 
