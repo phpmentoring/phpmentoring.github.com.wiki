@@ -524,6 +524,8 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * **Jon Hazan** (jonhazan, [github](https://github.com/<jonhazan>)) - A business owner who really loves to create. Throughout grade school and college I was an avid videographer in my freetime and would often sit in front of an editing suite from dusk to dawn without even realizing it. A couple months ago, I had a "long discussion" with my co-owner about how much was too much for a website and decided to stay up all night and just do it myself. Needless to say, we were both astonished with what a little logic, some creativity and an HTML5 template can do (cuhcomp.com). I have the patience, determination and the creativity to learn but I am too hands on to be able to learn via the udemy, phpcourse.org, w3 classes that I've signed up for. My goal is to develop one PHP script in a month that will read a list of due dates, determine which ones are past due and change them to tomorrow.
 
+* **Garrett Leyenaar** (GritzMajor, [github](https://github.com/GritzMajor)) - I've been learning PHP on my own for about a year & am interested in finding a mentor to help with the learning curve. I've gone through 'PHP Solutions' by David Powers twice now and feel ready to graduate to the next level. I know that a mentor would be extremely useful for me at this stage. I'm most interested in learning the fundamentals of PHP + MySQL, an MVC framework, and web scraping. My ideal mentor is someone who is well-versed in scraping and SEM.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
