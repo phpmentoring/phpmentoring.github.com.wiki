@@ -526,6 +526,9 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * **Garrett Leyenaar** (GritzMajor, [github](https://github.com/GritzMajor)) - I've been learning PHP on my own for about a year & am interested in finding a mentor to help with the learning curve. I've gone through 'PHP Solutions' by David Powers twice now and feel ready to graduate to the next level. I know that a mentor would be extremely useful for me at this stage. I'm most interested in learning the fundamentals of PHP + MySQL, an MVC framework, and web scraping. My ideal mentor is someone who is well-versed in scraping and SEM.
 
+* **Loki Wijnen** (LokiWijnen, [github](https://github.com/LokiWijnen), [Google+](https://plus.google.com/u/0/102482951505328809974/about)) - Looking for foundation guidance in PHP OOP and MVC.
+A self-taught PHP programmer who has built a good few projects of varying sizes including a modular and flexible CMS system which I initially started as a personal project/experiment and has now become a hit with both customers and colleagues alike. But the big downside in my opinion is that it's not strictly OOP and neither is it MVC, areas which I really would like to push into. I'm hoping to find guidance on building up my foundations in OOP (priority 1) and MVC (priority 2) so that I have a solid starting point to progress from rather than chancing it with some badly chosen online tutorial that may or may not set me on the wrong foot from the word go. I have no objection to using frameworks when it suits the project at hand, but ultimately I prefer to be able to write my own code from scratch when I need to.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
