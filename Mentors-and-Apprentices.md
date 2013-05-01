@@ -576,3 +576,4 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 * cgmartin (mentor) / caasjj (apprentice) - Architecture, OOP, best practices
 * john_deery (mentor) / danjswade (apprentice) - All about PHP
 * john_deery (mentor) / kamronb (apprentice) - All about PHP
+* jtreminio (mentor) / 0r1 (apprentice) - All about PHP
