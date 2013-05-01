@@ -531,6 +531,7 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 
 * Minjune Kim(qria, [github](https://github.com/qria)) - I'm 19 years-old self taught programmer. I think I know how to use C, JAVA(JSP), and SQL(MySQL). Now I want to learn PHP and while searching for PHP materials I found this site! I hang out in the IRC almost everyday, and if you want to mentor me, please feel free to PM me. My native language is not English so please understand if I'm using a broken English. Thanks!
 
+*Ori Damilare(0r1 [github](https://github.com/0r1) - I've been learning PHP for almost a year, and found an open source project to contribute while I improve my skills and learn best practices. Not having much to contribute yet. I'm Looking forward to apprenticing under jtreminio.  Hoping I can improving my OOP knowledge, best practices, Unit Testing and more.
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
