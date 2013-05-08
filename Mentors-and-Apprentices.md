@@ -477,8 +477,6 @@ I'm student at my university with a bachelor degree and working on my master deg
   
 * Flávio Ferreira(fhferreira, [github](https://github.com/fhferreira) - I am a medium php developer wanting to work with a better programmer and learn from him. I'm interested in Laravel, Symfony, Zend, TDD, Enviroments, Architecture, web services, design patterns, best practices and Solid OOP design.
 
-* Javier Cadiz (kdys, [github](https://github.com/jcadiz), [twitter](http://twitter.com/cadizjavier)) - I have 3 years of experience in web development. I'm very interested in DevOps, OOP, MVC, Design Patterns, TDD, Continuos Integration, Vagrant, Git, REST APIs and any kind of development and deployment strategies. I'm focusing right now in PHP development (CodeIgniter, Laravel) as well as any other kind of exciting development platforms such as Rails, JavaScriptMVC (Backbone, EmberJS, AngularJS), Node. I love startups projects, build kick-ass web applications and learn a lot of new things. Finally i'm interested too in expand my leader/speaker/writer skills and contribute to open source projects.
-
 * **Marcelo** Henrique (bissuh, [github](https://github.com/bissu), [twitter](http://twitter.com/bissuh)) - New PHP/Zend developer, medium Front-End developer and algorithms lover. Founder at [Ingresse](http://www.ingresse.com/), an online ticketing service in Brazil. I am looking for ways to build a pretty cleaner code and elaborate efficient operations for high demand web applications.
 
 * **Sarah Nevett** (squev, https://github.com/squev, mail: sarah.nevett@gmail.com) - New developer using PHP, Bash, and MySQL to automate jobs. Am currently the only programmer within my work so would be nice to have a helping hand when I get stuck!  
@@ -532,6 +530,8 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 * Minjune Kim(qria, [github](https://github.com/qria)) - I'm 19 years-old self taught programmer. I think I know how to use C, JAVA(JSP), and SQL(MySQL). Now I want to learn PHP and while searching for PHP materials I found this site! I hang out in the IRC almost everyday, and if you want to mentor me, please feel free to PM me. My native language is not English so please understand if I'm using a broken English. Thanks!
 
 * Ori Damilare(0r1 [github](https://github.com/0r1) - I've been learning PHP for almost a year, and found an open source project to contribute while I improve my skills and learn best practices. Not having much to contribute yet. I'm Looking forward to apprenticing under jtreminio.  Hoping I can improving my OOP knowledge, best practices, Unit Testing and more.
+
+* **Javier Cadiz** (jcadiz, [github](https://github.com/jcadiz), [twitter](http://twitter.com/cadizjavier)) - I have 3 years of experience in web development. I'm very interested in DevOps, OOP, MVC, Design Patterns, TDD, Continuos Integration, Vagrant, Git, REST APIs and any kind of development and deployment strategies. I'm focusing right now in PHP development (mainly Laravel 4) as well as any other kind of exciting development platforms such as Rails, EmberJS, AngularJS, NodeJS. I love startups projects, build kick-ass web applications and learn a lot of new things. Finally i'm interested too in expand my leader/speaker/writer skills and contribute to open source projects.  
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
