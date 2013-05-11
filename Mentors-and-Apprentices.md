@@ -1,11 +1,11 @@
 # Mentors and Apprentices
-If you are interested in mentoring or being mentored, please [add your name](https://github.com/phpmentoring/phpmentoring.github.com/wiki/Mentors-and-Apprentices/SamHicks) to the respective list below, including a short description of your goals in being a mentor or apprentice. Signing up puts you under no obligation to accept a mentor or apprentice; it simply gives us an indication of who might be interested.  
+If you are interested in mentoring or being mentored, please [add your name](https://github.com/phpmentoring/phpmentoring.github.com/wiki/Mentors-and-Apprentices/_edit) to the respective list below, including a short description of your goals in being a mentor or apprentice. Signing up puts you under no obligation to accept a mentor or apprentice; it simply gives us an indication of who might be interested.  
 If your email address is not available via your GitHub profile, please leave it here, or make yourself available in the [IRC channel](http://webchat.freenode.net/?channels=phpmentoring&uio=MTE9MjI2dd).
 
 Once you have added yourself to the list, take a look through the list to see if anyone might be a good match for you. We'll try to match people up, but your best bet is to help yourself.
 
 Format:  
-```* <**Samuel Hicks**> (<3amgrind>, [github](https://github.com/<SamHicks>)) - < I have a website written in PHP and would love to understand the language more. I am mostly business development but I'm eager to learn more about programming. I’m specifically looking for guidance in PHP and mySQL and or CodeIgniter. I recently interviewed with Tech Stars and Techwildcatters and some more startup accelerators.>```
+```* <Real Name> (<Online Handle>, [github](https://github.com/<pagelink>)) - <Description of your goals in finding a mentor/apprentice>```
 
 ## Mentors Currently Accepting an Apprentice
 
