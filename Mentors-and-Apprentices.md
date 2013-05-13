@@ -566,7 +566,6 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 * tobiassjosten (mentor) / gregormck (apprentice) - TDD, OOP, best practices
 * cballou (mentor)/ Alan Contreras (apprentice) - Security (Wordpress, AJAX), Wordpress plugin development
 * mcgarvie (mentor)/ ramlaxman(apprentice)- All about PHP development,OOP, frameworks.
-* jcrawford (mentor) / Wafix (apprentice) - Covering the basics of PHP and mentoring to advance level to intermediate, we will then discuss moving to advanced php mentoring.
 * nilamdoctor (mentor) / praveenbhat (apprentice) - PHP basics along with CakePHP.
 * jmather(mentor) / coderabbi(apprentice) - Object-Oriented PHP Architecture & Design Patterns, Test-Driven Development & Career Guidance
 * elazar(mentor) / deadlugosi(apprentice) - Being a better developer
