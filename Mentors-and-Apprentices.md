@@ -119,6 +119,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * Xander Guzman (theshadow, [github](https://github.com/theshadow), [twitter](http://twitter.com/theshad0wz)) - I'd be happy to mentor anyone who is interested I have 7 years of software development in a variety of languages and technologies but currently focus in PHP and web services. I have adequate experience in front-end development but really specialize in back-end development.
 
+* Patrick Schwisow (pschwisow, [github](https://github.com/PSchwisow)) - I actually studied Computer Science and am currently a Software Team Leader. I can mentor on OOP, Doctrine ORM, coding standards, code quality, and developer workflow.
+
 ## Apprentices Currently Accepting Mentors
 
 * **Spencer Sims** (neoadventist, [GitHub](http://spencersims.com/github), [LinkedIn](http://spencersims.com/linkedin), [Google+](http://spencersims.com/+), [Email](http://spencersims.com/email)) - I've been working with PHP for about three years in a _non objected oriented way_ (which is the issue). I would like to have tasks assigned to me and be mentored that way. I have a BS in Computer Science but I would like a mentor for the long haul until I have enough knowledge to become one. I'm currently looking for a position as a PHP developer so I really want to improve my skills and I need accountability! Thanks. 
@@ -285,7 +287,7 @@ So I would be very grateful for a mentor who would like to help me grow and nurt
 
 * Nick Snyder (nicks451, [github](https://github.com/nicks451)) - I am a semi-self taught intermediate PHP developer who is looking for some guidance in more advanced features of programming and PHP in general (lambdas, closures, anonymous functions, etc), other areas that I'm interested in is blogging and public speaking.
 
-* Patrick Schwisow (pschwisow, [github](https://github.com/PSchwisow)) - I actually studied Computer Science and am currently a Senior Software Engineer. The main things I'm looking to improve on are community building (I'm the founder/organizer of Lake / Kenosha PHP), conference speaking, and writing (blogs, articles, maybe a book someday). I'd also like to improve the breadth of my technical knowledge beyond strictly development, including server setup/administration, continuous integration, etc.
+* Patrick Schwisow (pschwisow, [github](https://github.com/PSchwisow)) - I actually studied Computer Science and am currently a Software Team Leader. The main things I'm looking to improve on are community building (I'm the founder/organizer of Lake / Kenosha PHP), conference speaking, and writing (blogs, articles, maybe a book someday). I'd also like to improve the breadth of my technical knowledge beyond strictly development, including server setup/administration, continuous integration, etc. I'm fairly new to management, so I'd like to work on improving my skills in managing people, building and running a team, project management, etc.
 
 * Rommel Castro A(rommelxcastro, [github](https://github.com/rommelxcastro)) - i have 4 years working on web development, but i been working mostly on Front-end and some PHP with Wordpress and open cart, right now i'm reading some books about patterns, oop with PHP, i want to learn about high scale website and what is the best way to work with real applications
 
