@@ -535,6 +535,8 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 
 * **Javier Cadiz** (jcadiz, [github](https://github.com/jcadiz), [twitter](http://twitter.com/cadizjavier)) - I have 3 years of experience in web development. I'm very interested in DevOps, OOP, MVC, Design Patterns, TDD, Continuos Integration, Vagrant, Git, REST APIs and any kind of development and deployment strategies. I'm focusing right now in PHP development (mainly Laravel 4) as well as any other kind of exciting development platforms such as Rails, EmberJS, AngularJS, NodeJS. I love startups projects, build kick-ass web applications and learn a lot of new things. Finally i'm interested too in expand my leader/speaker/writer skills and contribute to open source projects.  
 
+* **Chad Minick** (cythrawll, [github](https://github.com/cythrawll), [twitter](http://twitter.com/cythrawll)) - Seasoned Developer wanting to break into C development for PHP Extension writing and eventually PHP Core development. 10+ years of PHP development experience, with plenty of experience in Java, scala, javascript, Mathematica, and many other languages.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
