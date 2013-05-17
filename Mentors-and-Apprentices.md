@@ -539,6 +539,8 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 
 * **Chad Minick** (cythrawll, [github](https://github.com/cythrawll), [twitter](http://twitter.com/cythrawll)) - Seasoned Developer wanting to break into C development for PHP Extension writing and eventually PHP Core development. 10+ years of PHP development experience, with plenty of experience in Java, scala, javascript, Mathematica, and many other languages.
 
+* **Jesse Foutch** (jfoutch, [github] (https://github.com/jfoutch)) - I have 2 years of experience in web development mostly all front end. Mainly HTML, CSS, JavaScript and jQuery. I spent a couple months trying to learn Rails so I have a decent understanding of MVC. I have read a book on PHP and used it for contact forms etc. but I'm looking to expand my knowledge. My main goal is to get good enough to pick up a framework and write my own web apps.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
