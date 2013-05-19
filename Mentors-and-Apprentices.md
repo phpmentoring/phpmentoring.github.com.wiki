@@ -13,7 +13,6 @@ Format:
 
 * Kyle Hudson (kylehudson, [github](https://github.com/kylejmhudson)) - Eight years of professional application development. Accepting developers of all levels looking for guidance in PHP, OOP, design patterns, TDD, web application architecture, git, jQuery, Frameworks (Zend, CodeIgniter, Laravel), MySQL, MongoDB, scalable applications and distributed systems. Consult on anything cloud or security related.
 
-* Hemendra kumar (hemc, [github](https://github.com/hemendra619)). I have little experience in PHP and Yii framework want to explore OOP and TDD and Architecture
 * Ole Aass (oaass, [github](https://github.com/oaass)). Interested in helping developers who want's to learn the actual PHP language and not just frameworks. I have been working with PHP and MySQL for over a decade.
 
 * Brian McGarvie (mcgarvie, [github](https://github.com/mcgarvie)). Lead Developer, been working with PHP from PHP3 - around 12 or more years. Willing to help out all levels from beginner to those transitioning from other platforms. Experienced in architecture of extremely complex and scalable sites, as well as simple stuff. Happy to give guidance to all thing webby and PHP-related (design patterns, source control, fluffy UI & UX stuff, database design etc etc).
@@ -122,6 +121,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 * Patrick Schwisow (pschwisow, [github](https://github.com/PSchwisow)) - I actually studied Computer Science and am currently a Software Team Leader. I can mentor on OOP, Doctrine ORM, coding standards, code quality, and developer workflow.
 
 ## Apprentices Currently Accepting Mentors
+
+* Hemendra kumar (hemc, [github](https://github.com/hemendra619)). I have little experience in PHP and Yii framework want to explore OOP and TDD and Architecture
 
 * **Spencer Sims** (neoadventist, [GitHub](http://spencersims.com/github), [LinkedIn](http://spencersims.com/linkedin), [Google+](http://spencersims.com/+), [Email](http://spencersims.com/email)) - I've been working with PHP for about three years in a _non objected oriented way_ (which is the issue). I would like to have tasks assigned to me and be mentored that way. I have a BS in Computer Science but I would like a mentor for the long haul until I have enough knowledge to become one. I'm currently looking for a position as a PHP developer so I really want to improve my skills and I need accountability! Thanks. 
 
