@@ -566,8 +566,6 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 * ElizabethN (mentor) / pschwisow (apprentice) - writing, public speaking, community building
 * ElizabethN (mentor) / sprunka (apprentice) - writing, public speaking, community building
 * ElizabethN (mentor) / Tocacar (apprentice) - writing
-* dcousineau (mentor) / sica07 (apprentice) - Design patterns, PHP & JS best practices, jQuery, Backbone
-* dcousineau (mentor) / dogmatic69 (apprentice) - JavaScript best practices, Backbone
 * mindyk (mentor) / vovaminiof (apprentice) - php backend development
 * mikushi (mentor) / adsw12 (apprentice) - html5, css, js, OOP, MVC
 * jakefolio (mentor) / jamesaanderson (apprentice) - OOP, frameworks, Rails 
