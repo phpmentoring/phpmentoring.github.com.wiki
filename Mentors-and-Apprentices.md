@@ -120,7 +120,7 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * Patrick Schwisow (pschwisow, [github](https://github.com/PSchwisow)) - I actually studied Computer Science and am currently a Software Team Leader. I can mentor on OOP, Doctrine ORM, coding standards, code quality, and developer workflow.
 
-* Sudaraka Wijesinghe (suda, [contact](http://sudaraka.org/contact), [Google+](https://plus.google.com/110710731372417908982/), [twitter](https://twitter.com/sudaraka) - I'm a freelance programmer mostly working LAMP projects over past 12 years. I like to use raw PHP as much as possible, but do use frameworks when necessary. I'm also a Linux power user, free software geek and do programming in other languages. I'm from Sri Lanka, I read, write, speak both English and Sinhala. You are welcome to pick my brain.
+* Sudaraka Wijesinghe (suda, [github](https://github.com/sudaraka), [Google+](https://plus.google.com/110710731372417908982/), [twitter](https://twitter.com/sudaraka) - I'm a freelance programmer mostly working LAMP projects over past 12 years. I like to use raw PHP as much as possible, but do use frameworks when necessary. I'm also a Linux power user, free software geek and do programming in other languages. I'm from Sri Lanka, I read, write, speak both English and Sinhala. You are welcome to pick my brain.
 
 ## Apprentices Currently Accepting Mentors
 
