@@ -555,6 +555,8 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 
 * Joshua Stine (joshuastine, [github](https://github.com/joshuastine)) - Self taught code hack! When I out-grew classic ASP (I built some monsters) I turned to PHP and Codeigniter.  Still a hack I've been investing a lot of time into learning the intracies of OOP and PHP, instead of just hacking away at code until it works. Specifically I've been working with Laravel 4, Composer, Git, PHPUnit, Codeception and a few other related technologies.  Now more than ever I feel that while I have a tremendous amount left to learn, I'm a few short steps away from some 'Ah Ha!' moments - specifically around concepts such as interfaces and testing.  I'm currently working on a complex crm project for my self owned business and I'd love some guidance.  It's time to put it all together, with your help I know I will!
 
+Lukasz Korona (czomber, [github](https://github.com/czomber)) - I'm learning PHP for 3 years now. I've already created some applications currently working online. However I would like to enter on next level in my PHP skills. First of all I need to understand thoroughly OOP and then I would like to create loosely coupled code and be able to use TDD practices. I have basic knowledge of Linux (Centos, Ubuntu) and AMP stack.Recently I started using Git. I am available almost everyday on evenings.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
