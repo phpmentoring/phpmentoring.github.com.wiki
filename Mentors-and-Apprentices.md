@@ -557,6 +557,8 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 
 * **Lukasz Korona** (czomber, [github](https://github.com/czomber)) - I'm learning PHP for 3 years now. I've already created some applications currently working online. However I would like to enter on next level in my PHP skills. First of all I need to understand thoroughly OOP and then I would like to create loosely coupled code and be able to use TDD practices. I have basic knowledge of Linux (Centos, Ubuntu) and AMP stack.Recently I started using Git. I am available almost everyday on evenings.
 
+* **Alex Klochkov** (alexeyklochkov, [github](https://github.com/AlexeyKlochkov), [twitter](http://twitter.com/klochkov_ru)) - I have 2 years of experience as PHP developer.I would like to improve my PHP skills.I'm interested in learning more about OOP,frameworks(especially YII),MVC model.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
