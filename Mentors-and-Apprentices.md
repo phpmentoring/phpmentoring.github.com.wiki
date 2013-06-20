@@ -562,6 +562,8 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 
 * **Alex Klochkov** (alexeyklochkov, [github](https://github.com/AlexeyKlochkov), [twitter](http://twitter.com/klochkov_ru)) - I have 2 years of experience as PHP developer.I would like to improve my PHP skills.I'm interested in learning more about OOP,frameworks(especially YII),MVC model.
 
+* Mat Gargano (mgargano, [github](https://github.com/matstars)) - I'm a self taught developer who's been coding professionally for 2.5 years, but began to teach myself PHP (on a hobby level) around 7 years ago. I taught myself HTML, CSS and JavScript over the past decade or so as well. When I was 28 I changed careers from financial something-or-other (official title :-P) to a web developer. Began as a frontend guy handling HTML/CSS/JS on a JSP built site, when that got boring I ramped up my PHP knowledge and got a job as a WordPress developer at a startup, where I am now. I'm interested in mastering an MVC framework (already know the basics), design patterns, scaling PHP, tuning my stack for performance and picking up on what I may have missed since I was never formally taught programming.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
