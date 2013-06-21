@@ -564,6 +564,8 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 
 * Mat Gargano (mgargano, [github](https://github.com/matstars)) - I'm a self taught developer who's been coding professionally for 2.5 years, but began to teach myself PHP (on a hobby level) around 7 years ago. I taught myself HTML, CSS and JavScript over the past decade or so as well. When I was 28 I changed careers from financial something-or-other (official title :-P) to a web developer. Began as a frontend guy handling HTML/CSS/JS on a JSP built site, when that got boring I ramped up my PHP knowledge and got a job as a WordPress developer at a startup, where I am now. I'm interested in learning what, why and how to use PHPUnit, mastering an MVC framework (already know the basics), design patterns, scaling PHP, tuning my stack for performance and picking up on what I may have missed since I was never formally taught programming.
 
+* **Valerio Callegaro** (Sending out an SOS, [github](https://github.com/SendingoutanSOS)) - Hi all, I am a mass communication graduate who is trying to learn some HTML/CSS/JS, Photoshop and related skills for webdesign and newsletter creation. Since I believe things I do are very basic, I think any experienced programmer could easily help me with my development and issues. Sometimes I spend a lot of time trying to fix a little thing, while someone experienced would probably do it in a minute! I'm looking forward to hearing from you. Cheers,
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
