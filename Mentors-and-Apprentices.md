@@ -57,8 +57,6 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 * Elizabeth Naramore (elizabethn, [github](https://github.com/elizabethn)) - Accepting those interested in rounding out and advancing their career through technical writing, public speaking, interpersonal communication and community involvement.  If you are ready to take your career to the next level and go beyond just being able to code, I can help you!
 
-* Erika Heidi (erikaheidi, [github](https://github.com/erikaheidi)) - I'm more a generalist, working with different aspects of programming mostly in PHP. Also interested in deployment / devops stuff. PHP54, Silex, Symfony, Twig, Mysql, Javascript, Phing, Vagrant, Puppet, GD, Imagemagick, APIs, OAuth, Apache, Linux...
-
 * Evert Pot (evrt, [github](https://github.com/evert)) - This sounds like fun and interesting; I think I may be able to provide hand regarding architecture of large web applications with all sorts of technologies.
 
 * Marcus Recck (recck, [github](https://github.com/recck)) - Accepting new developers looking to learn the basics of PHP, little-experienced developers wanting to practice better methods of problem solving, and developers looking to combine PHP and jQuery into their projects.
@@ -609,3 +607,4 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 * john_deery (mentor) / danjswade (apprentice) - All about PHP
 * john_deery (mentor) / kamronb (apprentice) - All about PHP
 * jtreminio (mentor) / 0r1 (apprentice) - All about PHP
+* erikaheidi (mentor) / malukenho (apprentice) - All about PHP
