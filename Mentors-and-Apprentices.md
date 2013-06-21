@@ -57,7 +57,7 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 * Elizabeth Naramore (elizabethn, [github](https://github.com/elizabethn)) - Accepting those interested in rounding out and advancing their career through technical writing, public speaking, interpersonal communication and community involvement.  If you are ready to take your career to the next level and go beyond just being able to code, I can help you!
 
-* Erika Heidi (erikaheidi, [github](https://github.com/erikaheidi)) - Working with PHP for about 10 years. I'm more a generalist, working with different aspects of programming mostly with PHP. Also interested in deployment / devops stuff. Extended experience with image manipulation (imagick, GD). Working currently with Symfony and Silex. I love to help other people to find a direction - because thats what we can do as mentors, and is up to the apprentice to find out more and go deeper.
+* Erika Heidi (erikaheidi, [github](https://github.com/erikaheidi)) - I'm more a generalist, working with different aspects of programming mostly in PHP. Also interested in deployment / devops stuff. PHP54, Silex, Symfony, Twig, Mysql, Javascript, Phing, Vagrant, Puppet, GD, Imagemagick, APIs, OAuth, Apache, Linux...
 
 * Evert Pot (evrt, [github](https://github.com/evert)) - This sounds like fun and interesting; I think I may be able to provide hand regarding architecture of large web applications with all sorts of technologies.
 
