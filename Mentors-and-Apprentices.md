@@ -566,6 +566,8 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 
 * **Valerio Callegaro** (Sending out an SOS, [github](https://github.com/SendingoutanSOS)) - Hi all, I am a mass communication graduate who is trying to learn some HTML/CSS/JS, Photoshop and related skills for webdesign and newsletter creation. Since I believe things I do are very basic, I think any experienced programmer could easily help me with my development and issues. Sometimes I spend a lot of time trying to fix a little thing, while someone experienced would probably do it in a minute! I'm looking forward to hearing from you. Cheers,
 
+* Gavin Kimpson(gkimpson, [github](https://github.com/gkimpson)) - I'm a self taught developer who's been coding professionally for sometime now but am always looking to improve my skills in PHP/Javascript & MySQL. I would be interesting in learning all forms of Unit Testing & Behaviour Driven Development and how to best use these within  real-life applications. In addition I would like to learn more about design patterns and how I can use these on a daily basis. Finally I would love to know more about building scalable systems and using tools such as Jenkins for continuous integration which are vital for large web applications.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
