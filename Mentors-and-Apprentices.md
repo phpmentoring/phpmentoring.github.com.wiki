@@ -568,6 +568,8 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 
 * **Gavin Kimpson** (gkimpson, [github](https://github.com/gkimpson)) - I'm a self taught developer who's been coding professionally for sometime now but am always looking to improve my skills in PHP/Javascript & MySQL. I would be interesting in learning all forms of Unit Testing & Behaviour Driven Development and how to best use these within  real-life applications. In addition I would like to learn more about design patterns and how I can use these on a daily basis. Finally I would love to know more about building scalable systems and using tools such as Jenkins for continuous integration which are vital for large web applications.
 
+* Lucus Allen (stuck-in-code, [github](https://github.com/stuck-in-code)) - I'm a self taught web developer who has been working in the field for the last 3-4 years. I feel like there may be things I am missing from being self taught and would really like to improve upon those. I am currently using Codeigniter on a LAMP stack with JQuery, JQuery mobile, bootstrap. I would love to get into Laravel and improve my codeigniter skills as well.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
