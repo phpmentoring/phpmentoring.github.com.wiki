@@ -572,7 +572,7 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 
 * Jeremy Lindblom (jeremeamia, [github](https://github.com/jeremeamia)) - PHP software engineer that has worked on both applications and libraries. I'm looking for a mentor to help with things like conference speaking, blogging and/or technical writing, running user groups. As far as development goes, I'm looking for *advanced* guidance on design patterns, OOP, testing. I'm also interested in learning about Vagrant, Chef, Puppet, and other tools in that space.
 
-* Paul Andre Francisco (paulandre, [github](https://github.com/paullandre)) - I'm a PHP Developer and Java (some experience) and using Symfony2 framework, Doctrine2 orm, html5, css3, jquery, bootstraping and have been programming for 5 years only and want to learn more and master PHP programming as it is one of the powerful web scripting today. I also want to share my knowledge someday which hopefully will be gained from here. Here also is my email erdan08@yahoo.com.
+* **Paul Andre Francisco** (paulandre, [github](https://github.com/paullandre)) - I'm a PHP Developer and Java (some experience) and using Symfony2 framework, Doctrine2 orm, html5, css3, jquery, bootstraping and have been programming for 5 years only and want to learn more and master PHP programming as it is one of the powerful web scripting today. I also want to share my knowledge someday which hopefully will be gained from here. Here also is my email erdan08@yahoo.com.
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
