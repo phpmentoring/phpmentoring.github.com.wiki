@@ -574,6 +574,8 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 
 * **Paul Andre Francisco** (paulandre, [github](https://github.com/paullandre)) - I'm a PHP Developer and Java (some experience) and using Symfony2 framework, Doctrine2 orm, html5, css3, jquery, bootstraping and have been programming for 5 years only and want to learn more and master PHP programming as it is one of the powerful web scripting today. I also want to share my knowledge someday which hopefully will be gained from here. Here also is my email erdan08@yahoo.com.
 
+* **Jesse Cascio** (jvcascio, [github](https://github.com/jvcascio)) - I am a full time PHP developer.  I have about 4 years of PHP experience, two with OO programming and MVC design.  I am looking to get some feedback from senior developers on some of my projects as well as take the time to code / peer review other projects to both learn from and help teach others.  I am also familiar with MySQL database design, jQuery, NoSQL, basic linux admin, Solr, REST API design, ORM, PHPUnit, and system architecture. jessecascio@gmail.com
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
