@@ -24,8 +24,6 @@ Format:
 
 * Shawn Biddle (shawncplus, [github](https://github.com/shawncplus)) - Accepting developers of any level: PHP, JS, nodejs, git, Vim, public speaking, open source. If it's on my github page I'm willing to teach it.
 
-* Josh Butts (jimbojsb, [github](https://github.com/jimbojsb)) - Happy to pair up with someone who is self-taught in PHP and is ready to take their skills to the next level. I have over a decade of PHP experience and have taught several classes to beginners and intermediates.
-
 * Justin Carmony (carmony, [github](https://github.com/justincarmony)) - Accepting beginner or intermediate developers on all general aspects of web development with PHP & related tools. Is also open to mentoring more senior developers in Redis and MySQL Profiling & Query Optimization.
 
 * Jeff Carouth (jcarouth, [github](https://github.com/jcarouth)) - Accepting developers of all levels looking for guidance in a career working with PHP, OOP, design patterns, web application architecture, testing, git/github, JavaScript, MySQL or SQL, conference speaking, and related topics.
