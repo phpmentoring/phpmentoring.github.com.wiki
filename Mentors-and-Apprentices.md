@@ -578,6 +578,9 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 
 * **Richard Sefton** ([github](https://github.com/RichardSefton))- I am a full time tailor looking to learn php to help develop a web based database for the company I work for. I would also like to probably look at learning other programming languages after. I don't know what books are any good, and forums never gaurantee results so I'm signing up here. 
 
+* **David McGlone** ([github](https://github.com/dlmcglone))- I've been using php for quite some time and I could probably consider myself to be on an intermediate/advanced level. I decided to join this group not only to receive mentorship but also to mentor others as well. I'm also familiar with MySQL, CSS and SMARTY. 
+
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
