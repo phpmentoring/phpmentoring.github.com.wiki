@@ -586,6 +586,8 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 
 * **Braden Brodersen** (azureKnight, [github](https://github.com/saysora)) - I myself am more of a front end programmer. I've been doing CSS and HTML for quite a few years, and even using CMS's regularly to do websites and projects for friends, family, and a client here or there. I've noticed a large need to learn programming and real programming in the areas of php and other functional languages. I'm a beginner in PHP, MySQL, and any other actual back-end programming, but I know quite a bit about them, just not learned. My goal is to learn enough to contribute and be a useful aid to others, as well as make functional websites. I hope to learn, and if I can in any way, share what I now know, and will know. 
 
+* **Erwin Novo**([github](https://github.com/erwinnovo)) - I am a Special Education teacher and I have a basic knowledge in HTML/CSS/Javascript/jQuery/Php with MySQL.  Currently, I am doing a self - study in PHP with MySQL.  I would like to create a website of my own using the web technologies I just mentioned.  I would be glad if any experienced programmer having knowledge in the technologies I mentioned can mentor me to achieve my goal in creating an educational website from the ground up - starting from web hosting to web maintenance.  Thanks so much!!!
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
