@@ -602,10 +602,9 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 * ramsey (mentor) / jwoodcock (apprentice) - OOP, git, best practices
 * EricHogue (mentor) / wissem (apprentice) - TDD, OOP, PHP architecture 
 * dogmatic69 (mentor) / BigHeadCreations (apprentice) - CakePHP, OOP
-* mfrost503 (mentor) / mindyk (apprentice) - OOP, Frameworks, best practices
 * mfrost503 (mentor) / tyleretters (apprentice) - World Domination
 * tyleretters (mentor) / davidcarlsten (apprentice) - Fundamentals, Web Development, Computer Science
-* mfrost503 (mentor) / jasonamyers (apprentice) - TDD, OOP, Design Patterns
+* mfrost503 (mentor) / conord (apprentice) - TDD
 * EricHogue (mentor) / dprvig (apprentice) - TDD, OOP, CI
 * Davey (mentor) / EricHogue (apprentice) - Career, Best practices, public speaking
 * ElizabethN (mentor) / pschwisow (apprentice) - writing, public speaking, community building
