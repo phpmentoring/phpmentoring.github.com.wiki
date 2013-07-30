@@ -8,8 +8,6 @@ Format:
 ```* <Real Name> (<Online Handle>, [github](https://github.com/<pagelink>)) - <Description of your goals in finding a mentor/apprentice>```
 
 ## Mentors Currently Accepting an Apprentice
-* RamSai Kiran(ramsai,[github](https://github.com/ramsai007))- I  am looking for a mentor and i am working on php, mysql with 4+years of experience. I am here to learn Zend Framework. Currently working as a Senior Web Developer leading 4 members of a team. Knowledge in MVC Architecture, working currently on Codeigniter.
-
 * Kannan Rajendiran (kannanru, [github](https://github.com/kannanru)) - I would be glad to help someone who are struggling to get some mentor. I have 7+ years of experience in web development. Currently leading 6 members of team as a Team Lead/System Architect. I could help some to pick right technology for their project. Familiar in architecting the software. Technologies: HTML5, PHP, Code Igniter, Zend Framework. 
 
 * Kyle Hudson (kylehudson, [github](https://github.com/kylejmhudson)) - Eight years of professional application development. Accepting developers of all levels looking for guidance in PHP, OOP, design patterns, TDD, web application architecture, git, jQuery, Frameworks (Zend, CodeIgniter, Laravel), MySQL, MongoDB, scalable applications and distributed systems. Consult on anything cloud or security related.
@@ -125,6 +123,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 * Jeremy Lindblom (jeremeamia, [github](https://github.com/jeremeamia)) - PHP software engineer that has worked on both applications and libraries. Would like to mentor on any of the following at the beginning to intermediate level: general PHP, OOP, design patterns, unit testing, using web services, AWS, git, technical interviews.
 
 ## Apprentices Currently Accepting Mentors
+
+* RamSai Kiran(ramsai,[github](https://github.com/ramsai007))- I  am looking for a mentor and i am working on php, mysql with 4+years of experience. I am here to learn Zend Framework. Currently working as a Senior Web Developer leading 4 members of a team. Knowledge in MVC Architecture, working currently on Codeigniter.
 
 * **Ron V.** ([GitHub](https://github.com/Ron916), [Email](mailto:Ron@DefiniteDev.com)) (added 7/29/13) - I'm pretty sure I'm considered Entry-Level Employable at this point.  I have a project I would like to create with Laravel as the API backend, and then possibly JQuery/JS for a front end, but I would like some feedback and guidance as I go along.  It is important to me to use proper OOP/SOLID Design Patterns, along with adhering to PSR standards and other best practices.  I also would like to learn how to Unit Test this project.  I'm in Sacramento, CA.  It would be great if I could find a mentor in my general area.  My current goal is to find an Entry-Level position where I can contribute to a team and learn as I go along.
 
