@@ -588,7 +588,7 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 
 * **Erwin Novo**([github](https://github.com/erwinnovo)) - I am a Special Education teacher and I have a basic knowledge in HTML/CSS/Javascript/jQuery/Php with MySQL.  Currently, I am doing a self - study in PHP with MySQL.  I would like to create a website of my own using the web technologies I just mentioned.  I would be glad if any experienced programmer having knowledge in the technologies I mentioned can mentor me to achieve my goal in creating an educational website from the ground up - starting from web hosting to web maintenance.  Thanks so much!!!
 
-* **Murtada** (Martiza, [github](https://github.com/martiza)) -Hi there, am a LIMS consultan in the middel east, MIS graduate , self taught and Google was and still my best friend, mostly I was coding procedural php, recently I have build up in interset in frameworks, specifically Symfony , then I hit the wall of OOP 
+* **Murtada** (Martiza, [github](https://github.com/martiza)) -Hi there, am a LIMS consultant in the middle east, MIS graduate , self taught and Google was and still my best friend, mostly I was coding procedural php, recently I have build up an interest in frameworks, specifically Symfony , then I hit the wall of OOP 
 so I would like to expand my knowledge in OOP, Design patterns,unit testing and all the good stuff of modern PHP. Cheers. 
 
 ## Currently Paired
