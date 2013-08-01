@@ -631,4 +631,3 @@ so I would like to expand my knowledge in OOP, Design patterns,unit testing and 
 * john_deery (mentor) / danjswade (apprentice) - All about PHP
 * john_deery (mentor) / kamronb (apprentice) - All about PHP
 * jtreminio (mentor) / 0r1 (apprentice) - All about PHP
-* erikaheidi (mentor) / malukenho (apprentice) - All about PHP
