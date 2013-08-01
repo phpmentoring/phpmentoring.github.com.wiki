@@ -603,6 +603,7 @@ so I would like to expand my knowledge in OOP, Design patterns,unit testing and 
 * elazar (mentor) / keelerm84 (apprentice) - Architecture, web services, frameworks
 * elazar (mentor) / conord (apprentice) - Design patterns, best practices, git
 * ramsey (mentor) / jwoodcock (apprentice) - OOP, git, best practices
+* augustohp (mentor) / malukenho (apprentice) - All about PHP
 * EricHogue (mentor) / wissem (apprentice) - TDD, OOP, PHP architecture 
 * dogmatic69 (mentor) / BigHeadCreations (apprentice) - CakePHP, OOP
 * mfrost503 (mentor) / tyleretters (apprentice) - World Domination
