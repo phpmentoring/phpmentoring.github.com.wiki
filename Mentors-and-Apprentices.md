@@ -591,6 +591,9 @@ A self-taught PHP programmer who has built a good few projects of varying sizes 
 * **Murtada** (Martiza, [github](https://github.com/martiza)) -Hi there, am a LIMS consultant in the middle east, MIS graduate , self taught and Google was and still my best friend, mostly I was coding procedural php, recently I have build up an interest in frameworks, specifically Symfony , then I hit the wall of OOP 
 so I would like to expand my knowledge in OOP, Design patterns,unit testing and all the good stuff of modern PHP. Cheers. 
 
+* **Augusto Toledo** (aualtopoll, [github](https://github.com/aualtopoll)) - I have 4 years of experience developing ERP software and web pages with technologies such as oop with php, codeigniter, html, css, jquery, mysql, git. I'm currently in my third year of IT Engineering.
+But I'm kind of a lonely wolf. Always selftaught. I've Never took part on any project or team of developers. I've never had a mentor (more than just a teacher) who could guide me and teach me the ways of software engineering. Thanks!
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
