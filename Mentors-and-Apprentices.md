@@ -594,6 +594,8 @@ so I would like to expand my knowledge in OOP, Design patterns,unit testing and 
 * **Augusto Toledo** (aualtopoll, [github](https://github.com/aualtopoll)) - I have 4 years of experience developing ERP software and web pages with technologies such as oop with php, codeigniter, html, css, jquery, mysql, git. I'm currently in my third year of IT Engineering.
 But I'm kind of a lonely wolf. Always selftaught. I've Never took part on any project or team of developers. I've never had a mentor (more than just a teacher) who could guide me and teach me the ways of software engineering. Thanks!
 
+* **Dave Morton (GeekCaveCreations, [github](https://github.com/Dave-Morton) [email](http://www.geekcavecreations.com/?contactMe)) - I've been doing web design as a hobby since the mid- to late-90's, and have been using PHP practically from the start, but it's all been pretty much on the procedural side of coding, and I've only just recently begun to learn about OOP. I've also been programming computers and writing code in various languages since the late 70's (also as a hobby). Everything that I've learned was through self education, and I've got "holes" in my experience as a result (not to mention more than a few bad coding habits). I'd like to fix that, and learn not only PHP classes and objects, but also best practices, and when ~NOT~ to attack a problem with brute force. Eventually I would love to get to a point where I can pass along what I've learned to others.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
