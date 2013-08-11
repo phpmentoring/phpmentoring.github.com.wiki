@@ -643,3 +643,4 @@ But I'm kind of a lonely wolf. Always selftaught. I've Never took part on any pr
 * john_deery (mentor) / danjswade (apprentice) - All about PHP
 * john_deery (mentor) / kamronb (apprentice) - All about PHP
 * jtreminio (mentor) / 0r1 (apprentice) - All about PHP
+* elazar (mentor) / TerryG (apprentice) - General PHP & assorted topics
