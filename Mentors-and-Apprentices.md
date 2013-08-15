@@ -604,6 +604,8 @@ But I'm kind of a lonely wolf. Always selftaught. I've Never took part on any pr
 
 * **Terry G** (TerryG, [github](https://github.com/tgodier) [email] (in my github profile) - I've been learning programming and creating websites for years now. I still consider myself a "slightly studied" novice. I have been involved in running/launching/marketing websites for the past 10 years in a fulltime capacity. I'm looking to get more serious about php & mysql development in order to start launching my dream projects instead of relying on wordpress + off the shelf software. 
 
+* Jihoon Cheong(Jihoon,[github](https://github.com/iamhunee)) - I'm a Korean guy. Since I graduated from uni a few month ago, I have been making personal web page with php, mysql and jquery in order to improve programming knowledge. So far, the google is my best friend but i feel desperately i need someone who can mentor me. Hopefully, I'm looking forward to hearing from you.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
