@@ -271,6 +271,9 @@ So I would be very grateful for a mentor who would like to help me grow and nurt
 
 * Mark Hanson (mhanson01, [github](https://github.com/mhanson01)) - I'm self taught and would consider myself an intermediate.  I grasp a lot of concepts, but sometimes fail to implement them into my projects so I lack experience with some advanced topics.  I am a one person web development team so it's easy to just do what works for me.  I'm looking to continue to learn (and then implement) use of OOP, git/version control, CodeIgniter to expand my horizons.
 
+* Simon Eritrea (Eritrea, [github](https://github.com/Eritrea)) - I'm a self-taught PHP-er, Still learning the basic stuff.  and I would love to learn more about PHP and OOP concepts. I really need some guys and advises, I am new to pretty-much everything, so I am willing to consider anyone to be my mentor. 
+
+
 * Karna Jani (karnajani, [github](https://github.com/karnajani)) - I learned about php while messing around with customizing wordpress. After enough fiddling about, I'd taught myself enough to get an entry level position as a developer. Through my job, I've discovered CI and other frameworks. It's really cool to have frameworks doing a lot of the heavy lifting for me, but I'd like a mentor to help me understand the guts of a framework, and how to go about building upon them.
 
 * Leonard Kiyoshi Bogdonoff (LKBGIFT, [github](https://github.com/lkbgift)) - $_status: I have been personally learning php development through CMS web development. Mainly, my exposure to WordPress theme development has given me a practical outlet for using what I've learned. $_goal: Be able to freelance as a web developer on large scale database heavy websites. Learn the ins and outs of utilizing PHP's database relationship. Finally, learn how to make secure, efficient, mash-ups using open-source/web app APIs.
