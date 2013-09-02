@@ -647,7 +647,8 @@ But I'm kind of a lonely wolf. Always selftaught. I've Never took part on any pr
 * cballou (mentor)/ Alan Contreras (apprentice) - Security (Wordpress, AJAX), Wordpress plugin development
 * mcgarvie (mentor)/ ramlaxman(apprentice)- All about PHP development,OOP, frameworks.
 * nilamdoctor (mentor) / praveenbhat (apprentice) - PHP basics along with CakePHP.
-* jmather(mentor) / coderabbi(apprentice) - Object-Oriented PHP Architecture & Design Patterns, Test-Driven Development & Career Guidance
+* jmather (mentor) / coderabbi (apprentice) - Object-Oriented PHP Architecture & Design Patterns
+* mfrost (mentor) / coderabbi (apprentice) - Test-Driven Development
 * elazar(mentor) / deadlugosi(apprentice) - Being a better developer
 * dragonbe (mentor) / nicolasiugo (apprentice) - Quality Assurance, Unit Testing, Continuous Integration and PSR standards
 * jcarouth (mentor) / wallylawless (apprentice) - OOP, TDD, Architecture
