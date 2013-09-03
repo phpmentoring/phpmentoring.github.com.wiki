@@ -124,6 +124,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* Florian Beijers (@zersiax / florianbeij on twitter / fb) github: https://github.com/zersiax. I am a computer science student and I have chosen PHP as one of the few languages I want to be truly proficient in. I want to move past thoughtlessly entering code without understanding what I'm doing and I'm willing to learn and work hard to get proficient in this language so I can take a good shot at developing full-fledged web applications. I need someone to just sit down with me and go through the ideas and questions I have with me, so I can understand if and why my ideas are flawed, how to improve them and how to eventually reach a final product. I'd also like to learn to work with cakePHP, since that is a framework thats being used heavily at a place I hope to start a job at soon.
+
 * Phil Gilbert (codecrunch, [github](https://github.com/codecrunch)) - Self taught PHP developer, been using Codeigniter for the past four years. I would like to further my understanding of advanced PHP concepts, build my confidence without blindly using a framework and not fully understanding its workings. As the sole developer at my work, I would enjoy having conversations with a mentor about web development :) West Midlands, UK based.
 
 * Joseph Parkton (jParkton, [github](https://github.com/jparkton), [email] (jparkton@gmail.com)) -  I have been coding in HTML / CSS for years just doing basic sites and templates. I am trying to learn programming. I chose PHP as my language. I have been trying to understand OOP for quite some time and failing quite well. I have taken multiple classes online Coursera, Udacity, edX and failed them all. They move too fast for me and I don't comprehend the terminology, some of it I know to Google but even those baffle me most of the time. I have tried Python, Java, and Javascript to no avail. I understand basic structure and terminology I have a very difficult time with algorithms and how to ask what I want to understand. I would like to work with someone who can help me grasp OOP in general and PHP specifically. Any medium is appreciated either IRC, email, github etc.
@@ -628,7 +630,7 @@ But I'm kind of a lonely wolf. Always selftaught. I've Never took part on any pr
 * elazar (mentor) / conord (apprentice) - Design patterns, best practices, git
 * ramsey (mentor) / jwoodcock (apprentice) - OOP, git, best practices
 * erikaheidi (mentor) / malukenho (apprentice) - All about PHP
-* EricHogue (mentor) / wissem (apprentice) - TDD, OOP, PHP architecture 
+* EricHogue (mentor/ wissem (apprentice) - TDD, OOP, PHP architecture 
 * dogmatic69 (mentor) / BigHeadCreations (apprentice) - CakePHP, OOP
 * mfrost503 (mentor) / tyleretters (apprentice) - World Domination
 * tyleretters (mentor) / davidcarlsten (apprentice) - Fundamentals, Web Development, Computer Science
