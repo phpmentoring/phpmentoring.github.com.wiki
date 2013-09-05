@@ -8,7 +8,7 @@ Format:
 ```* <Real Name> (<Online Handle>, [github](https://github.com/<pagelink>)) - <Description of your goals in finding a mentor/apprentice>```
 
 ## Mentors Currently Accepting an Apprentice
-* Nestor Mata (nestor.mata, [github](https://github.com/nestormata)) - I've being a mentor with co workers all my life and I think this would be a great opportunity to keep mentoring someone. I'm a Zend Certified Engineer and Oracle Certified Professional MySQL Developer, I'm a Drupal expert and I've being working with different web technologies for 13 years. I focus a lot on performance, cache, optimisations, but as well as the basics and I'm looking to learn more technologies, so maybe if you want me to mentor you I could learn new things next to you.
+* Nestor Mata (nestor.mata, [github](https://github.com/nestormata)) - I've being a mentor with co workers all my life and I think this would be a great opportunity to keep mentoring someone. I'm a Zend Certified Engineer and Oracle Certified Professional MySQL Developer, I'm a Drupal expert and I've being working with different web technologies for 13 years. I focus a lot on performance, cache, optimisations, but as well as the basics and I'm looking to learn more technologies, so maybe if you want me to mentor you I could learn new things next to you. I can mentor you on English or Spanish.
 
 * Kannan Rajendiran (kannanru, [github](https://github.com/kannanru)) - I would be glad to help someone who are struggling to get some mentor. I have 7+ years of experience in web development. Currently leading 6 members of team as a Team Lead/System Architect. I could help some to pick right technology for their project. Familiar in architecting the software. Technologies: HTML5, PHP, Code Igniter, Zend Framework. 
 
