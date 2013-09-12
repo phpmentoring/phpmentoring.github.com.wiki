@@ -664,3 +664,4 @@ But I'm kind of a lonely wolf. Always selftaught. I've Never took part on any pr
 * elazar (mentor) / TerryG (apprentice) - General PHP & assorted topics
 * dragonbe (mentor) / ramsai007 (apprentice) - Zend Framework
 * dragonbe (mentor) / hbeague (apprentice) - Scalable Application architectures and best practices
+* dragonbe (mentor) / denbatte (apprentice) - Unittesting
