@@ -77,8 +77,6 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 * Harry Walter (haswalt/versionable, [github](https://github.com/haswalt)) - Accepting those interested in both learning from scrath PHP and those looking to improve their PHP knowledge. I specialize in high performance and scalable applications, test driven development and general PHP community help.I am also to mentor those looking to get into the PHP community and work world that need either a boost of tips for applying themselves to finding the right aspect of PHP for them.
 
-* Kathryn Reeve (BinaryKitten, [github](https://github.com/BinaryKitten)) - OOP, Doctrine 1.2 performance techniques, JavasScript, jQuery, git, Zend Framework 1, PHP lambdas & anonymous functions & other assorted intermediate level topics. 
-
 * Lee Walker (Sinless, [github](https://github.com/leewalkergm)) - Willing to assist anybody with learning basic to advanced PHP. OOP, MVC, PHP and AJAX
 
 * Evan Coury (EvanDotPro, [github](https://github.com/EvanDotPro)) - As a PHP 5.3 and Zend Framework ZCE, I'm always happy to help developers of all levels in any way I can: PHP, Zend Framework, OOP design, Git, HTML/JS/CSS, MySQL, Node.js, Linux, Vim, etc -- anything you see on my GitHub profile.
