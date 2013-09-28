@@ -628,6 +628,15 @@ What I am looking for:
 IDEALLY someone who is based in London as it would be great to be able to meet up face to face once in a while. I appreciate that this narrows my search down quite a lot and if any mentors who are not based in London think they might like to work with me please do get in touch anyway :)
 Thanks for reading, Clare
 
+* **Marc Giroux**  (4c4-mgiroux, [github](https://github.com/4c4-mgiroux))
+About me:
+I've been a developer for over 10 years and i've been focusing on medium to big traffic projects, web applications and php driven "app backbone" for iOS apps. I've been playing with NoSql for a while (mainly mongoDB) and the social apis too. I've worked alot with CI and Wordpress but in the last 4-5 years i've been working on my own framework and tools.
+My goals:
+Exchange with someone on different php ideologies, best practices, security in php, etc.
+Who am I willing to mentor:
+Any developer that wants to learn more about performance, best practices in coding styles, OOP, NoSQL (MongoDB), MySQL, Javascript, LAMP stacks, Memcache, APC, Redis, how to build your own tools, how to use existing tools to write more efficient code. From beginner to intermidiate developers.
+
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
