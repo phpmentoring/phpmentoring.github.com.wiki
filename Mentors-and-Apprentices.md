@@ -637,6 +637,8 @@ Who am I willing to mentor:
 Any developer that wants to learn more about performance, best practices in coding styles, OOP, NoSQL (MongoDB), MySQL, Javascript, LAMP stacks, Memcache, APC, Redis, how to build your own tools, how to use existing tools to write more efficient code. From beginner to intermidiate developers.
 
 
+* **Sarvsav Sharma** (sarvsav,[github](https://github.com/sarvsav), [email] (mailto:sarvsav@gmail.com)) - I have started learning PHP from the end of year, 2010. Developing web bots for the automation of tasks, working on a basic content management system using PHP and XML. And i am very much interested in learning about the PHP security ( secure coding ) and writing PHP extensions. No issues with time . Thanks in advance. 
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
