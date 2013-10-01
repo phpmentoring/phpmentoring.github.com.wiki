@@ -3,9 +3,10 @@ Going to a Conference in 2013-2014?
 If you're a mentor or apprentice (or both) in phpmentoring join the "Meet and Greet" contest.
 
 Find as many people at the conference as you can who are
+
 1. involved in phpmentoring
-2. have NEVER been to ANY conference 
-3. have never been to the conference they are at
+1. have NEVER been to ANY conference 
+1. have never been to the conference they are at
 
 Count up your totals and leave them below, with a link to your github account
 
