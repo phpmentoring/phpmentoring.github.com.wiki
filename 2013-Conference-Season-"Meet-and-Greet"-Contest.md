@@ -5,7 +5,7 @@ If you're a mentor or apprentice (or both) in phpmentoring join the "Meet and Gr
 Find as many people at the conference as you can who are
 
 1. involved in phpmentoring
-1. have NEVER been to ANY conference 
+1. have NEVER been to ANY conference (this is their first ever)
 1. have never been to the conference they are at
 
 Count up your totals and leave them below, with a link to your github account
