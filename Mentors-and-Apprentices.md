@@ -124,6 +124,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * Jeremy Lindblom (jeremeamia, [github](https://github.com/jeremeamia)) - PHP software engineer that has worked on both applications and libraries. Would like to mentor on any of the following at the beginning to intermediate level: general PHP, OOP, design patterns, unit testing, using web services, AWS, git, technical interviews.
 
+* Stevan Goode (stevangoode, [github](https://github.com/stevangoode)) - Web developer with a strong focus on PHP. Worked with PHP For the last 11 years. Would like to mentor beginner and intermediate level devs on PHP, design methodology, testing and web services.
+
 ## Apprentices Currently Accepting Mentors
 
 * Enrique Arzamendi(AlexC4, [github](https://github.com/AleCx4), [email](e.arzamendi04@gmail.com))- I have been teaching myself web development for a little over a year and a half and would like to have someone with experience that could teach me the proper ways of being a good developer, I am interested in everything related to web development and have been studying(from books and other Internet resources) many different programming languages such as PHP, Javascript, HTML, CSS, C++, C, Python, Ruby, and even Lisp, I am also bilingual fluent in both English and Spanish. I have absolutely no experience working as a programmer whatsoever and would like to learn from a seasoned expert. I am a very quick learner and I have a passion for programming.If anyone is interested in having a very passionate student please e-mail me.
