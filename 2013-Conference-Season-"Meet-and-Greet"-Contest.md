@@ -16,6 +16,10 @@ Conference with the most total wins!  (We reserve the right to fact check that y
 
 ### My conference Oct 1 2013
 * [auroraeosrose](github.com/auroraeosrose) - 5
+* [dragonbe](https://github.com/dragonbe) - ZendCon, PHPCon Poland
+
+### My conference Nov 2013
+* [dragonbe](https://github.com/dragonbe) - CodeConnexx, ZendCon Europe, TrueNorthPHP
 
 # Current totals below
 
