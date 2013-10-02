@@ -645,6 +645,8 @@ Any developer that wants to learn more about performance, best practices in codi
 
 * **Sarvsav Sharma** (sarvsav,[github](https://github.com/sarvsav), [email] (mailto:sarvsav@gmail.com)) - I have started learning PHP from the end of year, 2010. Developing web bots for the automation of tasks, working on a basic content management system using PHP and XML. And i am very much interested in learning about the PHP security ( secure coding ) and writing PHP extensions. No issues with time . Thanks in advance. 
 
+* **Joe Ferguson**  (Svpernova09, [github](https://github.com/svpernova09), [email] (mailto:joe@hackmemphis.com)) A long time PHP developer looking to go beyond small applications. Spent seven years building a custom order management system around a PHP shopping cart (opencart) for previous employer. Currently working for a small webdev agency as a PHP developer working on custom applications and a SaaS CMS system. Looking to expand knowledge into testing, TDD, continuous integration, DevOps, & general server administration.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
