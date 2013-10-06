@@ -649,6 +649,22 @@ Any developer that wants to learn more about performance, best practices in codi
 
 * **Joe Ferguson**  (Svpernova09, [github](https://github.com/svpernova09), [email] (mailto:joe@hackmemphis.com)) A long time PHP developer looking to go beyond small applications. Spent seven years building a custom order management system around a PHP shopping cart (opencart) for previous employer. Currently working for a small webdev agency as a PHP developer working on custom applications and a SaaS CMS system. Looking to expand knowledge into testing, TDD, continuous integration, DevOps, & general server administration.
 
+* Lazăr Florentin (starlays, [github](https://github.com/starlays)) - I have
+started programming about four years ago. In present I'm fallowing the Romanian
+mentoring course for web developing started by Flavius Aspra (see mentor list).
+In the course I have learned procedural PHP programming, basic database usage
+(MySQL), security and a lot of programming concepts that helped me to be
+somehow independent learner. My next goal is to learn  OOP concepts and best
+practice, PHPUnit testing, software design techniques and software design
+patterns from experienced developers. For now I have learned the basics for OOP
+by reading the book PHP Objects, Patterns, and Practice (third edition) by Matt
+Zandstra.  Currently I'm using archlinux GNU/Linux as my daily basis developing
+platform, my favorite editor is vim because of his power and as a versioning
+system I like git. I'm ambitious, I pay a lot of attention to details and in
+generall I like to achieve my goals an respect the agreements that I'm
+involved in. I consider that the best way of learning is practicing and get
+guidance from experienced developers because as a beginner you lack experience.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
