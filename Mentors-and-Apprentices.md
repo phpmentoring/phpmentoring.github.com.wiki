@@ -665,6 +665,8 @@ generall I like to achieve my goals an respect the agreements that I'm
 involved in. I consider that the best way of learning is practicing and get
 guidance from experienced developers because as a beginner you lack experience.
 
+* Christopher Pitt (followchrisp, [twitter](https://twitter.com/followchrisp), [github](https://github.com/formativ)) - I have been programming in PHP for many years, but there's always more to learn. In addition to any advanced topics I can pick up; I would like to learn how to write technical articles better. I've written this: http://www.amazon.com/Pro-PHP-MVC-Chris-Pitt/dp/1430241640. The code is fine (considering how old the book is) but the writing style is horrible. Recently I've been writing these: https://medium.com/laravel-4. They seem to be better received but I do not yet feel confident in my ability to write well.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
