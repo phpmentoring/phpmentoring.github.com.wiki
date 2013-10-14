@@ -130,6 +130,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* Steven G. (seeker2921, [github] (https://github.com/seeker2921)) - I am a helicopter mechanic who moonlights as a "nerd". I have been "programming" for years as a hobby and wish to take it further. I know the basics of PHP and wish to make it my main language.
+
 * Lawrence Cabal (lawcab, [github](https://github.com/lawcab)) - My main role is a qa automation eng. Been doing Selenium testing with Java and C#. I now want to learn programming in PHP so I can use it with Selenium. 
 
 * Eric Lien (lienmeat, [github](https://github.com/lienmeat)) - I have been a professional LAMP (PHP) developer since 2008.  I believe I have advanced knowledge, but do not feel I'm an expert in all areas of PHP development.  I am interested in learning more about how to do test driven development more effectively, as that's an area I lack experience (I have some, just not as much as I should).  Also, and more importantly, I am seeking career advice, as I am looking to move to the Seattle, WA area.  Please email me, g+ hangout with me at liener.meat@gmail.com if you are interested.
