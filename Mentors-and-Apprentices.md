@@ -678,6 +678,8 @@ guidance from experienced developers because as a beginner you lack experience.
 
 * Brantley Kendall (dooplenty [twitter](https://twitter.com/dooplenty)) - I've been a PHP developer since 2009 now. I feel like I've certainly come a long way from where I started but now I would like to be pushed and coached in taking my career and skills to the next level. I'm looking to be mentored on best practices for coding and building large scalable applications. I spend a lot of time reading things but there are so many sources and so many differing opinions that it gets tough to keep focus. I would also like to broaden my skills beyond PHP as it seems it doesn't suffice to be just a PHP developer these days.
 
+* Mohammad Shokri (slashsBin, [github](https://github.com/slashsBin)) - Tehran, IR - Willing to assist/help persian-natives with anything related to PHP, specially Symfony 2+.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
