@@ -682,6 +682,8 @@ guidance from experienced developers because as a beginner you lack experience.
 
 * Mohammad Shokri (slashsBin, [github](https://github.com/slashsBin)) - Tehran, IR - Willing to assist/help persian-natives with anything related to PHP, specially Symfony 2+.
 
+* Allan Cheow (Madscientist132, [email](mailto:allan.cheow132@gmail.com), [twitter](https://twitter.com/cheow_cheow)) - Las Vegas, NV - Very new to web technology. Currently not working in the web development industry but looking to gain more knowledge and experience in Back-end Development, specifically in PHP. Ideally, I would be able to find a mentor to educate and guide me to better my abilities and help me get my foot into Web Technology. Open to ideas and would prefer someone that can teach me face to face.  Currently enrolled in Treehouse and O'Reilly School of Technology to learn the basics. I have some basic knowledge in HTML/CSS as well. 
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
