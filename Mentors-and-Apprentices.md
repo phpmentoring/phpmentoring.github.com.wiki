@@ -684,6 +684,8 @@ guidance from experienced developers because as a beginner you lack experience.
 
 * Allan Cheow (Madscientist132, [email](mailto:allan.cheow132@gmail.com), [twitter](https://twitter.com/cheow_cheow)) - Las Vegas, NV - Very new to web technology. Currently not working in the web development industry but looking to gain more knowledge and experience in Back-end Development, specifically in PHP. Ideally, I would be able to find a mentor to educate and guide me to better my abilities and help me get my foot into Web Technology. Open to ideas and would prefer someone that can teach me face to face.  Currently enrolled in Treehouse and O'Reilly School of Technology to learn the basics. I have some basic knowledge in HTML/CSS as well. 
 
+* Luca DeCaprio (bliitzkriegx, [email](mailto:lucamatthewdecaprio@gmail.com), [twitter](https://twitter.com/lucadecaprio)) - Ontario, Canada - Junior .NET developer that landed a job doing .NET developing when his true love is for PHP. I'm looking for somebody who has the knowledge and experience to teach me the ropes and best practices. My current plans are learning Laravel 4 so a mentor with experience in that would be amazing. I also want to understand how to properly debug PHP code and the tool-set needed to have an efficient workflow. My future plans are to get enough confidence in myself with the knowledge and skills gained through my mentor to switch to a PHP position and maybe with the right mentor, I could be a mentor myself!. 
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
