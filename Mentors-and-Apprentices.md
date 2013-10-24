@@ -732,3 +732,4 @@ guidance from experienced developers because as a beginner you lack experience.
 * dragonbe (mentor) / ramsai007 (apprentice) - Zend Framework
 * dragonbe (mentor) / hbeague (apprentice) - Scalable Application architectures and best practices
 * dragonbe (mentor) / denbatte (apprentice) - Unittesting
+* samholman (mentor) / nano_monkey (apprentice) - Testing, OOP, Architecture, new features added to PHP after 5.4+
