@@ -635,7 +635,7 @@ But I'm kind of a lonely wolf. Always selftaught. I've Never took part on any pr
 
 * **Aleksey Nilov** (Iyamoto, [github](https://github.com/Iyamoto)) - Formerly a system administrator with 10 year experience. Self taught PHP developer, been using PHP for the past two years. I’m coding web bots(data mining, text processing, price monitoring)  mostly. I would like to improve with deeper knowledge of PHP security, natural language processing. Also interested in neuron networks usage. I’m  going to learn YII soon. I'm seeking a mentor to gain conceptual insight, learn best practices, exchange ideas, and receive honest feedback in order to grow myself as a developer. Located in Saint-Petersburg, Russia. Thanks in advance!
 
-* **Clare Lindley** (nano_monkey, [github](https://github.com/nano-monkey))
+* ~~**Clare Lindley** (nano_monkey, [github](https://github.com/nano-monkey))
 About me:
 Intermediate PHP dev, specialising in Drupal and learning JS for a hobby.
 I would consider myself an OK programmer but beyond that I really don't have much idea what level I am at and would really appreciate some help identifying my strengths and weaknesses and areas for improvement. Also it would be nice to be able to identify and recognise my achievements a bit more instead of only focussing on what I DONT know - which is where I am at currently!
@@ -643,7 +643,7 @@ My Goals:
 I want to learn OO, TDD and Symfony to keep up with the changes in Drupal 8. One of my goals is also to start blogging but I've never been able to pluck up the courage OR think of anything to share that hasn't already been said. I would love so much to be able to point future employers to my blog and let that do the talking for me.
 What I am looking for:
 IDEALLY someone who is based in London as it would be great to be able to meet up face to face once in a while. I appreciate that this narrows my search down quite a lot and if any mentors who are not based in London think they might like to work with me please do get in touch anyway :)
-Thanks for reading, Clare
+Thanks for reading, Clare~~
 
 * **Marc Giroux**  (4c4-mgiroux, [github](https://github.com/4c4-mgiroux))
 About me:
