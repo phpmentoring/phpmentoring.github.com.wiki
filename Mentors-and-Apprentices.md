@@ -688,6 +688,8 @@ guidance from experienced developers because as a beginner you lack experience.
 
 * Katherine Papadopoulos (gurlinthewurld, [github](https://github.com/gurlinthewurld), [email](mailto:gurlinthewurld@gmail.com), [twitter](https://twitter.com/gurlinthewurld)) - New York, NY - I am a Drupal Developer, and I am interested in becoming an advanced level PHP developer and also learn the Symfony framework. I'd like to take the fundamentals and best practices I can learn from a PHP programmer to start creating custom geolocation modules for Drupal 7 and 8. I would like to learn all the best practices, coding standards, and all about the engine. This will help me go to the next steps: geolocation, geo-spatial, etc. areas, and developing software applications for disaster management and crisis-mapping. And finally, I would like to collaborate on projects, and also mentor and give back to others!
 
+* Denver Freeburn (gnrdenver, [github](https://github.com/gnrdenver), [email](mailto:denver@denverfreeburn.com), [twitter](https://twitter.com/gnrdenver)) - Portadown, Northern Ireland, UK - I am currently without a project but looking to contribute to one. I'm a novice PHP developer and getting interested in EDP and AJAX technologies. Ideally, I would love to learn the Symfony/Zend Frameworks. Sometimes, I am a little slow at learning so a mentor with great patience would be awesome. While I'm going to attempt to contribute to mentor-app, right now, my main focus is an _extremely_ simple ecommerce application.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
