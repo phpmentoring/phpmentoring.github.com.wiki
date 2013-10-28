@@ -741,3 +741,4 @@ I'm passionate by the web and software development and I want to improve my skil
 * dragonbe (mentor) / hbeague (apprentice) - Scalable Application architectures and best practices
 * dragonbe (mentor) / denbatte (apprentice) - Unittesting
 * samholman (mentor) / nano_monkey (apprentice) - Testing, OOP, Architecture, new features added to PHP after 5.4+
+*mstaples (mentor) / gurlinthewurld (apprentice) - All about PHP and Symfony
