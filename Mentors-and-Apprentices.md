@@ -690,7 +690,7 @@ guidance from experienced developers because as a beginner you lack experience.
 
 * Denver Freeburn (gnrdenver, [github](https://github.com/gnrdenver), [email](mailto:denver@denverfreeburn.com), [twitter](https://twitter.com/gnrdenver)) - Portadown, Northern Ireland, UK - I am currently without a project but looking to contribute to one. I'm a novice PHP developer and getting interested in EDP and AJAX technologies. Ideally, I would love to learn the Symfony/Zend Frameworks. Sometimes, I am a little slow at learning so a mentor with great patience would be awesome. While I'm going to attempt to contribute to mentor-app, right now, my main focus is an _extremely_ simple ecommerce application.
 
-* **Crisan Lucian** (crisanlucid, [github](https://github.com/crisanlucid), [email](mailto:crisan.lucid@yahoo.com)) - I am a 27 year old self taught developer from Cluj Napoca, Romania. I have been writing code for the past 5 years. I'm  generalist on PHP and I worked with PHP 4.0, 5.0, 5.3, CodeIgniter, Drupal 6,7 , Magento, Joomla, Wordpress, Symfony  1,2  and PyroCms.
+* **Lucian Crisan** (crisanlucid, [github](https://github.com/crisanlucid), [email](mailto:crisan.lucid@yahoo.com)) - I am a 27 year old self taught developer from Cluj Napoca, Romania. I have been writing code for the past 5 years. I'm  generalist on PHP and I worked with PHP 4.0, 5.0, 5.3, CodeIgniter, Drupal 6,7 , Magento, Joomla, Wordpress, Symfony  1,2  and PyroCms.
 I'm passionate by the web and software development and I want to improve my skills in  OOP, Architecture, Scalable Application architectures and best practices, TDD, BDD and optimize MYSQL database.  
 
 
