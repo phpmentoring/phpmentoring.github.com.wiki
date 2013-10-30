@@ -693,6 +693,13 @@ guidance from experienced developers because as a beginner you lack experience.
 * **Lucian Crisan** (crisanlucid, [github](https://github.com/crisanlucid), [email](mailto:crisan.lucid@yahoo.com)) - I am a 27 year old self taught developer from Cluj Napoca, Romania. I have been writing code for the past 5 years and used often procedural programming. I'm  generalist on PHP and I worked with PHP 4.0, 5.0, 5.3, CodeIgniter, Drupal 6,7 , Magento, Joomla, Wordpress, Symfony  1,2  and PyroCms.
 I'm passionate by the web and software development and I want to improve my skills in  OOP, Architecture, Scalable Application architectures and best practices, TDD, BDD and optimize MYSQL database.  
 
+*Draguta Dan ** (dany89, [github](https://github.com/dany89),[daniweb memeber dany12](http://www.daniweb.com/members/813189/dany12) [email](mailto:dragutadan@gmail.com))-I am a 24 year old developer interested in learning Symphony 2, some knowledge of Laravel 4,GOOGLE API integrations and others(no-experience with this),PHP testing,Jquery testing(no -experience).Wordpress some basics of wordpress theming would like to learn how to make plugins and theme ,JQuery(some knowledge of basics in jquery and creating variables),Canvas,Angular.js,Python(some basic knowledge finished the course on codeacademy),Flask,Python GUI,Unix Linux UBuntu(I have  currently a ubuntu raraing tail for 4 moths now-basic understanding of the console).
+Everything related to the web world and python.
+My projects [link](http://www.8creativestudio.com/#slide3)[link2](http://www.florariebuzias.ro/)-wordpress theme made form scratch- not responsive. [link3 ](http://www.8creativestudio.com/blogy)-responsive wp theme made on top of underscore framework.
+I like to create secure and user friendly applications or websites.
+I know that what i would like to learn is big but i like to learn and i am a curious person
+Thank you
+ 
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
