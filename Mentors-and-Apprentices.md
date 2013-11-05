@@ -135,6 +135,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* Jordan Eldredge [website](http://blog.classicalcode.com) (captbaritone, [github] (https://github.com/captbaritone))/[twitter] (http://twitter.com/captbaritone)) - I've been doing php development freelance for about 4 years and as a hobby for a few years before that, but I've never worked with a team so I feel like I'm  missing out on some of the "tribal knowledge". I'd love to have someone I could reach out to with quick questions about things like frameworks, testing or architecture. I'm very interested in finding tools that help automate my workflow so I can focus on solving interesting problems.
+
 * Steven G. (seeker2921, [github] (https://github.com/seeker2921)) - I am a helicopter mechanic who moonlights as a "nerd". I have been "programming" for years as a hobby and wish to take it further. I know the basics of PHP and wish to make it my main language.
 
 * Lawrence Cabal (lawcab, [github](https://github.com/lawcab)) - My main role is a qa automation eng. Been doing Selenium testing with Java and C#. I now want to learn programming in PHP so I can use it with Selenium. 
