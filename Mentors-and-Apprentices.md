@@ -697,6 +697,8 @@ My projects [link](http://www.8creativestudio.com/#slide3)[link2](http://www.flo
 I like to create secure and user friendly applications or websites.
 I know that what i would like to learn is big but i like to learn and i am a curious person
 Thank you
+
+* Nat Colley nat.colley@yahoo.com. Very new, very raw. I've taken some courses at Codecademy and watched youtube videos from phpacademy. I joined the local php group and the leader there referred me here. I have a specific project I want to build and develop into a business using xml-rpc and ETL (extract-transform-load). 
  
 
 ## Currently Paired
