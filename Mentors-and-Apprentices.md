@@ -701,6 +701,8 @@ I know that what i would like to learn is big but i like to learn and i am a cur
 Thank you
 
 * Nat Colley nat.colley@yahoo.com. Very new, very raw. I've taken some courses at Codecademy and watched youtube videos from phpacademy. I joined the local php group and the leader there referred me here. I have a specific project I want to build and develop into a business using xml-rpc and ETL (extract-transform-load). 
+
+* Daniel Campbell (sporkbox, [GitHub](https://github.com/sporkbox)) - Self-taught since 2005, but looking to take my knowledge to the next level with OOP, TDD, caching, elegantly degrading Javascript, and understanding abstraction. Primarily interested in creating powerful but lightweight applications with readable, extensible code. I could use some mentoring in project management, workflows, interpersonal communication, and community building as well.
  
 
 ## Currently Paired
