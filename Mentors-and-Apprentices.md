@@ -704,6 +704,7 @@ Thank you
 
 * Daniel Campbell (sporkbox, [GitHub](https://github.com/sporkbox)) - Self-taught since 2005, but looking to take my knowledge to the next level with OOP, TDD, caching, elegantly degrading Javascript, and understanding abstraction. Primarily interested in creating powerful but lightweight applications with readable, extensible code. I could use some mentoring in project management, workflows, interpersonal communication, and community building as well.
  
+* Hieu Nguyen ([GitHub](https://github.com/pirackr)) - I have been a PHP developer for three years, with a quite good knowledge in PHP and Linux, but I'll always want to be a better and better developer everyday. So, I need some mentors who could talk and mentor me about PHP Core, software architecture, scaling, design pattern and OOD, security, opensource, vim/linux, may be a little about software engineering. I'm good at self studying, so I just need someone who could guide and give a path to my objective.
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
