@@ -513,8 +513,6 @@ I'm student at my university with a bachelor degree and working on my master deg
 
 * Leonardo Zavala (<dlz21>, [github](https://github.com/dlz21)) - I have had light experiences with HTML, CSS, JAVA, C#, and PHP. I have been using and developing with the Drupal 7 CMS for the past 6 months. This has given me a chance to dive into a bit of PHP, and although I have done some minor things such as altering forms, and adding CSS classes through PHP, I feel the need to dive much deeper into PHP and learn do things from scratch not just copy/paste/change here or there. My primary goal is to be able to code useful scripts by the summer. My secondary goal is to be able to create my own modules for Drupal by the end of the year. As for long-term goal I would really like to become fluent with programming to create anything that I set my mind to.
 
-* **Leam Hall** (IRC:leitz, [github](https://github.com/LeamHall)) What am I looking for in the relationship? Feedback on places my code/skills needs improvement. Guidance on "What to learn next" given my skills and goals. Saying "Go practice some more X and add that to your code" every couple weeks is fine. More [boring detail](https://github.com/LeamHall/LHHealthTracker/wiki/Personal-Goals)
-
 * Pablo Bernardo ([twitter] (https://twitter.com/voylinux), [github](https://github.com/voylinux)) - I am a  PHP developer, GNU/Linux lover and user and dream on being a VIM expert ;). I have about a year of experience in PHP but as I have made a lot of self-learning I would like to have a mentor to improve my OPP and MVC and specially learn best practices on coding, git, deployment...and VIM. I fell I need to solve some of my "self-learning mistakes".  So, how well make everyday PHP coding tasks. I would like to learn from and learn from someone who also likes PHP, Linux and VIM. Would you like to help me?
 
 * Don Li ([github](https://github.com/dodoflying)) - I'm a PHP programmer with over one year experiences. I can use PHP to solve most of the problems I need to solve. The problem with me is that I feel my code quality is bad - The style, the design, the performance. Sometimes when the size of the codes got bigger and bigger, I have a feeling that I could not handle my own programmes. I really need someone who could help me to improve.
@@ -754,3 +752,4 @@ Thank you
 * dragonbe (mentor) / denbatte (apprentice) - Unittesting
 * samholman (mentor) / nano_monkey (apprentice) - Testing, OOP, Architecture, new features added to PHP after 5.4+
 * mstaples (mentor) / gurlinthewurld (apprentice) - All about PHP and Symfony
+* jcarouth (mentor) / leitz (padawan) - 
