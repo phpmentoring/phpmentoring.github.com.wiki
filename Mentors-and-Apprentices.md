@@ -704,6 +704,8 @@ Thank you
  
 * Hieu Nguyen ([GitHub](https://github.com/pirackr)) - I have been a PHP developer for three years, with a quite good knowledge in PHP and Linux, but I'll always want to be a better and better developer everyday. So, I need some mentors who could talk and mentor me about PHP Core, software architecture, scaling, design pattern and OOD, security, opensource, vim/linux, may be a little about software engineering. I'm good at self studying, so I just need someone who could guide and give a path to my objective.
 
+* Patrick McGovern (@patrickmcgovern, [github](https://github.com/patrickmcgovern)) - Although I've been developing for many years, my experience with the majority of the mainstream frameworks is limited. I'm looking for a solid methodology for creating bundles (each in their own repo) for greater code re-use within my organization. I could go forth boldly, but would risk repeating unnecessary mistakes in doing so.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
