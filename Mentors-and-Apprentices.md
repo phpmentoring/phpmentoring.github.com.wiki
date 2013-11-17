@@ -710,6 +710,8 @@ Thank you
 
 * **John Jenkins** (johnjenkins, [github](https://github.com/johnjenkins), [twitter](https://twitter.com/john_jenkins)) - Based in the UK I've spent the last 5 years as a 'full-stack' webmaster: the sole, jack-of-all web trades, at a single company. I've now got a new job as a front-end specialist but I want to make sure I don't lose my PHP - instead I want to improve it. For a number of years I built my own spaghetti, procedural CMS on a Windows platform (I know right - where do you start?!), I then re-did a lot of it using classes and my own MVC (sorta). I've done a few WP sites writing plugins along the way. More recently Drupal sites, adapting modules etc. Most recently I've been trying to get into writing apps with yii and symfony2 but am still yet to be as enthused as I was in the early days - just doesn't seem as fun as the front-end js frameworks. Hopefully looking to find someone to re-engergise me!!
 
+* **Joshua Romero** (joshuablake, [github](https://github.com/joshua-blake)) - I've been practicing web development seriously for around 2 or 3 years now and would love to have someone mentor me in becoming a professional PHP developer. I'm currently working with a company called Gauge Interactive developing web sites on the Magento platform.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
