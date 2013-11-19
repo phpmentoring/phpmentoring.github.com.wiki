@@ -714,6 +714,9 @@ Thank you
 
 * **Joshua Romero** (joshuablake, [github](https://github.com/joshua-blake)) - I've been practicing web development seriously for around 2 or 3 years now and would love to have someone mentor me in becoming a professional PHP developer. I'm currently working with a company called Gauge Interactive developing web sites on the Magento platform.
 
+* Anıl ÜNAL ([email](mailto:iamaristona@windowslive.com) [github](https://github.com/patrickmcgovern)) - I know the concepts of OOP, MVC and using Laravel 4 framework. Developed dozens of projects as a freelancer. However, being a single freelancer often causes bad code to commit with good code because there is nobody to say "Hey, this code is bad. You need to refactor it." Although I constantly try to improve myself, sometimes you can't improve because the code already looks good to you. (it may look bad to someone else with more knowledge) I need a hand on the following: code review, OOP/SOLID principles, TDD and CI, good practices and code quality. Note: I can communicate by text based options only and I can be available at your prefered hours. (benefits of working from home !!1)
+
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
