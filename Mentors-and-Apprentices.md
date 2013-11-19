@@ -716,6 +716,8 @@ Thank you
 
 * Anıl ÜNAL ([email](mailto:iamaristona@windowslive.com) [github](https://github.com/patrickmcgovern)) - I know the concepts of OOP, MVC and using Laravel 4 framework. Developed dozens of projects as a freelancer. However, being a single freelancer often causes bad code to commit with good code because there is nobody to say "Hey, this code is bad. You need to refactor it." Although I constantly try to improve myself, sometimes you can't improve because the code already looks good to you. (it may look bad to someone else with more knowledge) I need a hand on the following: code review, OOP/SOLID principles, TDD and CI, good practices and code quality. Note: I can communicate by text based options only and I can be available at your prefered hours. (benefits of working from home !!1)
 
+* **Victor Saldarriaga** (joshuablake, [github](https://github.com/vsalda)) - I've been learning PHP and JavaScript for 15 months, self-taught. I came aware that the only way to learn was coding and reading books from other developers. At this time I'm wrapping my mind around OOP and Design Patterns, trying to grasp the inners of software development with PHP, because I know that a good understanding of this will make me a good developer, not a [framework] developer. I'd like to improve and grow my skills with the guidance of an expert. Thanks!
+
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
