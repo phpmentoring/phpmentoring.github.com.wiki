@@ -718,6 +718,8 @@ Thank you
 
 * **Victor Saldarriaga** (vsalda, [github](https://github.com/vsalda)) - I've been learning PHP and JavaScript for 15 months, self-taught. I came aware that the only way to learn was coding and reading books from other developers. At this time I'm wrapping my mind around OOP and Design Patterns, trying to grasp the inners of software development with PHP, because I know that a good understanding of this will make me a good developer, not a [framework] developer. I'd like to improve and grow my skills with the guidance of an expert. Thanks!
 
+* **Mário Ramos** (mjpramos, [github](https://github.com/mjpramos)) - I am a webdeveloper looking for a mentor who can help me understand better the OOP and MVC concepts, help me understand the design/programming patterns with real life examples. I've been working on a MVC project and could really need some doubts resolved. Thank you!
+
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
