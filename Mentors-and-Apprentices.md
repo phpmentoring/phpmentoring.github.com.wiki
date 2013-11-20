@@ -720,6 +720,7 @@ Thank you
 
 * **Mário Ramos** (mjpramos, [github](https://github.com/mjpramos)) - I am a webdeveloper looking for a mentor who can help me understand better the OOP and MVC concepts, help me understand the design/programming patterns with real life examples. I've been working on a MVC project and could really need some doubts resolved. Thank you!
 
+*** Viraj Khatavkar ( [email](mailto:viraj.2438@gmail.com), [github](https://github.com/viraj-khatavkar) - Mumbai, India - Intermediate to PHP. Had a decent experience in the same. Looking for mentor who can guide me to improve myself in the areas of writing cleaner code, proper application of object oriented and mvc concepts, to excel in php and last but not the least a proper guidance for developing my logical capabilities. 
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
