@@ -135,6 +135,9 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* Tom Clark (thomassclark, [github](https://github.com/thomassclark)) - I'm a mostly self-taught web  developer and have been learning for around 2 years. I feel i have a solid understanding of the basics of PHP and i am really keen to push on and develop my skills further, ie a solid grasp of OOP in practice. I have found that as you learn more there are less resources out there to help you find your way, which is why a mentor would be a great help. Thank you.
+I'm based in London, England.
+
 * Kevin Futter (kfutter, [github](https://github.com/kfutter)) - I'm a mostly self-taught developer and have been using PHP for a number of years but have not needed to take it too deeply. I'd like to do that now. I've got some class basics down and understand a little of OOP, but like many I'd really like some mentoring in how to improve in this area, and don't really know where to start. I'm fully versed in HTML & CSS, and have a working knowledge of JavaScript (but OOP JS!). Looking for someone to guide me into deeper waters. I'm based in Melbourne, Australia.
 
 * Terry (littlewhitefox, [github](https://github.com/littlewhitefox)) - Have worked a few years with PHP but still find my skills to be mediocre. Left programming job a few years ago to work on hardware testing. Passion still lies in programming and would like to get back on track. Would like to find a mentor to bring my coding skills to newer heights, including proper code techniques, TDD and proper use of git as well. Have been using PHP on a procedural level and would like to move on to the OO portion of PHP. It will also be very helpful to me if you are willing to mentor on other languages such as Python, Rails, or C++, C#, Java as well. Thanks in advance for helping! :) 
