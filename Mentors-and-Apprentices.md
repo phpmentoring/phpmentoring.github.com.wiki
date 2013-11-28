@@ -730,6 +730,8 @@ Thank you
 
 * Nayem Majhar** ([email](mailto:nayemmajhar@gmail.com) [github](https://github.com/nayemmajhar) I am a web developer looking for a mentor who help me to learn Object Oriented PHP, PHP design patterns and advanced with real file examples. Also help me to understand UML. Thank you
 
+* Sean Pinegar** (seanpinegar, [github](https://github.com/spinegar)) Developer with 8 years experience in PHP. I'm seeking a mentor to teach me the ways of TDD.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
