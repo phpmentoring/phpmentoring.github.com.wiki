@@ -131,7 +131,7 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * Stevan Goode (stevangoode, [github](https://github.com/stevangoode)) - Web developer with a strong focus on PHP. Worked with PHP For the last 11 years. Would like to mentor beginner and intermediate level devs on PHP, design methodology, testing and web services.
 
-* Margaret Staples (deadlugosi, [github](https://github.com/mstaples)) - I have a bizarre smattering of experience and started to take myself seriously as a programmer a few years back.  I've been working on a single project in the Symfony2 framework since October of 2011 (a web game).  I am currently working with mentor Elazar (who rocks) to expand my knowledge and skills with php, js, web servers, and testing.  I would be happy to take on beginner devs or folks at any level struggling with the self-taught route and looking for a little perspective and cheerleading.
+* Margaret Staples (deadlugosi, [github](https://github.com/mstaples)) - I have a bizarre smattering of experience and started to take myself seriously as a programmer a few years back.  I've been working on a single project in the Symfony2 framework since October of 2011 (a web game).  I would be happy to take on beginner devs or folks at any level struggling with the self-taught route and looking for a little perspective and cheerleading.
 
 ## Apprentices Currently Accepting Mentors
 * **Ram Rudra** (smok3r, [github](https://github.com/smok3r), [email](ramrudra.p@gmail.com)) - I'm a self-taught web-developer. I work mostly on the PHP framework DRUPAL with the base knowledge of PHP I have. I would like to extend my area of expertise in PHP to be an expert PHP developer. I started learning PHP and it fascinated me too much that I want to be an expert in it. I'm looking for a mentor who can help me be an expert like him. I want to get there where PASSION MEETS PERFECTION. Thank you Mentors.
@@ -503,9 +503,7 @@ I prefer myself as a coder. Self taught, been working with PHP as programmer sin
 * **Daan Janssens** (Quitta, [github](https://github.com/DJanssens) ) - 
 I'm student at my university with a bachelor degree and working on my master degree as I speak. I learned alot of programming languages.(to name a few: c++,java,haskell,lisp,prolog) and learned alot of theoretical stuff like networking, distributed systems, algortihms,.. But I lack some webprogramming skills, because we never went deep into that. I have used php/sql/html/css and some js before, but it was more or less trial and error. I want to do better then that! I'm looking for a mentor who can guide me trough this. It would also be awesome if my mentor has some opensource experience, that he/she is willing to share. Kind regards. Daan
 
-* Kilian Schuster (DuRa, [github](https://github.com/pwnz0r)) - I'm a 22 year old self-taught PHP Developer from Germany with 3 years of experience. I have some skills in Front-End development with HTML, CSS, Javascript and jQuery. I'm into OOP PHP, MySQL and Debian.  I would like to learn some more about test-driven development, especially with PHPUnit, strategies of implementing security mechanisms, Database concepts, Best-practises in PHP, proper development of Wordpress Plugins and Themes, Javascript and jQuery.
-
-* Margaret Staples (deadlugosi, [github](https://github.com/mstaples)) - I have a bizarre smattering of experience but just started attempting to take myself seriously as a programmer a few years ago.  I've been working on a single project in the Symfony2 framework since October of 2011 (a web game).  I am currently working with mentor Elazar to expand my knowledge and skills with php, js, web servers, and testing.  
+* Kilian Schuster (DuRa, [github](https://github.com/pwnz0r)) - I'm a 22 year old self-taught PHP Developer from Germany with 3 years of experience. I have some skills in Front-End development with HTML, CSS, Javascript and jQuery. I'm into OOP PHP, MySQL and Debian.  I would like to learn some more about test-driven development, especially with PHPUnit, strategies of implementing security mechanisms, Database concepts, Best-practises in PHP, proper development of Wordpress Plugins and Themes, Javascript and jQuery. 
 
 * Fernando Venturello (fossilk, [github](https://github.com/fossilk)) - Looking forward to getting my ass kicked on PHP: Performance, Security and Scalability. I feel I have learned some bad habits along the way and need someone else's insight and brains to be able to get a better appreciation and understanding of the latest that PHP has to offer.
 
@@ -766,7 +764,6 @@ Thank you
 * nilamdoctor (mentor) / praveenbhat (apprentice) - PHP basics along with CakePHP.
 * jmather (mentor) / coderabbi (apprentice) - Object-Oriented PHP, Architecture & Design Patterns
 * mfrost (mentor) / coderabbi (apprentice) - Test-Driven Development
-* elazar(mentor) / deadlugosi(apprentice) - Being a better developer
 * dragonbe (mentor) / nicolasiugo (apprentice) - Quality Assurance, Unit Testing, Continuous Integration and PSR standards
 * jcarouth (mentor) / wallylawless (apprentice) - OOP, TDD, Architecture
 * mvbrakel (mentor) / pvankouteren (apprentice) - Application and Framework architecture, OOP and PHP development in general
@@ -779,5 +776,5 @@ Thank you
 * dragonbe (mentor) / hbeague (apprentice) - Scalable Application architectures and best practices
 * dragonbe (mentor) / denbatte (apprentice) - Unittesting
 * samholman (mentor) / nano_monkey (apprentice) - Testing, OOP, Architecture, new features added to PHP after 5.4+
-* mstaples (mentor) / gurlinthewurld (apprentice) - All about PHP and Symfony
+* deadlugosi (mentor) / gurlinthewurld (apprentice) - All about PHP and Symfony
 * jcarouth (mentor) / leitz (padawan) - 
