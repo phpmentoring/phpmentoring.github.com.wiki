@@ -133,6 +133,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * Margaret Staples (deadlugosi, [github](https://github.com/mstaples)) - I have a bizarre smattering of experience and started to take myself seriously as a programmer a few years back.  I've been working on a single project in the Symfony2 framework since October of 2011 (a web game).  I would be happy to take on beginner devs or folks at any level struggling with the self-taught route and looking for a little perspective and cheerleading.
 
+* Thorbjörn Backlund (Puggan, [github](https://github.com/puggan)) - Been fulltime php developer at a company in Göteborg, Sweden, since 2008, working with mysql, and backend php without frameworks, also have some experiences in building website-bots using curl. I work weekdays to 17:00 CET, and got more spare time on Mondays and Tuesdays.
+
 ## Apprentices Currently Accepting Mentors
 
 * **Ken Galliher** (natas333x2, [email](natas333x2@gmail.com),[github](https://github.com/natas333x2)) - I have been teaching myself web development, mainly PHP for about two years.  I have some projects at work that I have implemented and some ideas for new projects that I would like to start.  I want to get out of procedural coding and begin becoming an OOP programmer.  I consider myself at an intermediate level with PHP, HTML, CSS and Javascript.  I also consider myself to be at an intermediate to advanced level with database design and administration.  Definitely ready to get to the next level.
