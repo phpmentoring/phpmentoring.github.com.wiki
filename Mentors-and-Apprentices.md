@@ -735,7 +735,7 @@ Thank you
 
 * Sean Pinegar** (seanpinegar, [github](https://github.com/spinegar)) I'm a PHP developer with 8 years experience and would say I'm at the intermediate/advanced level. I'm seeking a mentor to teach me the ways of TDD.
 
-* Chanhee Chong** (korsomang, [github](https://github.com/korsomang)) I'm a web designer/developer with some PHP experience doing mostly procedural PHP coding. I'm seeking a mentor who can help me transition into becoming a professional web developer that can build web applications and code in OOP.
+* Chanhee Chong** (korsomang, [github](https://github.com/korsomang)) I'm a self-taught web designer/developer with some PHP experience doing mostly procedural PHP coding at work. I'm seeking a mentor who can help me transition into becoming a professional web developer that can build web applications and code in OOP.
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
