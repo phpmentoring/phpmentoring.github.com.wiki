@@ -137,6 +137,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* **softeg** (softeg, [email](soft.teg@gmail.com),[github](https://github.com/softeg)) - Based in France, I have the basics of programming(algorithm,POO,MVC) I have spent the last 4 years as Drupal developer modules. I would consider my self intermediate in php, beginner in JavaScript ,I have basics in symfony 2 and would like to learn developing php applications in symfony 2 with the help of an expert or integrate a team.
+
 * **Ken Galliher** (natas333x2, [email](natas333x2@gmail.com),[github](https://github.com/natas333x2)) - I have been teaching myself web development, mainly PHP for about two years.  I have some projects at work that I have implemented and some ideas for new projects that I would like to start.  I want to get out of procedural coding and begin becoming an OOP programmer.  I consider myself at an intermediate level with PHP, HTML, CSS and Javascript.  I also consider myself to be at an intermediate to advanced level with database design and administration.  Definitely ready to get to the next level.
 
 * **Ram Rudra** (smok3r, [github](https://github.com/smok3r), [email](ramrudra.p@gmail.com)) - I'm a self-taught web-developer. I work mostly on the PHP framework DRUPAL with the base knowledge of PHP I have. I would like to extend my area of expertise in PHP to be an expert PHP developer. I started learning PHP and it fascinated me too much that I want to be an expert in it. I'm looking for a mentor who can help me be an expert like him. I want to get there where PASSION MEETS PERFECTION. Thank you Mentors.
