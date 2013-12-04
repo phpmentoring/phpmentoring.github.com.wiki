@@ -737,6 +737,8 @@ Thank you
 
 * Chanhee Chong** (korsomang, [github](https://github.com/korsomang)) I'm a self-taught web designer/developer with some PHP experience doing mostly procedural PHP coding at work. I'm seeking a mentor who can help me transition into becoming a professional web developer that can build web applications and code in OOP.
 
+* Vasim Shaikh** (vasimshk, [github](https://github.com/vasimshk)) I am a web developer teaching myself PHP for past 5 years and zend from past 1 year. I am more interested in doing freelance work. I need a mentor who can help me in proper way to receive, develop, deliver and earn from freelance projects. Also who can teach me using zend framework in best and fullest way.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
