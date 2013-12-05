@@ -743,6 +743,8 @@ Thank you
 
 * **Luke Mackenzie** (codecowboy,[github](https://github.com/codecowboy))- I am a self-taught web developer and have been working with PHP for approximately 10 years as a freelancer. I consider myself to be a reasonably proficient developer but feel I have reached a plateau, perhaps due to the lack of a computer science background. I am interested in improving my knowledge of advanced OOP, TDD and learning more about scaling, security and optimisation. It would also be useful if my mentor has strong javascript and even better, some Node.js experience.
 
+* **James Trotter** (Bludot, [github](https://github.com/BludotOS)) - I am self-taught in web development. I started with PHP but did not go too deep. I have gone very deep in javascript. I have learned some Node.js, am learning C++ in school. I am a college student with Computer Science as my major. I would love to learn more or contribute to projects but feel like I am missing some knowledge here are there. I code every day to increase my coding ability.  I guess I am looking for someone to help me get in the open. I talk would be in order to help get me paired correctly.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
