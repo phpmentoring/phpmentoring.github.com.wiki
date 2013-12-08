@@ -755,6 +755,8 @@ Thank you
 
 * **Benji B.** (Berlin, Germany - [@benjibee](http://twitter.com/benjibee)) - I'm a novice, at best. Call me a recovering script-kiddie, trying to stay of the sauce and RTFM. I've recently taken on a permanent development job and the list of demands just keeps growing. As the sole programmer, my learning has somewhat stagnated, I often can't even finish starting projects as I end up changing my approach so many times over. I'd like some opinions on where and what to focus my time and energy on, and perhaps general advice on being a programmer.
 
+* **James D** (Cambridge, UK - ([email](mailto:jamie.devine182@gmail.com)), [github](https://github.com/jamesdevine)) - I'm an intermediate PHP programmer. I have a good understanding of OOP, but of course i'd like to further my understanding of this. I'm self-taught and work as the only PHP developer in my company, this means i've never had any real guidance. I'm basically looking for someone to look over my code every now and then or maybe offer some advice on the best way to solve certain problems just to keep me on the right track. My weakest areas include TDD and Git workflow, both of which i've experimented with but haven't fully grasped and put to use in the real world.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
