@@ -753,6 +753,8 @@ Thank you
 
 * **Knut Wehr** (knuwe1, [github](https://github.com/knuwe1)) - <I studied computer sciences in business 10 years ago. My favorite issue during the studies was programming. And I learned the basics in Java, VB, XML and PHP. But after that I never did programming in professional way. I always did my little homemade projects and teached me the needed topics on my own. But now I would like to do it in a more professional way. Therefore I would need some help to guide me on this way. At the moment I would like to set up an web development project. The topic of that project is to help people to find delicacies of the geographical region they coming from. I would like to build it up with Lavarel and Bootstrap and hosted as an PaaS solution. Would be nice to find a mentor who could give me advice and show me how to implement it in a professional manner. Thanks ... Best wishes from Wain, Germany
 
+* **Benji B.** (Berlin, Germany - [@benjibee](http://twitter.com/benjibee)) - I'm a novice, at best. Call me a recovering script-kiddie, trying to stay of the sauce and RTFM. I've recently taken on a permanent development job and the list of demands just keeps growing. As the sole programmer, my learning has somewhat stagnated, I often can't even finish starting projects as I end up changing my approach so many times over. I'd like some opinions on where and what to focus my time and energy on, and perhaps general advice on being a programmer.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
