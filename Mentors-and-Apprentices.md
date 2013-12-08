@@ -139,6 +139,9 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* **Juan Pablo Acierno** (juanpabloacierno, [github](https://github.com/juanpabloacierno)) 
+Hi, I'm a bioinformatician trying to develop my PHP coding skills. I have experience programming in C and Python. I started coding in PHP due to necessity but found that I feel really comfortable with the language. I consider my skills a little bit above beginner, but no so much :) I have a couple of projects that I would like to take to a more professional level by applying OOP, MVC, TDD. Thanks a lot!
+
 * **Caleb Lewis** (calebdre, [email](caleb_dre@yahoo.com),[github](https://github.com/calebdre)) - Hi everyone, my name is Caleb Lewis and I think i would be considered an intermediate php developer. I've been playing around with php for a while but I want to take my skills to the next level and i'm not sure how. I want a mentor to guide me in the right direction. Most of all, I want to build something non-trivial with php. I'm excited to have a mentor that will guide me to the next level of pragmatism! 
 
 * **Anthony Bieber** (antbi11, [email](anthony@biebsaspps.ca),[github](https://github.com/antbi11)) - Hey guys! Currently a Junior PHP Developer working for Instaclick Inc. based out of Toronto ON., Canada. Currently using Symfony2 to develop applications and am also using PHPUnit and Behat for testing. I'm looking to expand my knowledge in any way possible and am an avid learner. Looking for a great mentor who can teach me solid coding practices and give me insight on what it takes to be a top programmer. I attended Zendcon 2013 in Silicon Valley and learned alot from the speakers, but I feel having a one on one mentor would be beneficial. Please feel free to contact me, I'm an excellent student, just waiting for the right teacher :)
