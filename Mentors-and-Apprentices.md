@@ -764,6 +764,8 @@ Thank you
 
 * **Douglas Nhunzvi** (dinhunzvi, [github](https://github.com/dinhunzvi)) - i have been programming with PHP for a couple of years but i feel i need to improve my skills. i need a mentor who can help me become an intermediate PHP developer. need mentoring on OOP, and SQL.
 
+* **Victor Ostrovski** (Ostrovski, [github](https://github.com/Ostrovski)) - I have been programming with PHP for different complex projects. But I like not only PHP, also C\C++. I want to become programmer that write code not for end-user, but for others programmers. I want to have more deeper knowledges in more wide competency.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
