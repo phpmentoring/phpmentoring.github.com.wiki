@@ -137,6 +137,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * Thorbjörn Backlund (Puggan, [github](https://github.com/puggan)) - Been fulltime php developer at a company in Göteborg, Sweden, since 2008, working with mysql, and backend php without frameworks, also have some experiences in building website-bots using curl. I work weekdays to 17:00 CET, and got more spare time on Mondays and Tuesdays.
 
+* Mike Stowe (mikestowe, [github](https://github.com/mikestowe)) - Full-time Software Engineer turned Developer Advocate and looking to give back to the community that so graciously took me in.  For those in the San Francisco area can meet in person to work through code.  You can also find me on Twitter (@mikegstowe) and on LinkedIn (mikestowe)
+
 ## Apprentices Currently Accepting Mentors
 
 * **Juan Pablo Acierno** (juanpabloacierno, [github](https://github.com/juanpabloacierno)) 
