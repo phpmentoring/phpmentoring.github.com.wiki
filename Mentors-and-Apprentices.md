@@ -762,6 +762,8 @@ Thank you
 
 * **James D** (Cambridge, UK - ([email](mailto:jamie.devine182@gmail.com)), [github](https://github.com/jamesdevine)) - I'm an intermediate PHP programmer. I have a good understanding of OOP, but of course i'd like to further my understanding of this. I'm self-taught and work as the only PHP developer in my company, this means i've never had any real guidance. I'm basically looking for someone to look over my code every now and then or maybe offer some advice on the best way to solve certain problems just to keep me on the right track. My weakest areas include TDD and Git workflow, both of which i've experimented with but haven't fully grasped and put to use in the real world.
 
+* **Douglas Nhunzvi** (dinhunzvi, [github](https://github.com/dinhunzvi)) - i have been programming with PHP for a couple of years but i feel i need to improve my skills. i need a mentor who can help me become an intermediate PHP developer. need mentoring on OOP, and SQL.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
