@@ -774,7 +774,7 @@ Thank you
 
 * **Victor Ostrovski** (Ostrovski, [github](https://github.com/Ostrovski)) - I have been programming with PHP for different complex projects. But I like not only PHP, also C\C++. I want to become programmer that write code not for end-user, but for others programmers. I want to have more deeper knowledges in more wide competency.
 
-* **Brett Davis** (<thebrettd>, [github](https://github.com/thebrettd), [twitter](https://twitter.com/thebrettdsf), [email](mailto:thebrettd@gmail.com)) - Software engineer with professional experience in Java, Python, and Oracle. I studied CS in college and landed at a "startup" in the bay area where I have been stuck every since. I am looking for guidance in Architecture/Design, OOP, scaling, and building others skills which will help me move my career forward 
+* **Brett Davis** (Bay Area, CA, [github](https://github.com/thebrettd), [twitter](https://twitter.com/thebrettdsf), [email](mailto:thebrettd@gmail.com)) - Software engineer with professional experience in Java, Python, and Oracle. I studied CS in college and landed at a "startup" in the bay area where I have been stuck every since. I am looking for guidance in Architecture/Design, OOP, scaling, and building others skills which will help me move my career forward 
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
