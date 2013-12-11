@@ -11,6 +11,8 @@ Format:
 
 * Ahmed (pleasureinblues, [github](https://github.com/pleasureinblues)) - I am a beginner of class based PHP, looking for a mentor to guide me to becoming an intermediate/professional PHP web developer. I have got basic knowledge of PHP common programming processes. Now I intended to work on PHP object based querying and Lavavel / Symfoni etc. afterwards. I will be pleased to find someone who may guide me towards a concrete yet precise path of professional development.
 
+* Richard Quadling (RQuadling, [github](https://github.com/RQuadling)) - I'm a software developer and have been for over 25 years. Happy to work with business related activities. Fairly competent PHP/OOP developer. SOAP/WSDL based web services. Regex. SQL. Usual sort of thing. My background is in EPOS and Accounts, but also automation and integration of disparate systems.
+
 *Amit (virgoamit26 [github] (https://github.com/virgoamit26))- I am beginner in PHP having knowledge of PHP ,HTML,CSS,looking for mentor for practical approach to web development projects.
 
 I will be thankful to someone who may guide me in professional development.
