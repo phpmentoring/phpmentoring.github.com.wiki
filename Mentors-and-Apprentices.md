@@ -776,6 +776,8 @@ Thank you
 
 * **Brett Davis** (Bay Area, CA, [github](https://github.com/thebrettd), [twitter](https://twitter.com/thebrettdsf), [email](mailto:thebrettd@gmail.com)) - Software engineer with professional experience in Java, Python, and Oracle. I studied CS in college and landed at a "startup" in the bay area where I have been stuck every since. I am looking for guidance in Architecture/Design, OOP, scaling, and building others skills which will help me move my career forward 
 
+* **Christian Foster** (notomato, [github](https://github.com/notomato)) - I'm a Tech Lead for a distributed team of 15. I first programmed with PHP 13 years ago but have been in and out of day-to-day development since. Looking for mentoring to fill any gaps in my PHP knowledge, and advanced project workflow. We use Lithium and Slim for most of our projects. 
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
