@@ -778,6 +778,8 @@ Thank you
 
 * **Christian Foster** (notomato, [github](https://github.com/notomato)) - I'm a Tech Lead for a distributed team of 15. I first programmed with PHP 13 years ago but have been in and out of day-to-day development since. Looking for mentoring to fill any gaps in my PHP knowledge, and advanced project workflow. We use Lithium and Slim for most of our projects. 
 
+* **Andrey C.** (andreyjan, [github](https://github.com/andreyjan)) - I am self-taught in web development. I have basic knowledges in PHP and JavaScript. I am familiar to Joomla and Drupal CMS. I am looking for a mentor in 3 directions (1. PHP for Drupal. 2. Object-oriented PHP with based on frameworks like Zend or Symfony. 3. JavaScript and jQuery for front-end.)
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
