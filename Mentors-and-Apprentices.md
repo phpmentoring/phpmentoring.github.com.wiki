@@ -9,6 +9,9 @@ Format:
 
 ## Mentors Currently Accepting an Apprentice
 
+* Patrick (Crossfire-nl,[github](https://github.com/Crossfire-nl)) - "Hi there, first of all I would like
+to compliment everyone on this initiative! A little bit about myself, I've been working in the IT field for 9 years now as a Business Analyst / Project Manager. I find myself craving more and more to actually code instead of only writing project plans etc. I have been working with HTML, CSS, PHP, MYSQL etc. always on a need to know basis. I would like to be mentored and given "projects" that I can develop and send in for review, where help is provided for questions etc. I'd like to start with PHP OO.
+
 * Ahmed (pleasureinblues, [github](https://github.com/pleasureinblues)) - I am a beginner of class based PHP, looking for a mentor to guide me to becoming an intermediate/professional PHP web developer. I have got basic knowledge of PHP common programming processes. Now I intended to work on PHP object based querying and Lavavel / Symfoni etc. afterwards. I will be pleased to find someone who may guide me towards a concrete yet precise path of professional development.
 
 * Richard Quadling (RQuadling, [github](https://github.com/RQuadling)) - I'm a software developer and have been for over 25 years. Happy to work with business related activities. Fairly competent PHP/OOP developer. SOAP/WSDL based web services. Regex. SQL. Usual sort of thing. My background is in EPOS and Accounts, but also automation and integration of disparate systems.
