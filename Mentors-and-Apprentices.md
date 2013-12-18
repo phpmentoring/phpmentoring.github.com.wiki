@@ -759,8 +759,6 @@ Thank you
 
 * Sean Pinegar** (seanpinegar, [github](https://github.com/spinegar)) I'm a PHP developer with 8 years experience and would say I'm at the intermediate/advanced level. I'm seeking a mentor to teach me the ways of TDD.
 
-* Chanhee Chong** (korsomang, [github](https://github.com/korsomang)) I'm a self-taught web designer/developer with some PHP experience doing mostly procedural PHP coding at work. I'm seeking a mentor who can help me transition into becoming a professional web developer that can build web applications and code in OOP.
-
 * Vasim Shaikh** (vasimshk, [github](https://github.com/vasimshk)) I am a web developer teaching myself PHP for past 5 years and zend from past 1 year. I am more interested in doing freelance work. I need a mentor who can help me in proper way to receive, develop, deliver and earn from freelance projects. Also who can teach me using zend framework in best and fullest way.
 
 * **Luke Mackenzie** (codecowboy,[github](https://github.com/codecowboy))- I am a self-taught web developer and have been working with PHP for approximately 10 years as a freelancer. I consider myself to be a reasonably proficient developer but feel I have reached a plateau, perhaps due to the lack of a computer science background. I am interested in improving my knowledge of advanced OOP, TDD and learning more about scaling, security and optimisation. It would also be useful if my mentor has strong javascript and even better, some Node.js experience.
