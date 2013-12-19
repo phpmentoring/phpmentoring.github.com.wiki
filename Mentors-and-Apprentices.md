@@ -781,6 +781,8 @@ Thank you
 
 * **Andrey C.** (andreyjan, [github](https://github.com/andreyjan)) - I am self-taught in web development. I have basic knowledges in PHP and JavaScript. I am familiar to Joomla and Drupal CMS. I am looking for a mentor in 3 directions (1. PHP for Drupal. 2. Object-oriented PHP with based on frameworks like Zend or Symfony. 3. JavaScript and jQuery for front-end.)
 
+* **Calvin C.** (calvincanas, [github](https://github.com/calvincanas)),(calvin_canas,[twitter](https://twitter.com/calvin_canas)) - I am self-taught in web development. I have basic knowledges in PHP and front-end development(html,css,js). I am familiar to jquery and wordpress. I am looking for a mentor in Laravel,Wordpress,PHP,JS/Jquery.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
