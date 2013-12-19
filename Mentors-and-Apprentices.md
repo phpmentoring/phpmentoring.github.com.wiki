@@ -783,6 +783,12 @@ Thank you
 
 * **Calvin C.** (calvincanas, [github](https://github.com/calvincanas)),(calvin_canas,[twitter](https://twitter.com/calvin_canas)) - I am self-taught in web development. I have basic knowledges in PHP and front-end development(html,css,js). I am familiar to jquery and wordpress. I am looking for a mentor in Laravel,Wordpress,PHP,JS/Jquery.
 
+* **Purencool.**  (Purencool,[github](https://github.com/purencool)) -
+Anything to with the handle purencool on internet is me. I believe my knowledge in 
+OOP PHP and JavaScript, Jquery, CSS, less, scss, bash, html5, mysql is intermediate but 
+I am not sure. I a competent in Apache2, Nginx, Drupal, Git, Redmine, Jenkins, Linux (Ubuntu mainly), 
+Drupal CMS and currently working on a symfony2 project in my spare time. The reason I am looking for a mentor is I am not sure where my skill level is and talking to a professional that would evaluate my weaknesses is really what I need.
+
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
