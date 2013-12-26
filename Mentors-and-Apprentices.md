@@ -792,7 +792,7 @@ OOP PHP and JavaScript, Jquery, CSS, less, scss, bash, html5, mysql is intermedi
 I am not sure. I a competent in Apache2, Nginx, Drupal, Git, Redmine, Jenkins, Linux (Ubuntu mainly), 
 Drupal CMS and currently working on a symfony2 project in my spare time. The reason I am looking for a mentor is I am not sure where my skill level is and talking to a professional that would evaluate my weaknesses is really what I need.
 
-* **Ronny Escalona.**  (Caracas,[github](https://github.com/rexound)) -
+* **Ronny E.**  (Caracas,[github](https://github.com/rexound)) -
 I'm beginner level developer, I want to learn PHP from beginning, and then try to learn some framework like Symfony, Zend, Laravel, Cake, CodeIgniter, Yii, anything, I had a basic level skills on terms of Web Development I know HTML and some HTML5 new features, CSS, JavaScript, but I Want to learn Back-End programming, thanks. 
 
 ## Currently Paired
