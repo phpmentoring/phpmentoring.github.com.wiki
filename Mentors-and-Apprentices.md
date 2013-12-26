@@ -8,6 +8,8 @@ Format:
 ```* <Saheed> (<Mrb22hsg>, [github](https://github.com/<Mrb22hsg>)) - <I am a PHP programming beginner looking for a mentor to guide me to becoming an intermediate/professional PHP web developer. I have been reading a lot of ebooks but do not know where to start. I have some projects in mind namely: Content management web application, Library system web development; which I think if I can get guide, I will be able to start from>```
 
 ## Mentors Currently Accepting an Apprentice
+* Kapil Sharma ([github](https://github.com/kapilsharma), [Twitter](https://twitter.com/kapilsharmainfo)) - Hi, I'm in web development since 9+ years and currently working as Technical Architect mainly for PHP based web applications. I love subjects like Refactoring, Design, Architecture, Optimization, Web Security, open source projects etc. However as learning never stops, I still feel there is lot for me to learn. I like coding best practices but feel that must happen right from beginning. If I can help someone in doing things right, right from starting, I'd be glad to do so. Please note, I wont be able to teach but to provide constructive criticism, few chat/call sessions to fix specific problems/doubts.
+
 * Alex(Crossfire-nl,[github](https://github.com/molchanov1983))  - "Hello. I think i am not a beginner and i am not a professional PHP, javascript developer. i am freelancer on odesk.com and elance.com and i want to find a person who wants and can give me a little his skils and make me more clever in web development. My email is molchanov1983@bigmir.net. Thanks"
 
 * Patrick (Crossfire-nl,[github](https://github.com/Crossfire-nl)) - "Hi there, first of all I would like
