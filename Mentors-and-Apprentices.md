@@ -153,6 +153,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* **Mark Railton** (railto,[github](https://github.com/railto)) - Web design/development newbie.  Wanting to get started with web development in PHP.  Have extremely limited experience in html so will be a complete start.  Currently have 3 projects in mind that I want to work on.
+
 * **Juan Pablo Acierno** (juanpabloacierno, [github](https://github.com/juanpabloacierno)) 
 Hi, I'm a bioinformatician trying to develop my PHP coding skills. I have experience programming in C and Python. I started coding in PHP due to necessity but found that I feel really comfortable with the language. I consider my skills a little bit above beginner, but no so much :) I have a couple of projects that I would like to take to a more professional level by applying OOP, MVC, TDD. Thanks a lot!
 
@@ -794,6 +796,7 @@ Drupal CMS and currently working on a symfony2 project in my spare time. The rea
 
 * **Ronny E.**  (Caracas,[github](https://github.com/rexound)) -
 I'm beginner level developer, I want to learn PHP from beginning, and then try to learn some framework like Symfony, Zend, Laravel, Cake, CodeIgniter, Yii, anything, I had a basic level skills on terms of Web Development I know HTML and some HTML5 new features, CSS, JavaScript, but I Want to learn Back-End programming, thanks. 
+
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
