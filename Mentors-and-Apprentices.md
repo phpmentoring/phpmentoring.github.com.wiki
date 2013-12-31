@@ -155,6 +155,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* **Rick Earley** (rearley, [github](https://github.com/rearley)) - Palm Bay, Florida. I am a PHP Developer with about 3 years of experience. I would like to think of myself as an intermediate level. I am looking to expand my knowledge in more advanced areas of OOP and concepts. Also interested in API design to complement some work I am doing in android development.
+
 * **Mark Railton** (railto,[github](https://github.com/railto)) - Web design/development newbie.  Wanting to get started with web development in PHP.  Have extremely limited experience in html so will be a complete start.  Currently have 3 projects in mind that I want to work on.
 
 * **Juan Pablo Acierno** (juanpabloacierno, [github](https://github.com/juanpabloacierno)) 
