@@ -5,7 +5,7 @@ If your email address is not available via your GitHub profile, please leave it 
 Once you have added yourself to the list, take a look through the list to see if anyone might be a good match for you. We'll try to match people up, but your best bet is to help yourself.
 
 Format:  
-```* <Saheed> (<Mrb22hsg>, [github](https://github.com/<Mrb22hsg>)) - <I am a PHP programming beginner looking for a mentor to guide me to becoming an intermediate/professional PHP web developer. I have been reading a lot of ebooks but do not know where to start. I have some projects in mind namely: Content management web application, Library system web development; which I think if I can get guide, I will be able to start from>```
+```* <Real Name> (<Online Handle>, [github](https://github.com/<pagelink>)) - <Description of your goals in finding a mentor/apprentice>```
 
 ## Mentors Currently Accepting an Apprentice
 
