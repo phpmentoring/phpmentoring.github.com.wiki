@@ -805,6 +805,9 @@ Drupal CMS and currently working on a symfony2 project in my spare time. The rea
 * **Ronny E.**  (Caracas,[github](https://github.com/rexound)) -
 I'm beginner level developer, I want to learn PHP from beginning, and then try to learn some framework like Symfony, Zend, Laravel, Cake, CodeIgniter, Yii, anything, I had a basic level skills on terms of Web Development I know HTML and some HTML5 new features, CSS, JavaScript, but I Want to learn Back-End programming, thanks. 
 
+* **Chris P.** (ChrisFapper, [github](https://github.com/ChrisFapper, [email](chrisfapper@outlook.com)) -
+I have been in and out of PHP for a year or two now, but have never been able to pick up more advanced topics on my own. I understand the very basics of OOP, but still need to be caught up on a lot of the new technologies for the language since I haven't gone that far into it yet. I'm open to learn anything and everything. I also have experience in HTML5, CSS, and the other general languages related to that.
+
 
 ## Currently Paired
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
