@@ -814,6 +814,7 @@ I'm beginner level developer, I want to learn PHP from beginning, and then try t
 * **Chris P.** (ChrisFapper, [github](https://github.com/ChrisFapper, [email](chrisfapper@outlook.com)) -
 I have been in and out of PHP for a year or two now, but have never been able to pick up more advanced topics on my own. I understand the very basics of OOP, but still need to be caught up on a lot of the new technologies for the language since I haven't gone that far into it yet. I'm open to learn anything and everything. I also have experience in HTML5, CSS, and the other general languages related to that.
 
+* **Endijs Lisovskis** ([Endijs](http://endijs.com), [github](https://github.com/endijs), [twitter](http://twitter.com/endijs)) - I'm in PHP development for 9 years and thus some consider me to be a senior programmer. Even though I feel comfortable about things like Design Patterns, testing and other modern aspects of PHP programming, I know that there is still room for growth. There are several goals for me in the near future (listed without order of priority): gain more experience in web scaling; start to contribute to Open Source; make myself familiar with other languages beside PHP (and things like algorithms - i feel that this is one of my week spots); become more familiar with different Git workflows; slowly move towards public speaking. If you think that this is something you would like to help me with, feel free to contact. 
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
