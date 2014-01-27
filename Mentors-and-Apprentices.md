@@ -816,6 +816,7 @@ I have been in and out of PHP for a year or two now, but have never been able to
 
 
 ## Currently Paired
+* agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
 * lineke (mentor) / Tocacar (apprentice) - everything related to php and surrounding tools
