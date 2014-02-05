@@ -11,6 +11,8 @@ Format:
 
 ## Mentors Currently Accepting an Apprentice
 
+* Nick Tucci (tuccinator [github](https://github.com/tuccinator)) - I have been coding in PHP for about a year now, and I'm just looking for someone to tell me about the best design patterns, when to apply them, etc. What are some projects I could work on independently to help me improve as an all around developer.
+
 * Sameer (sameer1001 [github] (https://github.com/sameer1001))- I have been working with PHP since last 1.5 years, I have experience with working in Drupal for building quick websites as well as I have worked on building backend API using PHP. But I believe, I still have to learn a lot especially when it comes to using design patterns and writing libraries which are reusable. From past sometimes I have been trying to contribute to open source projects, but not getting the correct platform. I will be grateful to someone who can guide me with what can I learn next in PHP and help me get started with open source projects.
 
 * Chad Buie ([ChadBuie] (http://www.chadbuie.com), [github](https://github.com/chadzilla2080)) - 
