@@ -141,8 +141,6 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * Michael Maclean (mgdm, [github](https://github.com/mgdm)) - I'm a developer who has been using PHP for around 10 years, and does a bit of work around PECL extensions, notably Cairo, Pango and my own non-PECL OpenCV extension. I'm happy to help anyone who would like to work on PHP extensions in C - though I'm not quite advanced enough to know much about the core of the engine.
 
-* Marcel van Brakel (mvbrakel, [github](https://github.com/mvbrakel)) - I'm a developer with 12 yrs experience in PHP. Broad experience in development, not only PHP but the current day stack. Besides the technical aspects i also focus on the soft skills, like knowledge management, team dynamics etc. I can help people getting a better grips on PHP and the 'OOP' meaning, applying that in a good architecture and understanding why some choices are made. Languages for me are limited to Dutch and English, i'm around (mostly) between 9am - 11pm GMT+1 (Netherlands, located in Amersfoort).
-
 * ~~Christopher Martin (cgmartin, [github](https://github.com/cgmartin)) - As the old Latin proverb goes, "By learning you will teach, by teaching you will learn." Having done enterprise web development for over a decade, I'm interested in helping developers of any level learn PHP and web best practices. I am currently an active contributor to Zend Framework 2, but have broad technical knowledge with frontend JavaScript libraries and other backend frameworks. Come up with a project to collaborate on and let's learn together.~~
 
 * Beth Tucker Long (e3betht, [github](https://github.com/e3betht)) - I'm looking to help others because so many in the community have helped/inspired me. I teach intro PHP classes, so I am happy to take on a beginner. I'm also always happy to mentor anyone on getting involved in the community and/or starting a user group. I can also help with speaking at conferences or doing technical writing. I am not a framework person, so I won't be much help with that.
@@ -868,7 +866,6 @@ I have been in and out of PHP for a year or two now, but have never been able to
 * mfrost (mentor) / coderabbi (apprentice) - Test-Driven Development
 * dragonbe (mentor) / nicolasiugo (apprentice) - Quality Assurance, Unit Testing, Continuous Integration and PSR standards
 * jcarouth (mentor) / wallylawless (apprentice) - OOP, TDD, Architecture
-* mvbrakel (mentor) / pvankouteren (apprentice) - Application and Framework architecture, OOP and PHP development in general
 * cgmartin (mentor) / caasjj (apprentice) - Architecture, OOP, best practices
 * john_deery (mentor) / danjswade (apprentice) - All about PHP
 * john_deery (mentor) / kamronb (apprentice) - All about PHP
