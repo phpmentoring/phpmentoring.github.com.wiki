@@ -831,6 +831,8 @@ I have been in and out of PHP for a year or two now, but have never been able to
 
 * Emily Craps (emily-zimmo, [github](https://github.com/emily-zimmo), [twitter](https://twitter.com/EmilyCraps)) - I am a PHP developer for about 6 years. I have worked with frameworks before like cakePHP and codeigniter and did some work in Drupal. I'd like to learn more about Symfony 2 and Domain-driven design. Currently reading the book 'Implementing Domain driven design' and experimenting with Symfony 2.
 
+* **Shannon Donohue** (shannon_, [github](https://github.com/shannonfire), [email](shannon@callfire.com)) - Beginning OOP PHP developer, needing to ask theoretical as well as practical questions. Interested in learning more about Zend and Silverstripe frameworks. In need of guidance and general advice on best practices.
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
