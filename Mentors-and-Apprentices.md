@@ -837,6 +837,9 @@ I have been in and out of PHP for a year or two now, but have never been able to
 
 * Justin Atack (justinatack, [github](https://github.com/justinatack)) - I'm a fast learner with an strong desire to understand OOP PHP, particularly CakePHP and MVC programming concepts in general. I have 10+ years of experience in working with eCommerce platforms such as OSCommerce, OpenCart and now Magento as well as various other open source projects however I don't feel like I truly understand the underlying PHP code. So in the process I would love to pick up tips on using other PHP/Js frameworks, Git and anything else web related. I now wish to start writing my own applications to solve real world problems. I would love to become the apprentice of someone who has solid experience with CakePHP and MySQL (or any DB for that matter). I'm currently working on building a couple of applications in CakePHP and learning as I go, so it would be wonderful to have someone to bounce ideas off and help me problem solve as I hit roadblocks in development. I hope that this mentor/apprenticeship will open up a new world of programming and with this tuition I can continue to learn and grow as new programming practices evolve.
 
+* **Cedomir Djosic **(ceda018@msn.com [github] (https://github.com/ceda018/)) I have a solid, theoretical, knowledge of PHP/MySQL, HTML/CSS, JavaScript, and need somebody to help me entering into real-world problems solving. My goal is to become professional web developer. 
+Currently unemployed and focused on learning PHP and JavaScript. Thank you in advance for your time.
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
