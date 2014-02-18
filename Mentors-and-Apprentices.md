@@ -842,6 +842,8 @@ I have been in and out of PHP for a year or two now, but have never been able to
 * **Cedomir Djosic **(ceda018@msn.com [github] (https://github.com/ceda018/)) I have a solid, theoretical, knowledge of PHP/MySQL, HTML/CSS, JavaScript, and need somebody to help me entering into real-world problems solving. My goal is to become professional web developer. 
 Currently unemployed and focused on learning PHP and JavaScript. Thank you in advance for your time.
 
+* Botond Fekete (vacuumdreams, [github](https://github.com/vacuumdreams)) - I'm quite new to PHP, but familiar with the basics, and I'm doing well with HTML, CSS and MySQL. I wish to take my knowledge to the next level, and this apprenticeship seems to be an efficient way of learning. I'm a fast learner, I've got plenty of ideas, but I understand it's also important to learn the right way, and this is what I could use some help with. I would like to know more about security issues and OOP in practice, among others. My goal is becoming a professional developer with multiple skills. I've got a few projects going on also.
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
