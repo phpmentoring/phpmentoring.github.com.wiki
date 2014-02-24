@@ -94,8 +94,6 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 * Anthony Gentile (agentile, [github](https://github.com/agentile)) - Accepting anyone interested.  I have been working with PHP for over 6 years, working on large scale websites and building scalable MVPs for startups. I have a passion for architecture, security, machine learning, and NLP.
 
-* Evert Pot (evrt, [github](https://github.com/evert)) - This sounds like fun and interesting; I think I may be able to provide hand regarding architecture of large web applications with all sorts of technologies.
-
 * Marcus Recck (recck, [github](https://github.com/recck)) - Accepting new developers looking to learn the basics of PHP, little-experienced developers wanting to practice better methods of problem solving, and developers looking to combine PHP and jQuery into their projects.
 
 * ~~Davey Shafik (Davey, [github](https://github.com/dshafik)) - Accepting all level developers in all areas of userland PHP and related technologies (Javascript, jquery, MySQL, Gearmand, memcached, etc). Also willing to help with writing articles, podcasts etc. Intermediate+ would likely benefit most. Willing to accept an intermediate apprentice to join my junior and senior apprentices.~~
