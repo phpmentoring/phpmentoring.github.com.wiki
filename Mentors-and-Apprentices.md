@@ -846,6 +846,8 @@ Currently unemployed and focused on learning PHP and JavaScript. Thank you in ad
 
 * Joy Nag ([github](https://github.com/joycse06)) - I have been building websites with php for about 2 years now. I have decent knowledge of HTML, CSS, JS, jQuery. Have used CodeIgniter, Zend and Laravel. I am interested in learning more about advanced PHP, application architecture, Design Patterns, TDD, BDD, Application security and anything else that is interesting and must-know for a good developer. I also want to learn and start using Symfony 2 with full and deep understanding of the framework's source itself. Thank you in advance for your time.
 
+* Andy Kay ([github](https://github.com/adavkay)) - self-taught PHP programmer here! I have been actively working in web development for 2 years. Started at a local web dev shop that was a poor environment for programming: everything was a hack; you're taking too long; "I have no clue what you're doing but why isn't this working!!" -- gahh it was a nightmare but I taught myself a lot on the job. Now I am doing freelance programming jobs and a side project that is a fitness social network built on Laravel 4. I absolutely love Laravel and would love to learn as much as possible about it! Also would love mentorship in Unit Testing, Behavior Driven Testing, MySQL, NoSQL database architecture, and cloud architecture. I know I have a lot to learn, but I have grit! Looking for someone to push me to learn more and do more! Thanks guys/gals! - Andy
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
