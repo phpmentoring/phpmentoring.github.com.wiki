@@ -10,7 +10,6 @@ Format:
 ```* <Real Name> (<Online Handle>, [github](https://github.com/<pagelink>)) - <Description of your goals in finding a mentor/apprentice>```
 
 ## Mentors Currently Accepting an Apprentice
-
 * Petri Coetzee (StormBeast, [github](https://github.com/SturmDrangAltaar)) - I have a formal qualification in PHP and have been specialising in cakePHP for over 2.5 years now. I have experience with mySQL and postGreSQL, and working in a linux environment with Apache. I would like to offer any help I can to an apprentice who might like to learn about cakePHP or PHP frameworks and MVC architectures. Otherwise, always good to have a chat about code and learn from each other :)
 
 * Nick Tucci (tuccinator [github](https://github.com/tuccinator)) - I have been coding in PHP for about a year now, and I'm just looking for someone to tell me about the best design patterns, when to apply them, etc. What are some projects I could work on independently to help me improve as an all around developer.
@@ -160,6 +159,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 * Mike Stowe (mikestowe, [github](https://github.com/mikestowe)) - Full-time Software Engineer turned Developer Advocate and looking to give back to the community that so graciously took me in.  For those in the San Francisco area can meet in person to work through code.  You can also find me on Twitter (@mikegstowe) and on LinkedIn (mikestowe)
 
 ## Apprentices Currently Accepting Mentors
+
+* Danilo Kolomijez daniloEk, [github](https://github.com/daniloEk) - Apprentice looking to understand the entirety of OOP and modern software techniques.  I have been programming in JS since 2002 and PHP since 2005.  Thank you.
 
 * **Rajib mp** ([@rajibmp](https://twitter.com/rajibmp), [github](https://github.com/rajibmp) [website](http://www.rajibpaudyal.com)) - I am DevOp who have developed eagerness about just about every tool to make life easier/harder. I do Drupal development, and System Administration. I am familiar with PHP too, but been a while haven't practiced in day to day life. So, I want to learn PHP in-depth and also/or with the Laravel framework. Learning Best practices, Testing, TDD and Critical planning of any application before starting are some points I need help with.
 
