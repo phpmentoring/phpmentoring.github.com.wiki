@@ -846,6 +846,8 @@ Currently unemployed and focused on learning PHP and JavaScript. Thank you in ad
 
 * Andy Kay ([github](https://github.com/adavkay)) - self-taught PHP programmer here! I have been actively working in web development for 2 years. Started at a local web dev shop that was a poor environment for programming: everything was a hack; you're taking too long; "I have no clue what you're doing but why isn't this working!!" -- gahh it was a nightmare but I taught myself a lot on the job. Now I am doing freelance programming jobs and a side project that is a fitness social network built on Laravel 4. I absolutely love Laravel and would love to learn as much as possible about it! Also would love mentorship in Unit Testing, Behavior Driven Testing, MySQL, NoSQL database architecture, and cloud architecture. I know I have a lot to learn, but I have grit! Looking for someone to push me to learn more and do more! Thanks guys/gals! - Andy
 
+* Hector Benitez ([github] (https://github.com/hectorbenitez/)) I have a solid knowledge of PHP, I'm looking to improve my skills, mainly TDD, OOD and ZF2. 
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
