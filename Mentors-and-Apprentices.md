@@ -849,6 +849,8 @@ Currently unemployed and focused on learning PHP and JavaScript. Thank you in ad
 
 * Hector Benitez ([github] (https://github.com/hectorbenitez/)) I have a solid knowledge of PHP, I'm looking to improve my skills, mainly TDD, OOD and ZF2. 
 
+* Dustin Rogers (drogers18, [github](https://github.com/drogers18)) - I have a basic knowledge of PHP and MySQL and am looking to strengthen my fundamentals and grow as a developer. I got into PHP for entrepreneurial reasons, and am wanting to use it to my advantage to build my business. I am a quick learner, and am looking for a mentor I can be open and upfront with. 
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
