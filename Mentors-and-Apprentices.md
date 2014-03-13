@@ -10,6 +10,9 @@ Format:
 ```* <Real Name> (<Online Handle>, [github](https://github.com/<pagelink>)) - <Description of your goals in finding a mentor/apprentice>```
 
 ## Mentors Currently Accepting an Apprentice
+
+* Martyn Hardy (martynthewolf (https://github.com/martynthewolf)) - I am a software engineer with 5 years industry experience programming with PHP. I'm currently studying for my ZCE PHP5.5 certification and would be willing to take on an apprentice that is interested in code architecture, test driven development, hacking on open source projects and frameworks (ZF1, CodeIgniter).
+
 * Petri Coetzee (StormBeast, [github](https://github.com/SturmDrangAltaar)) - I have a formal qualification in PHP and have been specialising in cakePHP for over 2.5 years now. I have experience with mySQL and postGreSQL, and working in a linux environment with Apache. I would like to offer any help I can to an apprentice who might like to learn about cakePHP or PHP frameworks and MVC architectures. Otherwise, always good to have a chat about code and learn from each other :)
 
 * Nick Tucci (tuccinator [github](https://github.com/tuccinator)) - I have been coding in PHP for about a year now, and I'm just looking for someone to tell me about the best design patterns, when to apply them, etc. What are some projects I could work on independently to help me improve as an all around developer.
