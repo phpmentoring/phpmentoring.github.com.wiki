@@ -165,6 +165,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* **Sam Kvale** (skvale, [github](https://github.com/skvale))  - Apprentice.  Currently a university student looking to learn best practices and expand knowledge.  I have created my own website which tracked personal financial transactions using MySql, but I would like to do more with transitioning between Excel, graphing, and organization.  I am focused and put a lot of time into it.  
+
 * Danilo Kolomijez daniloEk, [github](https://github.com/daniloEk) - Apprentice looking to understand the entirety of OOP and modern software techniques.  I have been programming in JS since 2002 and PHP since 2005.  Thank you.
 
 * **Rajib mp** ([@rajibmp](https://twitter.com/rajibmp), [github](https://github.com/rajibmp) [website](http://www.rajibpaudyal.com)) - I am DevOp who have developed eagerness about just about every tool to make life easier/harder. I do Drupal development, and System Administration. I am familiar with PHP too, but been a while haven't practiced in day to day life. So, I want to learn PHP in-depth and also/or with the Laravel framework. Learning Best practices, Testing, TDD and Critical planning of any application before starting are some points I need help with.
