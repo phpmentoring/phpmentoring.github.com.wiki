@@ -1,0 +1,1 @@
+I have little experience with working in Core php and CI. I want to be good developer. i want to learn more. I want a mentor to guide me in the right direction
