@@ -10,7 +10,7 @@ Format:
 ```* <Real Name> (<Online Handle>, [github](https://github.com/<pagelink>)) - <Description of your goals in finding a mentor/apprentice>```
 
 ## Mentors Currently Accepting an Apprentice
-
+* Aashou Malik (ashoumalik, [github](https://github.com/ashoumalik)) -I have little experience with working in Core php and CI. I want to be good developer. i want to learn more. I want a mentor to guide me in the right direction
 * Martyn Hardy (martynthewolf [github](https://github.com/martynthewolf)) - I am a software engineer with 5 years industry experience programming with PHP. I'm currently studying for my ZCE PHP5.5 certification and would be willing to take on an apprentice that is interested in code architecture, test driven development, hacking on open source projects and frameworks (ZF1, CodeIgniter).
 
 * Petri Coetzee (StormBeast, [github](https://github.com/SturmDrangAltaar)) - I have a formal qualification in PHP and have been specialising in cakePHP for over 2.5 years now. I have experience with mySQL and postGreSQL, and working in a linux environment with Apache. I would like to offer any help I can to an apprentice who might like to learn about cakePHP or PHP frameworks and MVC architectures. Otherwise, always good to have a chat about code and learn from each other :)
@@ -861,7 +861,7 @@ Currently unemployed and focused on learning PHP and JavaScript. Thank you in ad
 * Marco Casagrande (wanmore, [github](https://github.com/wanmore)) - Graduated in IT and employed as an IT Specialist (but more of a Factotum as of late) in a small business for almost 3 years now, I'm in charge of a small but important project that put me face to face with my limits. As I work alone and have no one to confront with other than myself, I now seek guidance from a developer who actually knows what he's doing, to make a solid and polished product and take my (limited) skills to the next level. I'm a beginner in PHP and have some basic understanding of OOP and MVC pattern, having to mantain a web application developed in CodeIgniter framework, but I lack knowledge in optimal design pattern, test driven development, security measures, best practices in general and a bunch of other things as well :) So, is anyone up for the challenge?
 
 
-* Aashou Malik (ashoumalik, [github](https://github.com/ashoumalik)) -I have little experience with working in Core php and CI. I want to be good developer. i want to learn more. I want a mentor to guide me in the right direction
+
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
