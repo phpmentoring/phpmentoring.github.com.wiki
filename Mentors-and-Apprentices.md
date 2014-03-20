@@ -10,7 +10,7 @@ Format:
 ```* <Real Name> (<Online Handle>, [github](https://github.com/<pagelink>)) - <Description of your goals in finding a mentor/apprentice>```
 
 ## Mentors Currently Accepting an Apprentice
-* Aashou Malik (ashoumalik, [github](https://github.com/ashoumalik)) -I have little experience with working in Core php and CI. I want to be good developer. i want to learn more. I want a mentor to guide me in the right direction
+
 * Martyn Hardy (martynthewolf [github](https://github.com/martynthewolf)) - I am a software engineer with 5 years industry experience programming with PHP. I'm currently studying for my ZCE PHP5.5 certification and would be willing to take on an apprentice that is interested in code architecture, test driven development, hacking on open source projects and frameworks (ZF1, CodeIgniter).
 
 * Petri Coetzee (StormBeast, [github](https://github.com/SturmDrangAltaar)) - I have a formal qualification in PHP and have been specialising in cakePHP for over 2.5 years now. I have experience with mySQL and postGreSQL, and working in a linux environment with Apache. I would like to offer any help I can to an apprentice who might like to learn about cakePHP or PHP frameworks and MVC architectures. Otherwise, always good to have a chat about code and learn from each other :)
@@ -164,7 +164,7 @@ I'm accepting all developers looking to improve their testing skills and want to
 * Dave Marshall (davedevelopment, [github](http://github.com/davedevelopment)) - I'm one of the maintainers of Mockery and I contribute a bit to Silex. I'm looking to mentor someone who is interested in taking their OOD, TDD and/or testing skills further and to learn along with me. I'm on GMT.
 
 ## Apprentices Currently Accepting Mentors
-
+* Aashou Malik (ashoumalik, [github](https://github.com/ashoumalik)) -I have little experience with working in Core php and CI. I want to be good developer. i want to learn more. I want a mentor to guide me in the right direction
 * **Sam Kvale** (skvale, [github](https://github.com/skvale))  - Apprentice.  Currently a university student looking to learn best practices and expand knowledge.  I have created my own website which tracked personal financial transactions using MySql, but I would like to do more with transitioning between Excel, graphing, and organization.  I am focused and put a lot of time into it.  
 
 * Danilo Kolomijez daniloEk, [github](https://github.com/daniloEk) - Apprentice looking to understand the entirety of OOP and modern software techniques.  I have been programming in JS since 2002 and PHP since 2005.  Thank you.
