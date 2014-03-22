@@ -864,6 +864,9 @@ Currently unemployed and focused on learning PHP and JavaScript. Thank you in ad
 * Brian Rogers (captbrogers, [github](https://github.com/captbrogers) - Trying to move away from following tutorials to accomplish goals to training myself to think about each problem and solve it with what I know. I'm studying for the ZCE and trying to beef up my Laravel and Phalcon skills.
 
 
+* **Chris Daugaard** (daugaard47, [github](https://github.com/daugaard47), [email](mailto:daugaard47@gmail.com)) - I'm currently trying to learn PHP PDO/OOP and would like to find someone that could mentor me in the best practices. I've basically learned from books, video tutorials and PHP manuals, but I'm really struggling converting over to PDO. I've been doing webdesign for a few years now and just want to expand my knowledge in PHP. Basically I would like to be paired with someone I could turn to for help if I'm in need of some. So if someone would be willing to help me out I'd appreciate it. Thanks, -Chris
+
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
