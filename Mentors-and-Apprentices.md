@@ -866,10 +866,10 @@ Currently unemployed and focused on learning PHP and JavaScript. Thank you in ad
 
 * **Chris Daugaard** (daugaard47, [github](https://github.com/daugaard47), [email](mailto:daugaard47@gmail.com)) - I'm currently trying to learn PHP PDO/OOP and would like to find someone that could mentor me in the best practices. I've basically learned from books, video tutorials and PHP manuals, but I'm really struggling converting over to PDO. I've been doing webdesign for a few years now and just want to expand my knowledge in PHP. Basically I would like to be paired with someone I could turn to for help if I'm in need of some. So if someone would be willing to help me out I'd appreciate it. Thanks, -Chris
 
-```* <David Dubois> (zarkos, zark01 (https://github.com/zark01)) - <Hello, i m willing to find a mentor because i need to learn php programming in order to create websites that rocks. I m learning the basics 
+**David Dubois** (zarkos, zark01 (https://github.com/zark01)) - <Hello, i m willing to find a mentor because i need to learn php programming in order to create websites that rocks. I m learning the basics 
 from siteduzero and openclassrooms websites. But having someone to guide me would help a lot, not to get lost. i have read CSS and HTML book, now i m reading php and mysql book. i m eager to learn more about php. im a beginner in programming. i would like to be paired with someone patient enought if i need help.
 
-Zarkos
+David
 
 
 
