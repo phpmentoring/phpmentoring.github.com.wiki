@@ -11,7 +11,7 @@ Format:
 
 ## Mentors Currently Accepting an Apprentice
 
-* Youssef Eid (YoussefEid, [github](https://github.com/YoussefEid)) - I hope to find a mentor to guide me through developing a website and insight me about the challenges of being a developer. I'm a 15 year old programmer that started in Java and now I'm developing my own website. I'd love it if a mentor could guide me through developing the website. I live in Brampton, Ontario, Canada so if a mentor is close by I'd love to meet up. My email is y.eid@outlook.com
+
 
 * Martyn Hardy (martynthewolf [github](https://github.com/martynthewolf)) - I am a software engineer with 5 years industry experience programming with PHP. I'm currently studying for my ZCE PHP5.5 certification and would be willing to take on an apprentice that is interested in code architecture, test driven development, hacking on open source projects and frameworks (ZF1, CodeIgniter). I'm on GMT. 
 
@@ -166,6 +166,9 @@ I'm accepting all developers looking to improve their testing skills and want to
 * Dave Marshall (davedevelopment, [github](http://github.com/davedevelopment)) - I'm one of the maintainers of Mockery and I contribute a bit to Silex. I'm looking to mentor someone who is interested in taking their OOD, TDD and/or testing skills further and to learn along with me. I'm on GMT.
 
 ## Apprentices Currently Accepting Mentors
+
+* Youssef Eid (YoussefEid, [github](https://github.com/YoussefEid)) - I hope to find a mentor to guide me through developing a website and insight me about the challenges of being a developer. I'm a 15 year old programmer that started in Java and now I'm developing my own website. I'd love it if a mentor could guide me through developing the website. I live in Brampton, Ontario, Canada so if a mentor is close by I'd love to meet up. My email is y.eid@outlook.com
+
 * Aashou Malik (ashoumalik, [github](https://github.com/ashoumalik)) -I have little experience with working in Core php and CI. I want to be good developer. i want to learn more. I want a mentor to guide me in the right direction
 * **Sam Kvale** (skvale, [github](https://github.com/skvale))  - Apprentice.  Currently a university student looking to learn best practices and expand knowledge.  I have created my own website which tracked personal financial transactions using MySql, but I would like to do more with transitioning between Excel, graphing, and organization.  I am focused and put a lot of time into it.  
 
