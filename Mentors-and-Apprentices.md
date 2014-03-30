@@ -11,6 +11,8 @@ Format:
 
 ## Mentors Currently Accepting an Apprentice
 
+* Youssef Eid (YoussefEid, [github](https://github.com/YoussefEid)) - I hope to find a mentor to guide me through developing a website and insight me about the challenges of being a developer. I'm a 15 year old programmer that started in Java and now I'm developing my own website. I'd love it if a mentor could guide me through developing the website. I live in Brampton, Ontario, Canada so if a mentor is close by I'd love to meet up. My email is y.eid@outlook.com
+
 * Martyn Hardy (martynthewolf [github](https://github.com/martynthewolf)) - I am a software engineer with 5 years industry experience programming with PHP. I'm currently studying for my ZCE PHP5.5 certification and would be willing to take on an apprentice that is interested in code architecture, test driven development, hacking on open source projects and frameworks (ZF1, CodeIgniter). I'm on GMT. 
 
 * Petri Coetzee (StormBeast, [github](https://github.com/SturmDrangAltaar)) - I have a formal qualification in PHP and have been specialising in cakePHP for over 2.5 years now. I have experience with mySQL and postGreSQL, and working in a linux environment with Apache. I would like to offer any help I can to an apprentice who might like to learn about cakePHP or PHP frameworks and MVC architectures. Otherwise, always good to have a chat about code and learn from each other :)
