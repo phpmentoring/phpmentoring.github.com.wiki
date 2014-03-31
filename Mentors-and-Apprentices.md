@@ -161,7 +161,7 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * Mike Stowe (mikestowe, [github](https://github.com/mikestowe)) - Full-time Software Engineer turned Developer Advocate and looking to give back to the community that so graciously took me in.  For those in the San Francisco area can meet in person to work through code.  You can also find me on Twitter (@mikegstowe) and on LinkedIn (mikestowe)
 
-* Dave Marshall (davedevelopment, [github](http://github.com/davedevelopment)) - I'm one of the maintainers of Mockery and I contribute a bit to Silex. I'm looking to mentor someone who is interested in taking their OOD, TDD and/or testing skills further and to learn along with me. I'm on GMT.
+* Dave Marshall (davedevelopment, [github](http://github.com/davedevelopment)) - I'm one of the maintainers of Mockery and I contribute a bit to Silex. I'm looking to mentor someone who is interested in taking their OOD, TDD and/or testing skills further and to learn along with me. I'm on GMT. **Currently working with Daniel Karp, not able to take on others for the time being**
 
 ## Apprentices Currently Accepting Mentors
 
