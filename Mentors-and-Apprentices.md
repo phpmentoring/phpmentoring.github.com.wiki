@@ -155,8 +155,6 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * Jeremy Lindblom (jeremeamia, [github](https://github.com/jeremeamia)) - PHP software engineer that has worked on both applications and libraries. Would like to mentor on any of the following at the beginning to intermediate level: general PHP, OOP, design patterns, unit testing, using web services, AWS, git, technical interviews.
 
-* Stevan Goode (stevangoode, [github](https://github.com/stevangoode)) - Web developer with a strong focus on PHP. Worked with PHP For the last 11 years. Would like to mentor beginner and intermediate level devs on PHP, design methodology, testing and web services.
-
 * Margaret Staples (deadlugosi, [github](https://github.com/mstaples)) - I have a bizarre smattering of experience and started to take myself seriously as a programmer a few years back.  I've been working on a single project in the Symfony2 framework since October of 2011 (a web game).  I would be happy to take on beginner devs or folks at any level struggling with the self-taught route and looking for a little perspective and cheerleading.
 
 * Thorbjörn Backlund (Puggan, [github](https://github.com/puggan)) - Been fulltime php developer at a company in Göteborg, Sweden, since 2008, working with mysql, and backend php without frameworks, also have some experiences in building website-bots using curl. I work weekdays to 17:00 CET, and got more spare time on Mondays and Tuesdays.
