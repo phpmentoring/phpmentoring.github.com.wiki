@@ -114,8 +114,6 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 * Lee Walker (Sinless, [github](https://github.com/leewalkergm)) - Willing to assist anybody with learning basic to advanced PHP. OOP, MVC, PHP and AJAX
 
-* Evan Coury (EvanDotPro, [github](https://github.com/EvanDotPro)) - As a PHP 5.3 and Zend Framework ZCE, I'm always happy to help developers of all levels in any way I can: PHP, Zend Framework, OOP design, Git, HTML/JS/CSS, MySQL, Node.js, Linux, Vim, etc -- anything you see on my GitHub profile.
-
 * Daniel Fahlke (Flyingmana, [github](https://github.com/Flyingmana)) - You have Questions? Iam happy to Answer them. I prefer Questions about PHP, Databases(SQL and NoSql ones) till medium level, How the Web works, a bit about Linux and Servers and at least, how to find Answers for your Questions by yourself in the future.
 
 * Gary Hockin (Spabby, [github](https://github.com/spabby), [twitter](http://twitter.com/spabbyphp)) - I'm a mid-level OO PHP coder working mainly with ZF1, ZF2 and Facebook (I also use a ton of jQuery). I'd love to mentor someone based in the UK, I'm based in Swansea. 
