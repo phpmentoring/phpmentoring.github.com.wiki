@@ -163,6 +163,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* Rafael Marques (rfmapp, [github](https://github.com/rfmapp)) - I'm a new software developer. Want to learn to do the best I can as a developer, with the best practices and well written code. I'm used to spend some time searching for answers to my questions, but it would be very good to have some one experienced to instruct me in a more personal way.
+
 * Youssef Eid (YoussefEid, [github](https://github.com/YoussefEid)) - I hope to find a mentor to guide me through developing a website and insight me about the challenges of being a developer. I'm a 15 year old programmer that started in Java and now I'm developing my own website. I'd love it if a mentor could guide me through developing the website. I live in Brampton, Ontario, Canada so if a mentor is close by I'd love to meet up. My email is y.eid@outlook.com
 
 * Aashou Malik (ashoumalik, [github](https://github.com/ashoumalik)) -I have little experience with working in Core php and CI. I want to be good developer. i want to learn more. I want a mentor to guide me in the right direction
