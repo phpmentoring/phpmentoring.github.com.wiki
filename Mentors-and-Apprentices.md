@@ -372,7 +372,6 @@ So I would be very grateful for a mentor who would like to help me grow and nurt
 
 * Simon Eritrea (Eritrea, [github](https://github.com/Eritrea)) - I'm a self-taught PHP-er, Still learning the basic stuff.  and I would love to learn more about PHP and OOP concepts. I really need some guys and advises, I am new to pretty-much everything, so I am willing to consider anyone to be my mentor. 
 
-
 * Karna Jani (karnajani, [github](https://github.com/karnajani)) - I learned about php while messing around with customizing wordpress. After enough fiddling about, I'd taught myself enough to get an entry level position as a developer. Through my job, I've discovered CI and other frameworks. It's really cool to have frameworks doing a lot of the heavy lifting for me, but I'd like a mentor to help me understand the guts of a framework, and how to go about building upon them.
 
 * Leonard Kiyoshi Bogdonoff (LKBGIFT, [github](https://github.com/lkbgift)) - $_status: I have been personally learning php development through CMS web development. Mainly, my exposure to WordPress theme development has given me a practical outlet for using what I've learned. $_goal: Be able to freelance as a web developer on large scale database heavy websites. Learn the ins and outs of utilizing PHP's database relationship. Finally, learn how to make secure, efficient, mash-ups using open-source/web app APIs.
@@ -881,6 +880,9 @@ from siteduzero and openclassrooms websites. But having someone to guide me woul
 * **Jaswinder Rattanpal** (jrattanpal, [github](https://github.com/jrattanpal)) - My name is Jaswinder. I am 32years old. I have been working on PHP for a while but I still need to learn quite a bit. I am looking for a mentor to teach me advanced PHP, security, TDD. My goal is to become Software Architect/Consultant. So skills on software principles will also be great. I look forward to being mentored.
 
 * **Darius Varnelis** (wisecrow, [github](https://github.com/wisecrow)) - Hi, I am 32 years old self taught IT administrator.  Working with web and post server, administrating several Wordpress, CMS Made simple websites and PHP based educational systems.  Currently developing my dev blog with Yii. Programming with PHP takes about 25% my job, but this part I like most. I need a mentor to guide me in PHP and Yii professionally. I wish to become full time PHP programmer or freelancer. 
+
+* Mohammad R (marauf, [github](https://github.com/marauf)) - I have formal education in computing but have been "out of touch" for sometime now. I've been brushing up programming concepts and am learning PHP through sites like W3schools, PHP the right way, etc. Currently I have pieces in my head and am thinking working with an experienced mentor would bring it all together. That could involve doing things intelligently, using specific tools for specific tasks, frameworks, etc. My goal is to be able to develop backends for some of the ideas I have.
+
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
