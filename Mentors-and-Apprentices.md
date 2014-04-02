@@ -881,7 +881,7 @@ from siteduzero and openclassrooms websites. But having someone to guide me woul
 
 * **Darius Varnelis** (wisecrow, [github](https://github.com/wisecrow)) - Hi, I am 32 years old self taught IT administrator.  Working with web and post server, administrating several Wordpress, CMS Made simple websites and PHP based educational systems.  Currently developing my dev blog with Yii. Programming with PHP takes about 25% my job, but this part I like most. I need a mentor to guide me in PHP and Yii professionally. I wish to become full time PHP programmer or freelancer. 
 
-* Mohammad R (marauf, [github](https://github.com/marauf)) - I have formal education in computing but have been "out of touch" for sometime now. I've been brushing up programming concepts and am learning PHP through sites like W3schools, PHP the right way, etc. Currently I have pieces in my head and am thinking working with an experienced mentor would bring it all together. That could involve doing things intelligently, using specific tools for specific tasks, frameworks, etc. My goal is to be able to develop backends for some of the ideas I have.
+* **Mohammad R (marauf, [github](https://github.com/marauf))** - I have formal education in computing but have been "out of touch" for sometime now. I've been brushing up programming concepts and am learning PHP through sites like W3schools, PHP the right way, etc. Currently I have pieces in my head and am thinking working with an experienced mentor would bring it all together. That could involve doing things intelligently, using specific tools for specific tasks, frameworks, etc. My goal is to be able to develop backends for some of the ideas I have.
 
 
 ## Currently Paired
