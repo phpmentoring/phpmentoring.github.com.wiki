@@ -929,3 +929,5 @@ from siteduzero and openclassrooms websites. But having someone to guide me woul
 * samholman (mentor) / nano_monkey (apprentice) - Testing, OOP, Architecture, new features added to PHP after 5.4+
 * deadlugosi (mentor) / gurlinthewurld (apprentice) - All about PHP and Symfony
 * jcarouth (mentor) / leitz (padawan) - 
+* elazar (mentor) / karptonite (apprentice) - best practices, Architecture, vim, career
+* davedevelopment (mentor) / karptonite (apprentice) - Testing, architecture, vim, other topics of mutual interest
