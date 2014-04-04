@@ -163,6 +163,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+* Geo Nicolaidis (crematorio27, [github](https://github.com/crematorio27)) - I have been a ColdFusion web developer for the past 3 years and I am trying to learn PHP in order to stay marketable as a professional in future. I have developed a couple of small scale web sites with PHP based on my current skill (beginner) but I really want to learn OOP with PHP. I have a project at the moment that I would like to start but to be honest I don't know from where. I am trying to avoid start writing code before I learn more about design patterns and OOP in order to create a good end software that it will be as scalable and maintainable as possible. So in short, I would like to pair with a mentor that will be able to help me take my first steps in OOP, Design, and Testing with PHP. I am located in NW Suburbs of Chicago. 
+
 * Rafael Marques (rfmapp, [github](https://github.com/rfmapp)) - I'm a new software developer. Want to learn to do the best I can as a developer, with the best practices and well written code. I'm used to spend some time searching for answers to my questions, but it would be very good to have some one experienced to instruct me in a more personal way.
 
 * Youssef Eid (YoussefEid, [github](https://github.com/YoussefEid)) - I hope to find a mentor to guide me through developing a website and insight me about the challenges of being a developer. I'm a 15 year old programmer that started in Java and now I'm developing my own website. I'd love it if a mentor could guide me through developing the website. I live in Brampton, Ontario, Canada so if a mentor is close by I'd love to meet up. My email is y.eid@outlook.com
