@@ -882,6 +882,8 @@ from siteduzero and openclassrooms websites. But having someone to guide me woul
 
 * **Mohammad R (marauf, [github](https://github.com/marauf))** - I have formal education in computing but have been "out of touch" for sometime now. I've been brushing up programming concepts and am learning PHP through sites like W3schools, PHP the right way, etc. Currently I have pieces in my head and am thinking working with an experienced mentor would bring it all together. That could involve doing things intelligently, using specific tools for specific tasks, frameworks, etc. My goal is to be able to develop backends for some of the ideas I have.
 
+* **Jon Hudson (jonhudson, [github](https://github.com/jonhudson))** - Currently working as junior PHP developer having started using PHP about 2 years ago. Using Symfony2, Slim, Silex for personal projects. Looking for a mentor with experience and interest in using the most up-to-date PHP best practices, who can point out things I'm doing wrong and how I can do better. Also keen to learn more regarding testing and design patterns.
+
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
