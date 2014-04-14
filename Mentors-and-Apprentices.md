@@ -886,6 +886,7 @@ from siteduzero and openclassrooms websites. But having someone to guide me woul
 
 * **Jon Hudson (jonhudson, [github](https://github.com/jonhudson))** - Currently working as junior PHP developer having started using PHP about 2 years ago. Using Symfony2, Slim, Silex for personal projects. Looking for a mentor with experience and interest in using the most up-to-date PHP best practices, who can point out things I'm doing wrong and how I can do better. Also keen to learn more regarding testing and design patterns.
 
+* ** Serafino Corriero (Seraph63, [github](https://github.com/seraph63))** - Hi, I am Serafino Corriero, self taught Web Designer. From 2013 to now, I developed some websites (basically in WordPress), but my main goal is become a good PHP Professional. I have a good level skill in HTML5, CSS3 and Wordpress, and basic level skills in: PHP, JavaScript, jQuery, SEO, WooCommerce, Magento, Joomla. I am looking for a mentor able to establish an effective working plan, starting from simple to difficult jobs, so that it can become a good PHP Professional.
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
