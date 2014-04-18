@@ -888,6 +888,8 @@ from siteduzero and openclassrooms websites. But having someone to guide me woul
 
 * **Serafino Corriero (Seraph63, [github](https://github.com/seraph63))** - Hi, I am Serafino Corriero, self taught Web Designer. From 2013 to now, I developed some websites (basically in WordPress), but my main goal is become a good PHP Professional. I have a good level skill in HTML5, CSS3 and Wordpress, and basic level skills in: PHP, JavaScript, jQuery, SEO, WooCommerce, Magento, Joomla. I am looking for a mentor able to establish an effective working plan, starting from simple to difficult jobs, so that it can become a good PHP Professional.
 
+* Will Long (emminno, [github](https://github.com/inohtech))** - I run a computer consulting business where I provide my customers with Asterisk VoIP phone system, custom PHP and ASP programming to automate business tasks and integration of network and computer software. i have had many PHP projects lately that have required that I become very good at it quickly, the problem is that I am not and havent yet become proficient. I can get around by using PDO and basic PHP framework, but most my projects are in the use o cURL. I work in phpStorm. i am really looking forward to getting in depth with some hands on experience.
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
