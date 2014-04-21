@@ -12,6 +12,7 @@ Format:
 ## Mentors Currently Accepting an Apprentice
 
 
+* **Talvinder Singh (talvinder [github](https://github.com/talvinder)) - I started PHP out of a need to manage my web product when my developer ran away and I am hooked on to it completely. I want to learn about building robust PHP based scalable applications, testing and deployments. I am on IST.
 
 * ~~Martyn Hardy (martynthewolf [github](https://github.com/martynthewolf)) - I am a software engineer with 5 years industry experience programming with PHP. I'm currently studying for my ZCE PHP5.5 certification and would be willing to take on an apprentice that is interested in code architecture, test driven development, hacking on open source projects and frameworks (ZF1, CodeIgniter). I'm on GMT.~~
 
