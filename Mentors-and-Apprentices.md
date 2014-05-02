@@ -9,6 +9,7 @@ Format:
 
 ## Mentors Currently Accepting an Apprentice
 
+* Carlos Morales (CarlosMorales125, [github](https://github.com/carlosmorales125)) - I’ve been working with PHP for less than a year. I've used it with HTML, CSS, JavaScript, and MySQL. I’ve learned most of my skill-set from the courses at [treehouse](http://www.teamtreehouse.com/carlosmorales125) and would like to grow my skills with projects. My current goal is a job in web development and to continue learning new technologies. I'm looking for a mentor that could give me projects and lead me in the right direction.
 
 * **Talvinder Singh (talvinder [github](https://github.com/talvinder)) - I started PHP out of a need to manage my web product when my developer ran away and I am hooked on to it completely. I want to learn about building robust PHP based scalable applications, testing and deployments. I am on IST.
 
