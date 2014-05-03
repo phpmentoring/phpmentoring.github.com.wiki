@@ -163,6 +163,8 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 * Nicolò Pignatelli ([nicolopigna](https://twitter.com/nicolopigna), [github](https://github.com/nicolopignatelli)) - PHP developer over the past 10 years. I would like to mentor someone and, at the same time, learn along with on any of the following: PHP, Symfony, OOD, design patterns, TDD, AWS, git, Javascript, domain driven design. I'm on CET/CEST.
 
+* Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) - I've been developing for 14 years, 8 of them in PHP. I would like to mentor someone on TDD, CI, Best Practices, career, continuous improvement.
+
 ## Apprentices Currently Accepting Mentors
 
 * P. D. Devins (pddevins, [github](https://github.com/pddevins), [twitter](http://www.twitter.com/pddevins)) - I have been working with tech since the mid '80s and found a niche in hardware for the longest time, but 2 years ago, made the migration over to the software side of things. I really love PHP, and although other languages have sparked my interest, I find PHP to be oddly comfortable and easy to write. I am, as I've always been, very interested in mastering whatever it is that I am engaged, and although I have read a ton of books and followed screencasts, it seems that 'doing' is the best learning experience. I found PHPMentoring and thought it might be a great resource to pair with someone that could steer me in the right directions with system architecture, db modeling, PHP application design, etc. I mostly work alone, and am interested in learning from a more experienced developer. Living in Central Florida.
@@ -917,7 +919,6 @@ from siteduzero and openclassrooms websites. But having someone to guide me woul
 * mfrost503 (mentor) / tyleretters (apprentice) - World Domination
 * tyleretters (mentor) / davidcarlsten (apprentice) - Fundamentals, Web Development, Computer Science
 * mfrost503 (mentor) / conord (apprentice) - TDD
-* EricHogue (mentor) / dprvig (apprentice) - TDD, OOP, CI
 * Davey (mentor) / EricHogue (apprentice) - Career, Best practices, public speaking
 * ElizabethN (mentor) / pschwisow (apprentice) - writing, public speaking, community building
 * ElizabethN (mentor) / sprunka (apprentice) - writing, public speaking, community building
