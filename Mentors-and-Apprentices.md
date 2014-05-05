@@ -950,4 +950,4 @@ from siteduzero and openclassrooms websites. But having someone to guide me woul
 * elazar (mentor) / karptonite (apprentice) - best practices, Architecture, vim, career
 * davedevelopment (mentor) / karptonite (apprentice) - Testing, architecture, vim, other topics of mutual interest
 * martynthewolf (mentor) / wanmore (apprentice) - Testing, architecture, security, other topics of interest
-* margaret staples (mentor) / seraph63 (apprentice) - All about PHP
+* margaret staples (mentor) / Serafino Corriero - Seraph63 - (apprentice) - All about PHP
