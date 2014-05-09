@@ -902,6 +902,24 @@ from siteduzero and openclassrooms websites. But having someone to guide me woul
 
 * Gareth Evans (garoevans, [github](https://github.com/garoevans), [twitter](https://twitter.com/garoevans)) - Developer working mainly in PHP for the past 8ish years. Looking to expand some high level theory and understanding of architecture, patterns and other languages. Touched Python and C++ briefly, both I'd like to find time to use a bit more. Tend to work on API/HTTP service style systems more than directly with browser based http, though I hope to learn things that are less specific than this (if that makes sense). GMT
 
+***
+
+* Lemar Gray (lemargray, [github](https://github.com/lemargray)) - I want to become a competent and confident web developer. I want a mentor that can take me from being just able to write code to getting my first paying programming job. I have been doing this for years now(about 3 years). My skill set include but is not limited to the following: 
+
+**     * PHP/MySQL/Laravel/Wordpress**
+     *** HTML/CSS/LESS/BOOTSTRAP**
+     *** JavaScript/JQuery/Ajax**
+     *** Java/Android**
+     *** C/C++**
+     *** SQL**
+     *** ASP.NET MVC**
+     *** Data Structures**
+     *** OOP/OOA&D**
+
+As you can see I from the list above that I have basic knowledge of a lot of different aspects of development, but lack the experience needed. I am frustrated at the moment because I hate the job that I currently have. I want to do programming am that all I think about when I am at work. I even try writing code on my work computer getting me in serious trouble. Anyways, I felt that I just had to say that to let you all know how passionate I am about programming. I would love to do freelance work or even work for someone(virtually or locally is does not matter). If there is anyone out there that is serious about help someone to become successful in this field then consider me has a mentee. 
+
+***
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
