@@ -181,7 +181,7 @@ I'm accepting all developers looking to improve their testing skills and want to
      * Data Structures
      * OOP/OOA&D
 
-As you can see I from the list above that I have basic knowledge of a lot of different aspects of development, but lack the experience needed. I am frustrated at the moment because I hate the job that I currently have. I want to do programming am that all I think about when I am at work. I even try writing code on my work computer getting me in serious trouble. Anyways, I felt that I just had to say that to let you all know how passionate I am about programming. I would love to do freelance work or even work for someone(virtually or locally is does not matter). If there is anyone out there that is serious about help someone to become successful in this field then consider me has a mentee. Skype: bishopgray  email:programmerlemar
+As you can see from the list above that I have basic knowledge of a lot of different aspects of development, but lack the experience needed. I am frustrated at the moment because I hate the job that I  have currently. I want to do programming and that's all I think about when I am at work. I even try writing code on my work computer getting me in serious trouble. Anyways, I felt that I just had to say that to let you all know how passionate I am about programming. I would love to do freelance work or even work for someone(virtually or locally is does not matter). If there is anyone out there that is serious about helping someone to become successful in this field then consider me has a mentee. Skype: bishopgray  email:programmerlemar
 
 ***
 
