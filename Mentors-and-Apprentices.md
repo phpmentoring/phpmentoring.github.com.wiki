@@ -9,35 +9,15 @@ Format:
 
 ## Mentors Currently Accepting an Apprentice
 
-* Carlos Morales (CarlosMorales125, [github](https://github.com/carlosmorales125)) - I’ve been working with PHP for less than a year. I've used it with HTML, CSS, JavaScript, and MySQL. I’ve learned most of my skill-set from the courses at [treehouse](http://www.teamtreehouse.com/carlosmorales125) and would like to grow my skills with projects. My current goal is a job in web development and to continue learning new technologies. I'm looking for a mentor that could give me projects and lead me in the right direction.
-
-* **Talvinder Singh (talvinder [github](https://github.com/talvinder)) - I started PHP out of a need to manage my web product when my developer ran away and I am hooked on to it completely. I want to learn about building robust PHP based scalable applications, testing and deployments. I am on IST.
-
 * ~~Martyn Hardy (martynthewolf [github](https://github.com/martynthewolf)) - I am a software engineer with 5 years industry experience programming with PHP. I'm currently studying for my ZCE PHP5.5 certification and would be willing to take on an apprentice that is interested in code architecture, test driven development, hacking on open source projects and frameworks (ZF1, CodeIgniter). I'm on GMT.~~
 
 * Petri Coetzee (StormBeast, [github](https://github.com/SturmDrangAltaar)) - I have a formal qualification in PHP and have been specialising in cakePHP for over 2.5 years now. I have experience with mySQL and postGreSQL, and working in a linux environment with Apache. I would like to offer any help I can to an apprentice who might like to learn about cakePHP or PHP frameworks and MVC architectures. Otherwise, always good to have a chat about code and learn from each other :)
-
-* Nick Tucci (tuccinator [github](https://github.com/tuccinator)) - I have been coding in PHP for about a year now, and I'm just looking for someone to tell me about the best design patterns, when to apply them, etc. What are some projects I could work on independently to help me improve as an all around developer.
-
-* Sameer (sameer1001 [github] (https://github.com/sameer1001))- I have been working with PHP since last 1.5 years, I have experience with working in Drupal for building quick websites as well as I have worked on building backend API using PHP. But I believe, I still have to learn a lot especially when it comes to using design patterns and writing libraries which are reusable. From past sometimes I have been trying to contribute to open source projects, but not getting the correct platform. I will be grateful to someone who can guide me with what can I learn next in PHP and help me get started with open source projects.
-
-* Chad Buie ([ChadBuie] (http://www.chadbuie.com), [github](https://github.com/chadzilla2080)) - 
-Currently an apprentice, lost in the mix currently. I've spent tons of money on books, online videos, other resources online, but things are not quite clicking. I want to learn how to approach, plan, and build web applications (simple and large) using object oriented programming and eventually understanding how frameworks to become a seasoned developer. However, I just need to ask questions with someone with patience. I am a visual learner and excel better when I can ask very obsessive questions that are coupled with detail. Anyone that is passionate about development, I welcome you!
 
 * Witali Mik ([xBlackScorpx](https://twitter.com/xBlackScorpx), [github](https://github.com/BlackScorp)) - Hi I'am Learning PHP Since 5 Years on my own, currently working over 2 years as PHP Backend Developer, in my freetime I'am developing Browserbased Games with PHP and JavaScript. So if someone is interested in techniques like PHP OOP, MVC, BDD, Clean Code, Behat, Symonfy, Kohana also several JavaScript frameworks , I would glad to explain or provide some informations. My native languages are German and Russian, so maybe this helps a bit more in communications. I already helped/guidet many people on the biggest PHP Forum in Germany.
 
 * Kapil Sharma ([github](https://github.com/kapilsharma), [Twitter](https://twitter.com/kapilsharmainfo)) - Hi, I'm in web development since 9+ years and currently working as Technical Architect mainly for PHP based web applications. I love subjects like Refactoring, Design, Architecture, Optimization, Web Security, open source projects etc. However as learning never stops, I still feel there is lot for me to learn. I like coding best practices but feel that must happen right from beginning. If I can help someone in doing things right, right from starting, I'd be glad to do so. Please note, I wont be able to teach but to provide constructive criticism, few chat/call sessions to fix specific problems/doubts.
 
-* Alex(Crossfire-nl,[github](https://github.com/molchanov1983))  - "Hello. I think i am not a beginner and i am not a professional PHP, javascript developer. i am freelancer on odesk.com and elance.com and i want to find a person who wants and can give me a little his skils and make me more clever in web development. My email is molchanov1983@bigmir.net. Thanks"
-
-* Patrick (Crossfire-nl,[github](https://github.com/Crossfire-nl)) - "Hi there, first of all I would like
-to compliment everyone on this initiative! A little bit about myself, I've been working in the IT field for 9 years now as a Business Analyst / Project Manager. I find myself craving more and more to actually code instead of only writing project plans etc. I have been working with HTML, CSS, PHP, MYSQL etc. always on a need to know basis. I would like to be mentored and given "projects" that I can develop and send in for review, where help is provided for questions etc. I'd like to start with PHP OO.
-
-* Ahmed (pleasureinblues, [github](https://github.com/pleasureinblues)) - I am a beginner of class based PHP, looking for a mentor to guide me to becoming an intermediate/professional PHP web developer. I have got basic knowledge of PHP common programming processes. Now I intended to work on PHP object based querying and Lavavel / Symfoni etc. afterwards. I will be pleased to find someone who may guide me towards a concrete yet precise path of professional development.
-
 * ~~Richard Quadling (RQuadling, [github](https://github.com/RQuadling)) - I'm a software developer and have been for over 25 years. Happy to work with business related activities. Fairly competent PHP/OOP developer. SOAP/WSDL based web services. Regex. SQL. Usual sort of thing. My background is in EPOS and Accounts, but also automation and integration of disparate systems.~~
-
-* Amit (virgoamit26 [github] (https://github.com/virgoamit26))- I am beginner in PHP having knowledge of PHP , HTML, CSS, looking for mentor for practical approach to web development projects. I will be thankful to someone who may guide me in professional development.
 
 * Chuck Reeves (MANCHUCK [github](https://github.com/manchuck)) - Long Island NY, I've been a PHP developer for 13 years.  I practice DevOps which means that not only do I develop the application, I act as the operations manger for the servers as well.  I consider myself an intermediate to advanced PHP, and Javascript developer.  I have worked on many projects that range from E-commerce to custom software.  I am looking to mentor in DevOps .
 
@@ -56,10 +36,10 @@ to compliment everyone on this initiative! A little bit about myself, I've been 
 * Brian McGarvie (mcgarvie, [github](https://github.com/mcgarvie)). Lead Developer, been working with PHP from PHP3 - around 12 or more years. Willing to help out all levels from beginner to those transitioning from other platforms. Experienced in architecture of extremely complex and scalable sites, as well as simple stuff. Happy to give guidance to all thing webby and PHP-related (design patterns, source control, fluffy UI & UX stuff, database design etc etc).
 
 * Nilam Doctor (nilamdoc, [github](https://github.com/nilamdoc)). Freelance, Business Lead, I am 50+ and working in the web world since I was 24. It has been an experience. I want to share what I have learned. You can call me on any platform. I will be able to guide you. Have been working from India on many projects. Recently I am on Lithium, MongoDB.
+
 * Michael Burgess (mjburgess, [github](https://github.com/mjburgess)). Lead Developer. Very experienced in OOP PHP, PHP5.3 & 4. Developers looking to break into modern php development will benefit most, or those trying to transition from another language (I know many, from Haskell to Scala to C). Will consider anyone though. Also president of a prominent public speaking society and physics masters student - if either of those would be useful.  
 
 * ~~Michel Bartz (mikushi, [github](https://github.com/mikushi)) - Accepting developers from all horizons and level, on any subjects ranging from architecture of PHP application, PHP internals, scalability, Redis and video streaming. I have multiple years experience in very high traffic environments, and love to share and spread my learnings.~~
-* Jean Pierre (yvens47, [github](https://github.com/yvens47))- I Know the basics of programming. right now I am looking for a mentor to help me sharpen my skill in php..
 
 * Shawn Biddle (shawncplus, [github](https://github.com/shawncplus)) - Accepting developers of any level: PHP, JS, nodejs, git, Vim, public speaking, open source. If it's on my github page I'm willing to teach it.
 
@@ -126,8 +106,7 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 * Flavius Aspra (flavius, [github](https://github.com/flavius)) - Having experience with different programming languages, techniques and frameworks and being self-taught for over a decade, currently a student, I am happy to help anyone improving their programming techniques. I'm a git, vim, and GNU/Linux fanatic, I have founded a PHP programming course (in Romanian) and I'd like to try doing it in English too. I have some experience with PHP internals, but I think it should be rewritten in Golang. Emphasis is on OOP design, practices and patterns. Other keywords: C/C++, Python, Java, Qt4, TDD, SQL.
 
-* Michelangelo van Dam (DragonBe, [github](https://github.com/dragonbe)) - Started in 2001 with PHP after 4 years development in Java and Perl and have been at it since. I develop and design mostly enterprise applications with Zend Framework, and have a passion for quality assurance and unit testing. 
-I'm accepting all developers looking to improve their testing skills and want to improve the quality of their codebase.
+* Michelangelo van Dam (DragonBe, [github](https://github.com/dragonbe)) - Started in 2001 with PHP after 4 years development in Java and Perl and have been at it since. I develop and design mostly enterprise applications with Zend Framework, and have a passion for quality assurance and unit testing. I'm accepting all developers looking to improve their testing skills and want to improve the quality of their codebase.
 
 * Matthew Iversen (Ivoz, [github](https://github.com/Ivoz), [StackOverflow](http://stackoverflow.com/users/925231/ivo)) - Half way through Engineering Degree. I love PHP because I love the web and something about its pragmatism, but I've also done enough Java, Python and C to give me a thorough knowledge of OO programming, and enough functional languages (Lisp, Haskell) to know they can help over an OO approach. Currently well versed in CakePHP. Willing to help people with their personal projects, learn Cake, or have a chat about how to go about things! Say hi to me on freenode IRC, I'm usually `Ivoz` there on #archlinux, #cakephp, or #phpmentoring!
 
@@ -167,25 +146,6 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
-
-
-* **Lemar Gray** (lemargray, [github](https://github.com/lemargray)) - I want to become a competent and confident web developer. I want a mentor that can take me from being just able to write code to getting my first paying programming job. I have been doing this for years now(about 3 years). My skill set include but is not limited to the following: 
-
-     * PHP/MySQL/Laravel/Wordpress
-     * HTML/CSS/LESS/BOOTSTRAP
-     * JavaScript/JQuery/Ajax
-     * Java/Android
-     * C/C++
-     * SQL
-     * ASP.NET MVC
-     * Data Structures
-     * OOP/OOA&D
-
-As you can see from the list above that I have basic knowledge of a lot of different aspects of development, but lack the experience needed. I am frustrated at the moment because I hate the job that I  have currently. I want to do programming and that's all I think about when I am at work. I even try writing code on my work computer getting me in serious trouble. Anyways, I felt that I just had to say that to let you all know how passionate I am about programming. I would love to do freelance work or even work for someone(virtually or locally is does not matter). If there is anyone out there that is serious about helping someone to become successful in this field then consider me has a mentee. Skype: bishopgray  email:programmerlemar
-
-***
-
-
 * Ted Coyle (tcoyle20, [github](https://github.com/tcoyle20)) - I'm an experienced front-end developer and have been using PHP for several years to build CRUD applications. I also have experience customizing themes and CMS's like WordPress. I'm looking to get to the next level. For example, I would to be able to read, understand and utilize API's more easily.
 
 * P. D. Devins (pddevins, [github](https://github.com/pddevins), [twitter](http://www.twitter.com/pddevins)) - I have been working with tech since the mid '80s and found a niche in hardware for the longest time, but 2 years ago, made the migration over to the software side of things. I really love PHP, and although other languages have sparked my interest, I find PHP to be oddly comfortable and easy to write. I am, as I've always been, very interested in mastering whatever it is that I am engaged, and although I have read a ton of books and followed screencasts, it seems that 'doing' is the best learning experience. I found PHPMentoring and thought it might be a great resource to pair with someone that could steer me in the right directions with system architecture, db modeling, PHP application design, etc. I mostly work alone, and am interested in learning from a more experienced developer. Living in Central Florida.
@@ -198,7 +158,7 @@ As you can see from the list above that I have basic knowledge of a lot of diffe
 
 * Youssef Eid (YoussefEid, [github](https://github.com/YoussefEid)) - I hope to find a mentor to guide me through developing a website and insight me about the challenges of being a developer. I'm a 15 year old programmer that started in Java and now I'm developing my own website. I'd love it if a mentor could guide me through developing the website. I live in Brampton, Ontario, Canada so if a mentor is close by I'd love to meet up. My email is y.eid@outlook.com
 
-* Aashou Malik (ashoumalik, [github](https://github.com/ashoumalik)) -I have little experience with working in Core php and CI. I want to be good developer. i want to learn more. I want a mentor to guide me in the right direction
+* Aashou Malik (ashoumalik, [github](https://github.com/ashoumalik)) - I have little experience with working in Core php and CI. I want to be good developer. i want to learn more. I want a mentor to guide me in the right direction
 * **Sam Kvale** (skvale, [github](https://github.com/skvale))  - Apprentice.  Currently a university student looking to learn best practices and expand knowledge.  I have created my own website which tracked personal financial transactions using MySql, but I would like to do more with transitioning between Excel, graphing, and organization.  I am focused and put a lot of time into it.  
 
 * Danilo Kolomijez daniloEk, [github](https://github.com/daniloEk) - Apprentice looking to understand the entirety of OOP and modern software techniques.  I have been programming in JS since 2002 and PHP since 2005.  Thank you.
@@ -212,7 +172,6 @@ As you can see from the list above that I have basic knowledge of a lot of diffe
 * **Denis Marusevich** ( lindar90@mail.ru, [github] (https://github.com/Lindar90)) - I'm a web developer with 2 year experience. I was working nearly 1,5 year with Magento. The last half of year I'm developing B2B system on ZendFramework, MySQL, Memcached, 1C. Now I'm trying to learn Yii, read about Patterns and Application architecture. My goal is to test my knowledge in freelance. But it's hard to me, because I didn't start real big projects from scratch alone. looking for a person, who can help me to start with this. Or may be to work with me like a teacher/mentor/partner.
 
 * **Alexey Zabelin** (Alehanz, [github](https://github.com/Alehanz) alehandrozin@gmail.com ) - I've been trying to learn PHP on my own for the past couple of months. To be honest, it wasn't too serious and I am very sorry about it. I learned next to nothing and feel like I don't know anything every time I open the editor to write some script. However, I'd like to change that and I feel that by getting some guidance and advice I might actually get somewhere, since it seems that when I am alone it just doesn't work too well. I am willing to commit to learning this time and I would appreciate any help a lot. Thank you.
-
 
 * **Jeff Riedl** ([github](https://github.com/AgilityJeff)) - Hortonville, WI.  I have been meddling in php/MySQL for about 8 years ... all self-taught and very part-time.  My most recent area of inquiry has been PDO, which I am now refactoring in to all my code in anticipation of MySQL dooms-day.  I have designed, host, and maintain numerous Wordpress-driven websites and have a couple of "pet projects" (pun intended) http://AgilityEvents.net, and an online entry service (accepts detailed reservations for Dog Agility events) http://Click-2-Run.com.  In the time I have been learning, I believe I have become quite adept at data normalization and writing extremely efficient procedural code, but have not been able to successfully implement OO design in to my projects.  OOP and proper implementation of REST API's are the two areas where I would like to become MUCH more proficient.  My schedule is extremely flexible - English is the only language in which I am proficient.  I'm an "old dog" ready and willing to learn a LOT of new tricks!
 
@@ -759,21 +718,7 @@ Any developer that wants to learn more about performance, best practices in codi
 
 * **Joe Ferguson**  (Svpernova09, [github](https://github.com/svpernova09), [email] (mailto:joe@hackmemphis.com)) A long time PHP developer looking to go beyond small applications. Spent seven years building a custom order management system around a PHP shopping cart (opencart) for previous employer. Currently working for a small webdev agency as a PHP developer working on custom applications and a SaaS CMS system. Looking to expand knowledge into testing, TDD, continuous integration, DevOps, & general server administration.
 
-* Lazăr Florentin (starlays, [github](https://github.com/starlays)) - I have
-started programming about four years ago. In present I'm fallowing the Romanian
-mentoring course for web developing started by Flavius Aspra (see mentor list).
-In the course I have learned procedural PHP programming, basic database usage
-(MySQL), security and a lot of programming concepts that helped me to be
-somehow independent learner. My next goal is to learn  OOP concepts and best
-practice, PHPUnit testing, software design techniques and software design
-patterns from experienced developers. For now I have learned the basics for OOP
-by reading the book PHP Objects, Patterns, and Practice (third edition) by Matt
-Zandstra.  Currently I'm using archlinux GNU/Linux as my daily basis developing
-platform, my favorite editor is vim because of his power and as a versioning
-system I like git. I'm ambitious, I pay a lot of attention to details and in
-generall I like to achieve my goals an respect the agreements that I'm
-involved in. I consider that the best way of learning is practicing and get
-guidance from experienced developers because as a beginner you lack experience.
+* Lazăr Florentin (starlays, [github](https://github.com/starlays)) - I have started programming about four years ago. In present I'm fallowing the Romanian mentoring course for web developing started by Flavius Aspra (see mentor list). In the course I have learned procedural PHP programming, basic database usage (MySQL), security and a lot of programming concepts that helped me to be somehow independent learner. My next goal is to learn  OOP concepts and best practice, PHPUnit testing, software design techniques and software design patterns from experienced developers. For now I have learned the basics for OOP by reading the book PHP Objects, Patterns, and Practice (third edition) by Matt Zandstra.  Currently I'm using archlinux GNU/Linux as my daily basis developing platform, my favorite editor is vim because of his power and as a versioning system I like git. I'm ambitious, I pay a lot of attention to details and in generall I like to achieve my goals an respect the agreements that I'm involved in. I consider that the best way of learning is practicing and get guidance from experienced developers because as a beginner you lack experience.
 
 * Christopher Pitt (followchrisp, [twitter](https://twitter.com/followchrisp), [github](https://github.com/formativ)) - I have been programming in PHP for many years, but there's always more to learn. In addition to any advanced topics I can pick up; I would like to learn how to write technical articles better. I've written this: http://www.amazon.com/Pro-PHP-MVC-Chris-Pitt/dp/1430241640. The code is fine (considering how old the book is) but the writing style is horrible. Recently I've been writing these: https://medium.com/laravel-4. They seem to be better received but I do not yet feel confident in my ability to write well.
 
@@ -794,7 +739,7 @@ guidance from experienced developers because as a beginner you lack experience.
 * **Lucian Crisan** (crisanlucid, [github](https://github.com/crisanlucid), [email](mailto:crisan.lucid@yahoo.com)) - I am a 27 year old self taught developer from Cluj Napoca, Romania. I have been writing code for the past 5 years and used often procedural programming. I'm  generalist on PHP and I worked with PHP 4.0, 5.0, 5.3, CodeIgniter, Drupal 6,7 , Magento, Joomla, Wordpress, Symfony  1,2  and PyroCms.
 I'm passionate by the web and software development and I want to improve my skills in  OOP, Architecture, Scalable Application architectures and best practices, TDD, BDD and optimize MYSQL database.  
 
-* Draguta Dan ** (dany89, [github](https://github.com/dany89),[daniweb memeber dany12](http://www.daniweb.com/members/813189/dany12) [email](mailto:dragutadan@gmail.com))-I am a 24 year old developer interested in learning Symphony 2, some knowledge of Laravel 4,GOOGLE API integrations and others(no-experience with this),PHP testing,Jquery testing(no -experience).Wordpress some basics of wordpress theming would like to learn how to make plugins and theme ,JQuery(some knowledge of basics in jquery and creating variables),Canvas,Angular.js,Python(some basic knowledge finished the course on codeacademy),Flask,Python GUI,Unix Linux UBuntu(I have  currently a ubuntu raraing tail for 4 moths now-basic understanding of the console).
+* Draguta Dan ** (dany89, [github](https://github.com/dany89),[daniweb memeber dany12](http://www.daniweb.com/members/813189/dany12) [email](mailto:dragutadan@gmail.com))- I am a 24 year old developer interested in learning Symphony 2, some knowledge of Laravel 4,GOOGLE API integrations and others(no-experience with this),PHP testing,Jquery testing(no -experience).Wordpress some basics of wordpress theming would like to learn how to make plugins and theme ,JQuery(some knowledge of basics in jquery and creating variables),Canvas,Angular.js,Python(some basic knowledge finished the course on codeacademy),Flask,Python GUI,Unix Linux UBuntu(I have  currently a ubuntu raraing tail for 4 moths now-basic understanding of the console).
 Everything related to the web world and python.
 My projects [link](http://www.8creativestudio.com/#slide3)[link2](http://www.florariebuzias.ro/)-wordpress theme made form scratch- not responsive. [link3 ](http://www.8creativestudio.com/blogy)-responsive wp theme made on top of underscore framework.
 I like to create secure and user friendly applications or websites.
@@ -852,16 +797,11 @@ Thank you
 * **Calvin C.** (calvincanas, [github](https://github.com/calvincanas)),(calvin_canas,[twitter](https://twitter.com/calvin_canas)) - I am self-taught in web development. I have basic knowledges in PHP and front-end development(html,css,js). I am familiar to jquery and wordpress. I am looking for a mentor in Laravel,Wordpress,PHP,JS/Jquery.
 
 * **Purencool.**  (Purencool,[github](https://github.com/purencool)) -
-Anything to with the handle purencool on internet is me. I believe my knowledge in 
-OOP PHP and JavaScript, Jquery, CSS, less, scss, bash, html5, mysql is intermediate but 
-I am not sure. I a competent in Apache2, Nginx, Drupal, Git, Redmine, Jenkins, Linux (Ubuntu mainly), 
-Drupal CMS and currently working on a symfony2 project in my spare time. The reason I am looking for a mentor is I am not sure where my skill level is and talking to a professional that would evaluate my weaknesses is really what I need.
+Anything to with the handle purencool on internet is me. I believe my knowledge in OOP PHP and JavaScript, Jquery, CSS, less, scss, bash, html5, mysql is intermediate but I am not sure. I a competent in Apache2, Nginx, Drupal, Git, Redmine, Jenkins, Linux (Ubuntu mainly), Drupal CMS and currently working on a symfony2 project in my spare time. The reason I am looking for a mentor is I am not sure where my skill level is and talking to a professional that would evaluate my weaknesses is really what I need.
 
-* **Ronny E.**  (Caracas,[github](https://github.com/rexound)) -
-I'm beginner level developer, I want to learn PHP from beginning, and then try to learn some framework like Symfony, Zend, Laravel, Cake, CodeIgniter, Yii, anything, I had a basic level skills on terms of Web Development I know HTML and some HTML5 new features, CSS, JavaScript, but I Want to learn Back-End programming, thanks. 
+* **Ronny E.**  (Caracas,[github](https://github.com/rexound)) - I'm beginner level developer, I want to learn PHP from beginning, and then try to learn some framework like Symfony, Zend, Laravel, Cake, CodeIgniter, Yii, anything, I had a basic level skills on terms of Web Development I know HTML and some HTML5 new features, CSS, JavaScript, but I Want to learn Back-End programming, thanks. 
 
-* **Chris P.** (ChrisFapper, [github](https://github.com/ChrisFapper, [email](chrisfapper@outlook.com)) -
-I have been in and out of PHP for a year or two now, but have never been able to pick up more advanced topics on my own. I understand the very basics of OOP, but still need to be caught up on a lot of the new technologies for the language since I haven't gone that far into it yet. I'm open to learn anything and everything. I also have experience in HTML5, CSS, and the other general languages related to that.
+* **Chris P.** (ChrisFapper, [github](https://github.com/ChrisFapper, [email](chrisfapper@outlook.com)) - I have been in and out of PHP for a year or two now, but have never been able to pick up more advanced topics on my own. I understand the very basics of OOP, but still need to be caught up on a lot of the new technologies for the language since I haven't gone that far into it yet. I'm open to learn anything and everything. I also have experience in HTML5, CSS, and the other general languages related to that.
 
 * **Endijs Lisovskis** ([Endijs](http://endijs.com), [github](https://github.com/endijs), [twitter](http://twitter.com/endijs)) - I'm in PHP development for 9 years and thus some consider me to be a senior programmer. Even though I feel comfortable about things like Design Patterns, testing and other modern aspects of PHP programming, I know that there is still room for growth. There are several goals for me in the near future (listed without order of priority): gain more experience in web scaling; start to contribute to Open Source; make myself familiar with other languages beside PHP (and things like algorithms - i feel that this is one of my week spots); become more familiar with different Git workflows; slowly move towards public speaking. If you think that this is something you would like to help me with, feel free to contact. 
 
@@ -893,7 +833,6 @@ Currently unemployed and focused on learning PHP and JavaScript. Thank you in ad
 * **Jeremy Ward** (jmichaelward on [github](https://github.com/jmichaelward) and [codepen](http://codepen.io/jmichaelward), @iamjmw on [twitter](http://twitter.com/iamjmw)) - I began my web professional development career in January 2013 as an intern, and began working full-time following completion of my AAS degree in May 2013. Day-to-day, my work is primarily focused on building sites using WordPress, and I'm interested in expanding my knowledge of PHP beyond the boundaries of this CMS. Between my formal education and my professional work, I have a rudimentary understanding of object-oriented programming and the PHP functions library (e.g., how objects get instantiated and used, how to process strings and arrays) but would like to work alongside a mentor to help bridge the gaps of knowledge I have in other areas (e.g., planning an application, project setup, splitting workload among team members, version control among teams, working with third-party software, and much more). I'm a motivated learner with a couple of projects in mind, and I find I grab onto concepts more easily when I have someone else to help talk through questions I have and provide guidance on where to look next. If you're interested in becoming my mentor, please send me a message on Twitter.
 * Brian Rogers (captbrogers, [github](https://github.com/captbrogers) - Trying to move away from following tutorials to accomplish goals to training myself to think about each problem and solve it with what I know. I'm studying for the ZCE and trying to beef up my Laravel and Phalcon skills.
 
-
 * **Chris Daugaard** (daugaard47, [github](https://github.com/daugaard47), [email](mailto:daugaard47@gmail.com)) - I'm currently trying to learn PHP PDO/OOP and would like to find someone that could mentor me in the best practices. I've basically learned from books, video tutorials and PHP manuals, but I'm really struggling converting over to PDO. I've been doing webdesign for a few years now and just want to expand my knowledge in PHP. Basically I would like to be paired with someone I could turn to for help if I'm in need of some. So if someone would be willing to help me out I'd appreciate it. Thanks, -Chris
 
 * **David Dubois** (zarkos, zark01 (https://github.com/zark01)) - <Hello, i m willing to find a mentor because i need to learn php programming in order to create websites that rocks. I m learning the basics 
@@ -901,10 +840,12 @@ from siteduzero and openclassrooms websites. But having someone to guide me woul
 
 * Ferrel Navia (FerrelN, [github](https://github.com/FerrelN)) - <Hi, for many years i've been working in companies where basically in none of those companies had the opportunity to developed my skill in programming, and now i saw my self into the reality where i need to learn a new language. In my last job i've been involved in a small project with Php and i started reading because i want to learn it, but sometimes i get lost and is hard to learn without some guidance to do so. I would appreciate anyone to be interested in contribute to my development and learn best practices. Ferrel
 
-*** Boyong N. Lambert (bnlambert, [github](https://github.com/bnlambert))-<Hello I am young man with so much passion for php as a programming language. Do not only intend to use the language in developing standard web, mobile and desktop apps, I also wish to contribute to the language some day. I current have as objective to learn the standards of php in developing enterprise apps. I have more than 3 years programming experience with php and I am also php5.3 zend certified. I am currently preparing for zf2 certification and also do a lot of research of system design and optimization with php. I need some one who will guide me in developing enterprise(standards and best practices) apps and not just writing code. Lambert.
+* Boyong N. Lambert (bnlambert, [github](https://github.com/bnlambert))-<Hello I am young man with so much passion for php as a programming language. Do not only intend to use the language in developing standard web, mobile and desktop apps, I also wish to contribute to the language some day. I current have as objective to learn the standards of php in developing enterprise apps. I have more than 3 years programming experience with php and I am also php5.3 zend certified. I am currently preparing for zf2 certification and also do a lot of research of system design and optimization with php. I need some one who will guide me in developing enterprise(standards and best practices) apps and not just writing code. Lambert.
 
 * Thomas Harry (thomas_d, [github](https://github.com/thomasdickharry)) - Hey, my name is Thomas, I'm 24 years old, I've recently jumped into the "IT Professional" world, recently certified in Active Directory and have been studying/practising numerous other areas. Ultimately, I aim to become proficient in SQL, so getting a strong grounding in HTML/CSS/PHP seems like a must for me, so here I am! I've been dedicating a fair amount of time to Microsoft certification studies, and I expect to be working the 9-5 soon too, but I intend to keep spending several hours a day honing my web development skills. I've been learning through anything I can find online, video training courses. Honestly though, I'm very much a novice, just learning about form submission and interacting with the $_POST global this evening. I can see that the benefits of having a mentor would be huge, as there are always those little questions about those little details. Will keep it short and sweet anyway, so there we go, cheers!
+
 * Deffrin Joseph (deffrin,[github])-Hi, I am Deffrin Joseph .I am 22 years old.I started my learning about PHP and CSS before 1 year.Currently I am doing some freelance works.I need a mentor who can lead me to a bright future.I like to learn best practices.I hope that some one will help me. 
+
 * **Jaswinder Rattanpal** (jrattanpal, [github](https://github.com/jrattanpal)) - My name is Jaswinder. I am 32years old. I have been working on PHP for a while but I still need to learn quite a bit. I am looking for a mentor to teach me advanced PHP, security, TDD. My goal is to become Software Architect/Consultant. So skills on software principles will also be great. I look forward to being mentored.
 
 * **Darius Varnelis** (wisecrow, [github](https://github.com/wisecrow)) - Hi, I am 32 years old self taught IT administrator.  Working with web and post server, administrating several Wordpress, CMS Made simple websites and PHP based educational systems.  Currently developing my dev blog with Yii. Programming with PHP takes about 25% my job, but this part I like most. I need a mentor to guide me in PHP and Yii professionally. I wish to become full time PHP programmer or freelancer. 
@@ -920,6 +861,41 @@ from siteduzero and openclassrooms websites. But having someone to guide me woul
 * Artem Demo (artemdemo, [github](https://github.com/artemdemo)) - I’m working in IT industry for last 5 years. I haven’t started as programmer, but as marketing guy. In my first year in this field I was so fascinating of what you can do with code and your ability to create new interesting things, that people will use, so I decided to learn to code. At that moment I already knew HTML, CSS and basics of JS, therefore I put all my effort to learn PHP. After two months of intensive learning I knew enough to find a job as wordpress developer (to be honest before it I have basic experience in Delphi, C and VB, therefore i haven’t started from nothing). But it’s not enough for me, I want to learn more complex stuff - my next goals are to practice OOD (MVC in particular) and to learn frameworks, like Zend or Yii. Therefor I’m looking for mentor, who can show me the right path along of IT world :)
 
 * Gareth Evans (garoevans, [github](https://github.com/garoevans), [twitter](https://twitter.com/garoevans)) - Developer working mainly in PHP for the past 8ish years. Looking to expand some high level theory and understanding of architecture, patterns and other languages. Touched Python and C++ briefly, both I'd like to find time to use a bit more. Tend to work on API/HTTP service style systems more than directly with browser based http, though I hope to learn things that are less specific than this (if that makes sense). GMT
+
+* Carlos Morales (CarlosMorales125, [github](https://github.com/carlosmorales125)) - I’ve been working with PHP for less than a year. I've used it with HTML, CSS, JavaScript, and MySQL. I’ve learned most of my skill-set from the courses at [treehouse](http://www.teamtreehouse.com/carlosmorales125) and would like to grow my skills with projects. My current goal is a job in web development and to continue learning new technologies. I'm looking for a mentor that could give me projects and lead me in the right direction.
+
+* **Talvinder Singh (talvinder [github](https://github.com/talvinder)) - I started PHP out of a need to manage my web product when my developer ran away and I am hooked on to it completely. I want to learn about building robust PHP based scalable applications, testing and deployments. I am on IST.
+
+* Nick Tucci (tuccinator [github](https://github.com/tuccinator)) - I have been coding in PHP for about a year now, and I'm just looking for someone to tell me about the best design patterns, when to apply them, etc. What are some projects I could work on independently to help me improve as an all around developer.
+
+* Sameer (sameer1001 [github] (https://github.com/sameer1001)) - I have been working with PHP since last 1.5 years, I have experience with working in Drupal for building quick websites as well as I have worked on building backend API using PHP. But I believe, I still have to learn a lot especially when it comes to using design patterns and writing libraries which are reusable. From past sometimes I have been trying to contribute to open source projects, but not getting the correct platform. I will be grateful to someone who can guide me with what can I learn next in PHP and help me get started with open source projects.
+
+* Chad Buie ([ChadBuie] (http://www.chadbuie.com), [github](https://github.com/chadzilla2080)) - 
+Currently an apprentice, lost in the mix currently. I've spent tons of money on books, online videos, other resources online, but things are not quite clicking. I want to learn how to approach, plan, and build web applications (simple and large) using object oriented programming and eventually understanding how frameworks to become a seasoned developer. However, I just need to ask questions with someone with patience. I am a visual learner and excel better when I can ask very obsessive questions that are coupled with detail. Anyone that is passionate about development, I welcome you!
+
+* Alex (Crossfire-nl,[github](https://github.com/molchanov1983)) - "Hello. I think i am not a beginner and i am not a professional PHP, javascript developer. i am freelancer on odesk.com and elance.com and i want to find a person who wants and can give me a little his skils and make me more clever in web development. My email is molchanov1983@bigmir.net. Thanks"
+
+* Patrick (Crossfire-nl,[github](https://github.com/Crossfire-nl)) - "Hi there, first of all I would like to compliment everyone on this initiative! A little bit about myself, I've been working in the IT field for 9 years now as a Business Analyst / Project Manager. I find myself craving more and more to actually code instead of only writing project plans etc. I have been working with HTML, CSS, PHP, MYSQL etc. always on a need to know basis. I would like to be mentored and given "projects" that I can develop and send in for review, where help is provided for questions etc. I'd like to start with PHP OO.
+
+* Ahmed (pleasureinblues, [github](https://github.com/pleasureinblues)) - I am a beginner of class based PHP, looking for a mentor to guide me to becoming an intermediate/professional PHP web developer. I have got basic knowledge of PHP common programming processes. Now I intended to work on PHP object based querying and Lavavel / Symfoni etc. afterwards. I will be pleased to find someone who may guide me towards a concrete yet precise path of professional development.
+
+* Amit (virgoamit26 [github] (https://github.com/virgoamit26))- I am beginner in PHP having knowledge of PHP , HTML, CSS, looking for mentor for practical approach to web development projects. I will be thankful to someone who may guide me in professional development.
+
+* Jean Pierre (yvens47, [github](https://github.com/yvens47))- I Know the basics of programming. right now I am looking for a mentor to help me sharpen my skill in php..
+
+* **Lemar Gray** (lemargray, [github](https://github.com/lemargray)) - I want to become a competent and confident web developer. I want a mentor that can take me from being just able to write code to getting my first paying programming job. I have been doing this for years now(about 3 years). My skill set include but is not limited to the following: 
+
+     * PHP/MySQL/Laravel/Wordpress
+     * HTML/CSS/LESS/BOOTSTRAP
+     * JavaScript/JQuery/Ajax
+     * Java/Android
+     * C/C++
+     * SQL
+     * ASP.NET MVC
+     * Data Structures
+     * OOP/OOA&D
+
+As you can see from the list above that I have basic knowledge of a lot of different aspects of development, but lack the experience needed. I am frustrated at the moment because I hate the job that I  have currently. I want to do programming and that's all I think about when I am at work. I even try writing code on my work computer getting me in serious trouble. Anyways, I felt that I just had to say that to let you all know how passionate I am about programming. I would love to do freelance work or even work for someone(virtually or locally is does not matter). If there is anyone out there that is serious about helping someone to become successful in this field then consider me has a mentee. Skype: bishopgray  email:programmerlemar
 
 ***
 
