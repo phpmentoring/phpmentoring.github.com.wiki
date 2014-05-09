@@ -167,6 +167,25 @@ I'm accepting all developers looking to improve their testing skills and want to
 
 ## Apprentices Currently Accepting Mentors
 
+
+
+* **Lemar Gray** (lemargray, [github](https://github.com/lemargray)) - I want to become a competent and confident web developer. I want a mentor that can take me from being just able to write code to getting my first paying programming job. I have been doing this for years now(about 3 years). My skill set include but is not limited to the following: 
+
+     * PHP/MySQL/Laravel/Wordpress
+     * HTML/CSS/LESS/BOOTSTRAP
+     * JavaScript/JQuery/Ajax
+     * Java/Android
+     * C/C++
+     * SQL
+     * ASP.NET MVC
+     * Data Structures
+     * OOP/OOA&D
+
+As you can see I from the list above that I have basic knowledge of a lot of different aspects of development, but lack the experience needed. I am frustrated at the moment because I hate the job that I currently have. I want to do programming am that all I think about when I am at work. I even try writing code on my work computer getting me in serious trouble. Anyways, I felt that I just had to say that to let you all know how passionate I am about programming. I would love to do freelance work or even work for someone(virtually or locally is does not matter). If there is anyone out there that is serious about help someone to become successful in this field then consider me has a mentee. Skype: bishopgray  email:programmerlemar
+
+***
+
+
 * Ted Coyle (tcoyle20, [github](https://github.com/tcoyle20)) - I'm an experienced front-end developer and have been using PHP for several years to build CRUD applications. I also have experience customizing themes and CMS's like WordPress. I'm looking to get to the next level. For example, I would to be able to read, understand and utilize API's more easily.
 
 * P. D. Devins (pddevins, [github](https://github.com/pddevins), [twitter](http://www.twitter.com/pddevins)) - I have been working with tech since the mid '80s and found a niche in hardware for the longest time, but 2 years ago, made the migration over to the software side of things. I really love PHP, and although other languages have sparked my interest, I find PHP to be oddly comfortable and easy to write. I am, as I've always been, very interested in mastering whatever it is that I am engaged, and although I have read a ton of books and followed screencasts, it seems that 'doing' is the best learning experience. I found PHPMentoring and thought it might be a great resource to pair with someone that could steer me in the right directions with system architecture, db modeling, PHP application design, etc. I mostly work alone, and am interested in learning from a more experienced developer. Living in Central Florida.
@@ -904,21 +923,6 @@ from siteduzero and openclassrooms websites. But having someone to guide me woul
 
 ***
 
-* Lemar Gray (lemargray, [github](https://github.com/lemargray)) - I want to become a competent and confident web developer. I want a mentor that can take me from being just able to write code to getting my first paying programming job. I have been doing this for years now(about 3 years). My skill set include but is not limited to the following: 
-
-**     * PHP/MySQL/Laravel/Wordpress**
-     *** HTML/CSS/LESS/BOOTSTRAP**
-     *** JavaScript/JQuery/Ajax**
-     *** Java/Android**
-     *** C/C++**
-     *** SQL**
-     *** ASP.NET MVC**
-     *** Data Structures**
-     *** OOP/OOA&D**
-
-As you can see I from the list above that I have basic knowledge of a lot of different aspects of development, but lack the experience needed. I am frustrated at the moment because I hate the job that I currently have. I want to do programming am that all I think about when I am at work. I even try writing code on my work computer getting me in serious trouble. Anyways, I felt that I just had to say that to let you all know how passionate I am about programming. I would love to do freelance work or even work for someone(virtually or locally is does not matter). If there is anyone out there that is serious about help someone to become successful in this field then consider me has a mentee. 
-
-***
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
