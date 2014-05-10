@@ -950,4 +950,4 @@ As you can see from the list above that I have basic knowledge of a lot of diffe
 * elazar (mentor) / karptonite (apprentice) - best practices, Architecture, vim, career
 * davedevelopment (mentor) / karptonite (apprentice) - Testing, architecture, vim, other topics of mutual interest
 * martynthewolf (mentor) / wanmore (apprentice) - Testing, architecture, security, other topics of interest
-* margaret staples (mentor) / serafino corriero - Seraph63 - (apprentice) - All about PHP
+* deadlugosi (mentor) / serafino corriero - Seraph63 - (apprentice) - All about PHP
