@@ -897,6 +897,8 @@ Currently an apprentice, lost in the mix currently. I've spent tons of money on 
 
 As you can see from the list above that I have basic knowledge of a lot of different aspects of development, but lack the experience needed. I am frustrated at the moment because I hate the job that I  have currently. I want to do programming and that's all I think about when I am at work. I even try writing code on my work computer getting me in serious trouble. Anyways, I felt that I just had to say that to let you all know how passionate I am about programming. I would love to do freelance work or even work for someone(virtually or locally is does not matter). If there is anyone out there that is serious about helping someone to become successful in this field then consider me has a mentee. Skype: bishopgray  email:programmerlemar
 
+* Logan Henson (loganhenson, [github](https://github.com/loganhenson) - I am a php developer, working professionally for the past 8 months (I know, not long), and am feeling overwhelmed with all of the different technologies available, as well as the long list of best practices for web development. I would love it if someone could just give me some tips/mentoring on how to truly understand improving myself as a developer. I am interested in specifically: Laravel/Continuous deployment and integration/Angularjs/Docker/Vagrant/much more! Hope to hear from you! email: logan@loganhenson.com
+
 ***
 
 
