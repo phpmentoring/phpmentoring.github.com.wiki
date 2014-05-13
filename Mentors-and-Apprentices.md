@@ -900,7 +900,11 @@ As you can see from the list above that I have basic knowledge of a lot of diffe
 
 * Logan Henson (loganhenson, [github](https://github.com/loganhenson) - I am a php developer, working professionally for the past 8 months (I know, not long), and am feeling overwhelmed with all of the different technologies available, as well as the long list of best practices for web development. I would love it if someone could just give me some tips/mentoring on how to truly understand improving myself as a developer. I am interested in specifically: Laravel/Continuous deployment and integration/Angularjs/Docker/Vagrant/much more! Hope to hear from you! email: logan@loganhenson.com
 
+* Monika Ullian (mullian, [github]https://github.com/mullian) I'm transitioning to PHP from over a decade as an Oracle web dev. I'm one of only two developers in our shop (I do more programming; the other one does more design, though we both do some of each), and we are using PHP to reimplement, not quite from scratch, our client-facing insurance website that currently lives in Oracle Portal. I'm currently really enjoying learning Laravel and getting back into OOP (did a bunch of ORM work in Java a million years ago), but would love input from someone who knows the ropes and can give us a reasonable sanity-check. My knowledge outside of PL/SQL is broad but shallow, and at this point I don't even know what I don't know, so I'm looking forward to diving deeper. mullian@medicalmutual.com
+
 ***
+
+
 
 
 ## Currently Paired
