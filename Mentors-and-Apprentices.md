@@ -904,6 +904,7 @@ As you can see from the list above that I have basic knowledge of a lot of diffe
 
 * Monika Ullian (mullian, [github] (https://github.com/mullian)) I'm transitioning to PHP from over a decade as an Oracle web dev. I'm one of only two developers in our shop (I do more programming; the other one does more design, though we both do some of each), and we are using PHP to reimplement, not quite from scratch, our client-facing insurance website that currently lives in Oracle Portal. I'm currently really enjoying learning Laravel and getting back into OOP (did a bunch of ORM work in Java a million years ago -- Eloquent made me cry tears of joy), but would love input from someone who knows the ropes and can give us a reasonable sanity-check. My knowledge outside of PL/SQL is broad but shallow, and at this point I don't even know what I don't know, so I'm looking forward to diving deeper. mullian@medicalmutual.com
 
+* Deivid Cardoso (ozodrac, [github](https://github.com/ozodrac) - I'm a web developer recently graduated and had my first contact with php for about 6 months, in that time I learned how to program in php on a basic level, I'm looking for a mentor because i'm not satisfied with it, I want to create something great and really helpful, for this reason would like to learn all about php language and architecture to be possible to perform some improvements and enhance the quality of future work.Thankfully Deivid Cardoso! email: deividgama.net@hotmail.com; Skype: deivid_heggman(deividgama.net@hotmail.com);Twitter:@deividheggman;
 ***
 
 
