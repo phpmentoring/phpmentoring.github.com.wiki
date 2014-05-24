@@ -4,8 +4,10 @@ If your email address is not available via your GitHub profile, please leave it 
 
 Once you have added yourself to the list, take a look through the list to see if anyone might be a good match for you. We'll try to match people up, but your best bet is to help yourself.
 
-Format:  
-```* <Real Name> (<Online Handle>, [github](https://github.com/<pagelink>)) - <Description of your goals in finding a mentor/apprentice>```
+Format: 
+## Apprentice looking for mentor 
+* Paul (Buzzard), [email] paul@obs.co.uk or [twitter] https://twitter.com/paul724
+An apprentice seeking help to find best php framework for a small development in php and MySQL matching coaches to projects.  Essentially an intranet that requires best practice security, login, dashboard depending on project and/or role.  Not a public site so needs to be graphically simple. Also need to find the developer.
 
 ## Mentors Currently Accepting an Apprentice
 
