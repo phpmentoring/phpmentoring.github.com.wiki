@@ -9,6 +9,15 @@ Format:
 * Paul (Buzzard), [email] paul@obs.co.uk or [twitter] https://twitter.com/paul724
 An apprentice seeking help to find best php framework for a small development in php and MySQL matching coaches to projects.  Essentially an intranet that requires best practice security, login, dashboard depending on project and/or role.  Not a public site so needs to be graphically simple. Also need to find the developer.
 
+## Apprentice looking for mentor
+* Maggie , [email] maggie.nyc7@gmail.com
+An apprentice seeking help to create a new web application which will be based on PHP. knowledgable in web development using classic asp. Looking for a mentor who could advice starting from architecting a web app/site up until hosting a web app/site with the right PHP framework.
+This web app/site will be for a community. looking for a mentor who could advice on the right framework and right php plugins to create this web app/site and host. Not a public site, this will be a restricted users site.
+
+
+
+
+
 ## Mentors Currently Accepting an Apprentice
 
 * Clark Tomlinson (th3fallen [github](https://github.com/th3fallen), [bitbucket](https://bitbucket.com/th3fallen), [twitter] (https://twitter.com/th3fallen)) - Charlotte, NC - I am a Full Stack Developer with 10 years experience programming with PHP, JS, and MySQL and varying degrees of expirence with NGINX, apache, linux, JS Frameworks  . I love helping people that want to get into my industry and would be willing to take on an apprentice that is interested in code architecture, best practices, hacking on open source projects and frameworks or just about anything else.
