@@ -64,6 +64,8 @@ This web app/site will be for a community. looking for a mentor who could advice
 
 * U-Zyn Chua (uzyn, [github](https://github.com/uzyn)) - Accepting complete beginner or intermediate PHP developers, especially in CakePHP.
 
+* **Dennis Kupec** (denniskupec, [github](https://github.com/denniskupec)) - Looking to help out beginner and intermediate developers. I try to keep my code up to some standards.
+
 * Chris Cornutt (enygma, [github](https://github.com/enygma)) - Accepting developers on all levels, beginner to experienced, on topics about PHP or PHP+Javascript combos and web application security. Also available for mentoring on development related topics (testing, deployment, architecture, etc).
 
 * Daniel Cousineau (dcousineau, [github](https://github.com/dcousineau)) - Accepting developers of beginning to intermediate level in PHP, JavaScript for PHP developers (jQuery, Underscore, Backbone, etc), speaking (from User Groups to Large Conferences), etc.
