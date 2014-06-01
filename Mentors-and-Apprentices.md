@@ -14,6 +14,9 @@ An apprentice seeking help to create a new web application which will be based o
 Looking for a mentor who could advice starting from architecting a web app/site up until hosting a web app/site with the right PHP framework.
 This web app/site will be for a community. looking for a mentor who could advice on the right framework and right php plugins to create this web app/site and host. Not a public site, this will be a restricted users site.
 
+* Karna Jani, [email] karna.jani@gmail.com
+I'm looking to expand my knowledge. I've been a PHP dev for 2-3 years and try to stay up on the PHP world in general. Unfortunately, I have just never professionally encountered testing and continuous integration, and now I feel like I've developed these mental blocks where I can't teach the ideas to myself via books. I'd love for someone to help me out.
+
 
 
 
