@@ -14,12 +14,6 @@ An apprentice seeking help to create a new web application which will be based o
 Looking for a mentor who could advice starting from architecting a web app/site up until hosting a web app/site with the right PHP framework.
 This web app/site will be for a community. looking for a mentor who could advice on the right framework and right php plugins to create this web app/site and host. Not a public site, this will be a restricted users site.
 
-* Karna Jani, [email] karna.jani@gmail.com
-I'm looking to expand my knowledge. I've been a PHP dev for 2-3 years and try to stay up on the PHP world in general. Unfortunately, I have just never professionally encountered testing and continuous integration, and now I feel like I've developed these mental blocks where I can't teach the ideas to myself via books. I'd love for someone to help me out.
-
-
-
-
 
 ## Mentors Currently Accepting an Apprentice
 
@@ -927,6 +921,9 @@ As you can see from the list above that I have basic knowledge of a lot of diffe
 
 * Markus Wallisch (mwallisch, [github](https://github.com/mwallisch)) - To put it simple: my ultimate goal is to become an expert in web development. I do have several years of experience in coding, so I do not consider myself a beginner. I am currently a one-man show and can work on almost every part of a web application. But especially with web development as it is such a broad topic and there are so many aspects to consider I feel like I spend too much time and effort on some implementation detail without seeing or learning the bigger picture. Although I am still learning new things every day I feel like my progress to become a more complete developer is somewhat stuck. Probably my biggest weakness is code structure/organization. I am currently working on multiple Drupal (d7) sites and other web applications involving data visualizations (mainly with d3.js) and map applications (mapbox/leaflet.js). 
 Twitter:@m_wallisch;
+
+* Karna Jani (karnajani, [github](https://github.com/karnajani) 
+I'm looking to expand my knowledge. I've been a PHP dev for 2-3 years and try to stay up on the PHP world in general. Unfortunately, I have just never professionally encountered testing and continuous integration, and now I feel like I've developed these mental blocks where I can't teach the ideas to myself via books. I'd love for someone to help me out. [email] karna.jani@gmail.com
 ***
 
 
