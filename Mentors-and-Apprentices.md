@@ -17,6 +17,8 @@ This web app/site will be for a community. looking for a mentor who could advice
 
 ## Mentors Currently Accepting an Apprentice
 
+* **Tony Quilkey** ([github](https://github.com/trq) or [twitter](https://twitter.com/trq)) - Have been using PHP for around the last 8-9 years, the last 4-5 or so commercially. I hail from Australia and currently work remotely on Symfony based applications. I also help run a large PHP community. I feel like I still have a lot to learn, yet also a lot to share. As an apprentice, I would definately love to learn more about patterns, theory regarding (*) driven development and gain a better understanding of Symfony. As a mentor I could definately help a newcomer get more comfortable with there development environment and help them learn to make use of the ecosystem around PHP.
+
 * Clark Tomlinson (th3fallen [github](https://github.com/th3fallen), [bitbucket](https://bitbucket.com/th3fallen), [twitter] (https://twitter.com/th3fallen)) - Charlotte, NC - I am a Full Stack Developer with 10 years experience programming with PHP, JS, and MySQL and varying degrees of expirence with NGINX, apache, linux, JS Frameworks  . I love helping people that want to get into my industry and would be willing to take on an apprentice that is interested in code architecture, best practices, hacking on open source projects and frameworks or just about anything else.
 
 * ~~Martyn Hardy (martynthewolf [github](https://github.com/martynthewolf)) - I am a software engineer with 5 years industry experience programming with PHP. I'm currently studying for my ZCE PHP5.5 certification and would be willing to take on an apprentice that is interested in code architecture, test driven development, hacking on open source projects and frameworks (ZF1, CodeIgniter). I'm on GMT.~~
@@ -157,6 +159,8 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 * Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) - I've been developing for 14 years, 8 of them in PHP. I would like to mentor someone on TDD, CI, Best Practices, career, continuous improvement.
 
 ## Apprentices Currently Accepting Mentors
+
+* **Tony Quilkey** ([github](https://github.com/trq) or [twitter](https://twitter.com/trq)) - Have been using PHP for around the last 8-9 years, the last 4-5 or so commercially. I hail from Australia and currently work remotely on Symfony based applications. I also help run a large PHP community. I feel like I still have a lot to learn, yet also a lot to share. As an apprentice, I would definately love to learn more about patterns, theory regarding (*) driven development and gain a better understanding of Symfony. As a mentor I could definately help a newcomer get more comfortable with there development environment and help them learn to make use of the ecosystem around PHP.
 
 * **Rajib**, [github](https://github.com/rajibmp) [website](http://www.rajibpaudyal.com)) - I am DevOp who have developed eagerness about just about every tool to make life easier/harder. I do Drupal development, and System Administration. I am familiar with PHP too, but been a while haven't practiced in day to day life. So, I want to learn PHP in-depth and also/or with the Symfony2/Laravel framework. Learning Best practices, Testing, TDD, BDD, etc.
 
