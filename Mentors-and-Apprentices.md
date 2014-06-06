@@ -57,7 +57,7 @@ This web app/site will be for a community. looking for a mentor who could advice
 
 * Justin Carmony (carmony, [github](https://github.com/justincarmony)) - Accepting beginner or intermediate developers on all general aspects of web development with PHP & related tools. Is also open to mentoring more senior developers in Redis and MySQL Profiling & Query Optimization.
 
-* Jeff Carouth (jcarouth, [github](https://github.com/jcarouth)) - Accepting developers of all levels looking for guidance in a career working with PHP, OOP, design patterns, web application architecture, testing, git/github, JavaScript, MySQL or SQL, conference speaking, and related topics.
+* ~~Jeff Carouth (jcarouth, [github](https://github.com/jcarouth)) - Accepting developers of all levels looking for guidance in a career working with PHP, OOP, design patterns, web application architecture, testing, git/github, JavaScript, MySQL or SQL, conference speaking, and related topics.~~
 
 * Ben Chapman (BenChapman, [github](https://github.com/BenChapman)) - Accepting beginner/intermediate developers. Have experience writing web apps and designing web apps for scaling.
 
