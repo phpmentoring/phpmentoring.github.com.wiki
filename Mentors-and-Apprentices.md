@@ -14,6 +14,12 @@ An apprentice seeking help to create a new web application which will be based o
 Looking for a mentor who could advice starting from architecting a web app/site up until hosting a web app/site with the right PHP framework.
 This web app/site will be for a community. looking for a mentor who could advice on the right framework and right php plugins to create this web app/site and host. Not a public site, this will be a restricted users site.
 
+* Adam (Kerenyi), [github]https://github.com/akerenyi [email] adam.kerenyi.public@gmail.com
+Hi! I was interested in the web from an early age on and finally came to the conclusion that I should switch career paths and start working as a web developer.
+I am new to the field, having learned the basics of HTML, CSS, JavaScript, MySQL and PHP from various online resources and with the help of friends. My main point of interest would be PHP and OOP.
+I'm looking for a mentor who can guide me, help me with questions and assign me tasks in order to get some hands-on experience and have strong foundations. Maybe even guide me to a level where I can start actually working as a (Junior) Web Developer.
+Thanks in advance!
+
 
 ## Mentors Currently Accepting an Apprentice
 
