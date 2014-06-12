@@ -6,6 +6,9 @@ Once you have added yourself to the list, take a look through the list to see if
 
 Format: 
 ## Apprentice looking for mentor
+* **Ray Lew** ([email](raymund.lew@gmail.com), [github](github.com/18thletter)) San Francisco, CA
+I'm a recently out of work PHP developer with about 2 years of professional experience. I'm looking to connect with someone to talk about career goals and general PHP stuff, especially in the SF area.
+
 * Paul (Buzzard), [email] paul@obs.co.uk or [twitter] https://twitter.com/paul724
 An apprentice seeking help to find best php framework for a small development in php and MySQL matching coaches to projects.  Essentially an intranet that requires best practice security, login, dashboard depending on project and/or role.  Not a public site so needs to be graphically simple. Also need to find the developer.
 
