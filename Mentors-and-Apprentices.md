@@ -6,7 +6,7 @@ Once you have added yourself to the list, take a look through the list to see if
 
 Format: 
 ## Apprentice looking for mentor
-* **Ray Lew** ([email](raymund.lew@gmail.com), [github](github.com/18thletter)) San Francisco, CA
+* **Ray Lew** ([email](mailto:raymund.lew@gmail.com), [github](https://github.com/18thletter)) San Francisco, CA
 I'm a recently out of work PHP developer with about 2 years of professional experience. I'm looking to connect with someone to talk about career goals and general PHP stuff, especially in the SF area.
 
 * Paul (Buzzard), [email] paul@obs.co.uk or [twitter] https://twitter.com/paul724
