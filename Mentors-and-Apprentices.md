@@ -941,6 +941,9 @@ Twitter:@m_wallisch;
 
 * Karna Jani (karnajani, [github](https://github.com/karnajani) 
 I'm looking to expand my knowledge. I've been a PHP dev for 2-3 years and try to stay up on the PHP world in general. Unfortunately, I have just never professionally encountered testing and continuous integration, and now I feel like I've developed these mental blocks where I can't teach the ideas to myself via books. I'd love for someone to help me out. [email] karna.jani@gmail.com
+
+* **Alex M.** (mast`, [github](https://github.com/Alexstre)) I'm a mathematics student who has programmed a bunch of toy projects in a lot of different languages over the past 10 years. I've recently decided to solidify my knowledge in web development especially when it comes to backend (I don't really like playing around with CSS and JS too much). I've been learning a lot on Laravel 4 but would love to be able to really get my hands dirty with PHP outside a framework (which abstracts a lot of the important concepts I keep hearing about but have very little knowledge of / experience with like Inversion of Control). I would love to find someone who can help me start contributing to open source projects (either libraries or full scale applications) and possibly start building a portfolio of projects/contributions. Twitter: @gnumast
+
 ***
 
 
