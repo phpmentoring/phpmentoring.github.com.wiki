@@ -6,7 +6,7 @@ Once you have added yourself to the list, take a look through the list to see if
 
 Format: 
 ## Apprentice looking for mentor
-* **Alvin Sanchez** ([email](mailto:a.sanchez@atechapart.com), [github](https://github.com/atechapart)) Austin, TX - 
+* **Alvin Sanchez** (aphprentice) ([email](mailto:a.sanchez@atechapart.com), [github](https://github.com/atechapart)) Austin, TX - 
 Hey devs, I'd like to pair up with a mentor who can help me take my PHP, MySQl and database design skills from beginner to the next level with an emphasis on object-oriented programming. My goal is to be more comfortable/effective in building and deploying quality, scalable applications that incorporate best practices, security and testing. I'm experienced in HTML and CSS, beginner in javascript/jquery too. I'd like to discuss with a mentor on how best to proceed to meet my goal as an apprentice and also your goal as a mentor, cheers.
 
 * **Ray Lew** ([email](mailto:raymund.lew@gmail.com), [github](https://github.com/18thletter)) San Francisco, CA
