@@ -26,6 +26,7 @@ I am new to the field, having learned the basics of HTML, CSS, JavaScript, MySQL
 I'm looking for a mentor who can guide me, help me with questions and assign me tasks in order to get some hands-on experience and have strong foundations. Maybe even guide me to a level where I can start actually working as a (Junior) Web Developer.
 Thanks in advance!
 
+* CJ Davis (crevax, [github](https://github.com/Crevax)) - Been playing around with web development for a couple years now, utilizing a few different languages and frameworks. I can work my way through simple CRUD applications with Symfony, Django, and RoR. Beyond that I feel lost, no matter how many tutorials I follow and resources I read. I am looking to move beyond building simple websites, and into web app territory (ie. communicating with native mobile applications).
 
 ## Mentors Currently Accepting an Apprentice
 
@@ -655,8 +656,6 @@ I'm student at my university with a bachelor degree and working on my master deg
 * Alexander Weinandt (hooptiempls, [github](https://github.com/hooptiempls)) - I am need of a mentor to guide me in the ways of PHP. I have what I call a little bit of knowledge in a lot of different areas. I do consider myself to be an absolute beginner.
 
 * Ante Kresic (akresic, [github](https://github.com/redeyedsphinx)) - Looking for a mentor that can take my development skills to the next level. I have some experience in PHP but lack in architecture/development process skills. Wanting to learn TDD, OOP, CI and all other important acronyms :) CET timezone.
-
-* CJ Davis (crevax, [github](https://github.com/Crevax)) - I am a 20-something-year-old recent college graduate who earned a CIS degree in Programming. I feel as though my schooling has done little to help me start working on practical applications, and struggle with following many online tutorials. I have played around with web development (mostly PHP, and a little bit of Python) and Android development, but am not satisfied with my progress in either. I'm mainly interested in building custom websites for small businesses without having to relying on a full CMS like Drupal or Wordpress. 
 
 * Ashley Hindle (theahindle, [github](https://github.com/smellynose)) - Been professionally developing in PHP for 7ish years, but haven't had the opportunities to use best practices as often as I'd like.  Looking for a knowledgeable developer for advice on progressing/moving forward and to use as a kind of awesome soundboard.
 
