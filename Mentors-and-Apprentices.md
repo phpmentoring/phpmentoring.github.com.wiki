@@ -6,6 +6,9 @@ Once you have added yourself to the list, take a look through the list to see if
 
 Format: 
 ## Apprentice looking for mentor
+* **Tony Kirchner** (apprentice)  ([email](mailto:kirchaj@gmail.com), [github](https://github.com/kirchaj)) Bowling Green, KY -
+Hey mentors, I am looking for a mentor to assist me in furthering my php, mysql, and laravel skills.  I am not a newb and have a computer science background, but am struggling to grasp the OOP model.  I have actually developed two large applications with a RAD tool that made that job very easy and now I want to be able to move away from that tool (it doesn't appear that it will be around long) and take the mystery out of the black box.  Thanks for your consideration.
+ 
 * **Alvin Sanchez** (aphprentice) ([email](mailto:a.sanchez@atechapart.com), [github](https://github.com/atechapart)) Austin, TX - 
 Hey devs, I'd like to pair up with a mentor who can help me take my PHP, MySQl and database design skills from beginner to the next level with an emphasis on object-oriented programming. My goal is to be more comfortable/effective in building and deploying quality, scalable applications that incorporate best practices, security and testing. I'm experienced in HTML and CSS, beginner in javascript/jquery too. I'd like to discuss with a mentor on how best to proceed to meet my goal as an apprentice and also your goal as a mentor, cheers.
 
