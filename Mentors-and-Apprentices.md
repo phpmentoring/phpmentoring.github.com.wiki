@@ -951,6 +951,20 @@ I'm looking to expand my knowledge. I've been a PHP dev for 2-3 years and try to
 
 ***
 
+* Rahul Meshram (hbswapnil, [github](https://github.com/hbswapnil)): I am employer in one of the IT company. I just want to master as much programming languages along with soft and hark skills. I did projects in JAVA, DOT.NET. But unfortunately, as I am working on web developement(PHP mainly), there is now gap in between. I am here to get as much as languages I can learn.
+I want be 
+perfect means UNIT TESTING,
+flexible, means MULTILINGUAL knowledge,
+master in web development means WISEMAN
+Everything about PHP if possible.
+Public speaking problem
+I have passion to indulge myself in anything, but lacks the guidance to sharpen my skills.
+I will be grateful to if someone can help me in if possible all the points above I have mentioned. 
+***
+
+
+
+
 
 
 
