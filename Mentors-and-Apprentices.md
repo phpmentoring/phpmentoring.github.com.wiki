@@ -6,6 +6,8 @@ Once you have added yourself to the list, take a look through the list to see if
 
 Format: 
 
+```* <Real Name> (<Online Handle>, [github](https://github.com/<pagelink>)) - <Description of your goals in finding a mentor/apprentice>```
+
 ## Mentors Currently Accepting an Apprentice
 
 * **Tony Quilkey** ([github](https://github.com/trq) or [twitter](https://twitter.com/trq)) - Have been using PHP for around the last 8-9 years, the last 4-5 or so commercially. I hail from Australia and currently work remotely on Symfony based applications. I also help run a large PHP community. I feel like I still have a lot to learn, yet also a lot to share. As an apprentice, I would definately love to learn more about patterns, theory regarding (*) driven development and gain a better understanding of Symfony. As a mentor I could definately help a newcomer get more comfortable with there development environment and help them learn to make use of the ecosystem around PHP.
