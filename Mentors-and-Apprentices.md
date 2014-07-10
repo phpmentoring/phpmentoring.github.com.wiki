@@ -5,31 +5,6 @@ If your email address is not available via your GitHub profile, please leave it 
 Once you have added yourself to the list, take a look through the list to see if anyone might be a good match for you. We'll try to match people up, but your best bet is to help yourself.
 
 Format: 
-## Apprentice looking for mentor
-* **Tony Kirchner** (apprentice)  ([email](mailto:kirchaj@gmail.com), [github](https://github.com/kirchaj)) Bowling Green, KY -
-Hey mentors, I am looking for a mentor to assist me in furthering my php, mysql, and laravel skills.  I am not a newb and have a computer science background, but am struggling to grasp the OOP model.  I have actually developed two large applications with a RAD tool that made that job very easy and now I want to be able to move away from that tool (it doesn't appear that it will be around long) and take the mystery out of the black box.  Thanks for your consideration.
- 
-* **Alvin Sanchez** (aphprentice) ([email](mailto:a.sanchez@atechapart.com), [github](https://github.com/atechapart)) Austin, TX - 
-Hey devs, I'd like to pair up with a mentor who can help me take my PHP, MySQl and database design skills from beginner to the next level with an emphasis on object-oriented programming. My goal is to be more comfortable/effective in building and deploying quality, scalable applications that incorporate best practices, security and testing. I'm experienced in HTML and CSS, beginner in javascript/jquery too. I'd like to discuss with a mentor on how best to proceed to meet my goal as an apprentice and also your goal as a mentor, cheers.
-
-* **Ray Lew** ([email](mailto:raymund.lew@gmail.com), [github](https://github.com/18thletter)) San Francisco, CA
-I'm a recently out of work PHP developer with about 2 years of professional experience. I'm looking to connect with someone to talk about career goals and general PHP stuff, especially in the SF area.
-
-* Paul (Buzzard), [email] paul@obs.co.uk or [twitter] https://twitter.com/paul724
-An apprentice seeking help to find best php framework for a small development in php and MySQL matching coaches to projects.  Essentially an intranet that requires best practice security, login, dashboard depending on project and/or role.  Not a public site so needs to be graphically simple. Also need to find the developer.
-
-* Maggie , [email] maggie.nyc7@gmail.com
-An apprentice seeking help to create a new web application which will be based on PHP. I am knowledgable in web development using microsoft's classic asp. 
-Looking for a mentor who could advice starting from architecting a web app/site up until hosting a web app/site with the right PHP framework.
-This web app/site will be for a community. looking for a mentor who could advice on the right framework and right php plugins to create this web app/site and host. Not a public site, this will be a restricted users site.
-
-* Adam (Kerenyi), [github]https://github.com/akerenyi [email] adam.kerenyi.public@gmail.com
-Hi! I was interested in the web from an early age on and finally came to the conclusion that I should switch career paths and start working as a web developer.
-I am new to the field, having learned the basics of HTML, CSS, JavaScript, MySQL and PHP from various online resources and with the help of friends. My main point of interest would be PHP and OOP.
-I'm looking for a mentor who can guide me, help me with questions and assign me tasks in order to get some hands-on experience and have strong foundations. Maybe even guide me to a level where I can start actually working as a (Junior) Web Developer.
-Thanks in advance!
-
-* CJ Davis (crevax, [github](https://github.com/Crevax)) - Been playing around with web development for a couple years now, utilizing a few different languages and frameworks. I can work my way through simple CRUD applications with Symfony, Django, and RoR. Beyond that I feel lost, no matter how many tutorials I follow and resources I read. I am looking to move beyond building simple websites, and into web app territory (ie. communicating with native mobile applications).
 
 ## Mentors Currently Accepting an Apprentice
 
@@ -947,7 +922,30 @@ I'm looking to expand my knowledge. I've been a PHP dev for 2-3 years and try to
 
 * **Alex M.** (mast`, [github](https://github.com/Alexstre)) I'm a mathematics student who has programmed a bunch of toy projects in a lot of different languages over the past 10 years. I've recently decided to solidify my knowledge in web development especially when it comes to backend (I don't really like playing around with CSS and JS too much). I've been learning a lot on Laravel 4 but would love to be able to really get my hands dirty with PHP outside a framework (which abstracts a lot of the important concepts I keep hearing about but have very little knowledge of / experience with like Inversion of Control). I would love to find someone who can help me start contributing to open source projects (either libraries or full scale applications) and possibly start building a portfolio of projects/contributions. Twitter: @gnumast
 
-***
+* **Tony Kirchner** (apprentice)  ([email](mailto:kirchaj@gmail.com), [github](https://github.com/kirchaj)) Bowling Green, KY -
+Hey mentors, I am looking for a mentor to assist me in furthering my php, mysql, and laravel skills.  I am not a newb and have a computer science background, but am struggling to grasp the OOP model.  I have actually developed two large applications with a RAD tool that made that job very easy and now I want to be able to move away from that tool (it doesn't appear that it will be around long) and take the mystery out of the black box.  Thanks for your consideration.
+ 
+* **Alvin Sanchez** (aphprentice) ([email](mailto:a.sanchez@atechapart.com), [github](https://github.com/atechapart)) Austin, TX - 
+Hey devs, I'd like to pair up with a mentor who can help me take my PHP, MySQl and database design skills from beginner to the next level with an emphasis on object-oriented programming. My goal is to be more comfortable/effective in building and deploying quality, scalable applications that incorporate best practices, security and testing. I'm experienced in HTML and CSS, beginner in javascript/jquery too. I'd like to discuss with a mentor on how best to proceed to meet my goal as an apprentice and also your goal as a mentor, cheers.
+
+* **Ray Lew** ([email](mailto:raymund.lew@gmail.com), [github](https://github.com/18thletter)) San Francisco, CA
+I'm a recently out of work PHP developer with about 2 years of professional experience. I'm looking to connect with someone to talk about career goals and general PHP stuff, especially in the SF area.
+
+* Paul (Buzzard), [email] paul@obs.co.uk or [twitter] https://twitter.com/paul724
+An apprentice seeking help to find best php framework for a small development in php and MySQL matching coaches to projects.  Essentially an intranet that requires best practice security, login, dashboard depending on project and/or role.  Not a public site so needs to be graphically simple. Also need to find the developer.
+
+* Maggie , [email] maggie.nyc7@gmail.com
+An apprentice seeking help to create a new web application which will be based on PHP. I am knowledgable in web development using microsoft's classic asp. 
+Looking for a mentor who could advice starting from architecting a web app/site up until hosting a web app/site with the right PHP framework.
+This web app/site will be for a community. looking for a mentor who could advice on the right framework and right php plugins to create this web app/site and host. Not a public site, this will be a restricted users site.
+
+* Adam (Kerenyi), [github]https://github.com/akerenyi [email] adam.kerenyi.public@gmail.com
+Hi! I was interested in the web from an early age on and finally came to the conclusion that I should switch career paths and start working as a web developer.
+I am new to the field, having learned the basics of HTML, CSS, JavaScript, MySQL and PHP from various online resources and with the help of friends. My main point of interest would be PHP and OOP.
+I'm looking for a mentor who can guide me, help me with questions and assign me tasks in order to get some hands-on experience and have strong foundations. Maybe even guide me to a level where I can start actually working as a (Junior) Web Developer.
+Thanks in advance!
+
+* CJ Davis (crevax, [github](https://github.com/Crevax)) - Been playing around with web development for a couple years now, utilizing a few different languages and frameworks. I can work my way through simple CRUD applications with Symfony, Django, and RoR. Beyond that I feel lost, no matter how many tutorials I follow and resources I read. I am looking to move beyond building simple websites, and into web app territory (ie. communicating with native mobile applications).
 
 * Rahul Meshram (hbswapnil, [github](https://github.com/hbswapnil)): I am employer in one of the IT company. I just want to master as much programming languages along with soft and hark skills. I did projects in JAVA, DOT.NET. But unfortunately, as I am working on web developement(PHP mainly), there is now gap in between. I am here to get as much as languages I can learn.
 I want be 
@@ -959,11 +957,6 @@ Public speaking problem
 I have passion to indulge myself in anything, but lacks the guidance to sharpen my skills.
 I will be grateful to if someone can help me in if possible all the points above I have mentioned. 
 ***
-
-
-
-
-
 
 
 ## Currently Paired
