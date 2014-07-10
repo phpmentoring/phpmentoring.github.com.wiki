@@ -964,6 +964,12 @@ Everything about PHP if possible.
 Public speaking problem
 I have passion to indulge myself in anything, but lacks the guidance to sharpen my skills.
 I will be grateful to if someone can help me in if possible all the points above I have mentioned. 
+
+* Tiffani Hill (aninemity, [twitter](https://twitter.com/Aninemity)): I am self taught in programming, including PHP, MySQL, javascript and have been programming for about 8-ish years in single developer environments. I'm sure I've picked up plenty of bad habits! 
+My primary goal is to get a better understanding / grasp on UnitTesting. I get the principals, but the practical applications have been failing me. 
+I'm also interested in security best practices and beefing up my understanding of Vagrant and Laravel. 
+I am US based, but work all kinds of hours, so I can be pretty flexible with a mentor's schedule, especially weekends and evenings.
+Thanks for the opportunity! :)   
 ***
 
 
