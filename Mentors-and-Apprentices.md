@@ -970,8 +970,9 @@ My primary goal is to get a better understanding / grasp on UnitTesting. I get t
 I'm also interested in security best practices and beefing up my understanding of Vagrant and Laravel. 
 I am US based, but work all kinds of hours, so I can be pretty flexible with a mentor's schedule, especially weekends and evenings.
 Thanks for the opportunity! :)   
-***
 
+* **Eric Chan** (ericcch, [github](https://github.com/ericcch)) - I have been developing web applications in PHP, MySQL, Javascript, HTML and CSS for about 2 years now. I am looking forward to improve my skills in OOP, SOLID Principles, Design Patterns, Unit Testing and Domain Driven Design. Currently working on a HR Project using Laravel and wish to have a mentor who can review and guide me on writing clean effective codes. Thanks in advance!
+***
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
