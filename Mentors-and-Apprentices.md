@@ -1025,3 +1025,4 @@ Thanks for the opportunity! :)
 * davedevelopment (mentor) / karptonite (apprentice) - Testing, architecture, vim, other topics of mutual interest
 * martynthewolf (mentor) / wanmore (apprentice) - Testing, architecture, security, other topics of interest
 * deadlugosi (mentor) / serafino corriero - Seraph63 - (apprentice) - All about PHP
+* elazar (mentor) / ericcch (apprentice) - PHP, Best practices, Clean Code, OOP, Design Patterns
