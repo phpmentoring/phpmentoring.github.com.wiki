@@ -15,7 +15,7 @@ Use this template to add yourself to the list: ```* <Real Name> (<Online Handle>
 Once you have added yourself to the list, take a look through the list to see if anyone might be a good match for you. We'll try to match people up, but your best bet is to help yourself.
 
 ## Mentors Currently Accepting an Apprentice
-* **Marcelo Jacobus>** ([blog](http://marcelojacobus.wordpress.com), [github](https://github.com/mjacobus)) -
+* **Marcelo Jacobus** ([blog](http://marcelojacobus.wordpress.com), [github](https://github.com/mjacobus)) -
 6+ years of web development experience. A lot to learn and to share. TDD enthusiastic. I am [looking](http://marcelojacobus.wordpress.com/2014/07/01/available-for-pair-programming-for-free-pair-with-me-on-a-open-source-project/) for people who wants to do some pair programing in open source projects. My preferred time to pair is Mondays, 10:30pm-11:30pm GMT-3, but I might be available on other nights too, same time.
 
 * **Tony Quilkey** ([github](https://github.com/trq) or [twitter](https://twitter.com/trq)) - Have been using PHP for around the last 8-9 years, the last 4-5 or so commercially. I hail from Australia and currently work remotely on Symfony based applications. I also help run a large PHP community. I feel like I still have a lot to learn, yet also a lot to share. As an apprentice, I would definately love to learn more about patterns, theory regarding (*) driven development and gain a better understanding of Symfony. As a mentor I could definately help a newcomer get more comfortable with there development environment and help them learn to make use of the ecosystem around PHP.
