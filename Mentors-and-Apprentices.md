@@ -157,6 +157,8 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 ## Apprentices Currently Accepting Mentors
 
+* Allan Joseph Cagadas ([github](https://github.com/paparts) or [twitter](https://twitter.com/tux644)) - I have been wrestling with PHP for 5 years.  I had stumbled with "copy paste re-structure" code with smarty for 3 years, codeigniter for more than a year and lately with laravel.  I need some guidance in structuring codes, implementation of design patterns, optimization and TDD.  I am based in Singapore.  
+
 * **Andreas Lindeboom** ([github](https://github.com/andreaslindeboom/)) - 
 Hi, I am an intermediate developer currently working building web apps in PHP and interested in improving my application architecture skills. I have already been reading and learning quite a bit about SOLID principles, test-driven development and hexagonal + event-based architecture. Based on what I learned, I have already started separating domain logic into plain PHP domain objects, injecting dependencies and coding against interfaces and using (poorly implemented) service layers and repositories. However, I am now at a point where I need guidance in order to execute these principles better and tie them together into technically beautiful applications. Feel free to contact me if you feel you could provide me with guidance on one or more of the listed areas, I will be grateful for any advice I can get! Preferred frameworks: Laravel or Symfony.
 Located in The Netherlands, UTC +2
