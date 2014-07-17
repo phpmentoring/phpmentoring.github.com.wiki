@@ -70,7 +70,7 @@ Once you have added yourself to the list, take a look through the list to see if
 
 * Pim Elshoff (pelshoff, [github](https://github.com/pelshoff)) - Accepting beginner and intermediate developers. I'm interested in teaching clean code practises and can help with programming and writing about OOP and PHP.
 
-* Court Ewing (epixa/Court, [github](https://github.com/epixa)) - Accepting any developers that wish to build maintainable, scalable apps in PHP
+* ~~Court Ewing (epixa/Court, [github](https://github.com/epixa)) - Accepting any developers that wish to build maintainable, scalable apps in PHP~~
 
 * Sebastian Frohm (dasfisch, [github](https://github.com/dasfisch/) - Accepting developers of any level that are willing to learn; looking to start with PHP; or just want to talk about development strategies, scalability, front to end architecture, coding standards, or anything else said person can think of.
 
