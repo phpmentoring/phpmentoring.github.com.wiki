@@ -815,7 +815,7 @@ Thank you
 
 * **Andrey C.** (andreyjan, [github](https://github.com/andreyjan)) - I am self-taught in web development. I have basic knowledges in PHP and JavaScript. I am familiar to Joomla and Drupal CMS. I am looking for a mentor in 3 directions (1. PHP for Drupal. 2. Object-oriented PHP with based on frameworks like Zend or Symfony. 3. JavaScript and jQuery for front-end.)
 
-* **Calvin C.** (calvincanas, [github](https://github.com/calvincanas)),(calvin_canas,[twitter](https://twitter.com/calvin_canas)) - I am self-taught in web development. I have basic knowledges in PHP and front-end development(html,css,js). I am familiar to jquery and wordpress. I am looking for a mentor in Laravel,Wordpress,PHP,JS/Jquery.
+* **Calvin C.** (calvincanas, [github](https://github.com/calvincanas)),(calvin_canas,[twitter](https://twitter.com/calvin_canas)) - I am self-taught in web development. I have knowledge in PHP(laravel) and Javascript. I am looking for a mentor in General PHP(Laravel-optional), PHP OOP, Design Patterns, Functional/Unit Testing, Clean coding, Other backend skills like caching and workflow. I am open in suggestion and looking to learn.
 
 * **Purencool.**  (Purencool,[github](https://github.com/purencool)) -
 Anything to with the handle purencool on internet is me. I believe my knowledge in OOP PHP and JavaScript, Jquery, CSS, less, scss, bash, html5, mysql is intermediate but I am not sure. I a competent in Apache2, Nginx, Drupal, Git, Redmine, Jenkins, Linux (Ubuntu mainly), Drupal CMS and currently working on a symfony2 project in my spare time. The reason I am looking for a mentor is I am not sure where my skill level is and talking to a professional that would evaluate my weaknesses is really what I need.
