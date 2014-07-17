@@ -66,7 +66,7 @@ Once you have added yourself to the list, take a look through the list to see if
 
 * Chris Cornutt (enygma, [github](https://github.com/enygma)) - Accepting developers on all levels, beginner to experienced, on topics about PHP or PHP+Javascript combos and web application security. Also available for mentoring on development related topics (testing, deployment, architecture, etc).
 
-* Daniel Cousineau (dcousineau, [github](https://github.com/dcousineau)) - Accepting developers of beginning to intermediate level in PHP, JavaScript for PHP developers (jQuery, Underscore, Backbone, etc), speaking (from User Groups to Large Conferences), etc.
+* Daniel Cousineau (dcousineau, [github](https://github.com/dcousineau)) - Accepting anyone interested in mentoring/advice for conference proposals, speaking, and organizing. Available for quick reviews and sanity checks as well.
 
 * Pim Elshoff (pelshoff, [github](https://github.com/pelshoff)) - Accepting beginner and intermediate developers. I'm interested in teaching clean code practises and can help with programming and writing about OOP and PHP.
 
