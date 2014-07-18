@@ -976,9 +976,9 @@ I am US based, but work all kinds of hours, so I can be pretty flexible with a m
 Thanks for the opportunity! :)   
 
 * **Eric Chan** (ericcch, [github](https://github.com/ericcch)) - I have been developing web applications in PHP, MySQL, Javascript, HTML and CSS for about 2 years now. I am looking forward to improve my skills in OOP, SOLID Principles, Design Patterns, Unit Testing and Domain Driven Design. Currently working on a HR Project using Laravel and wish to have a mentor who can review and guide me on writing clean effective codes. Thanks in advance!
-***
 
 * **Nephi Duff** (boatwall, [github](https://github.com/boatwall)) - Without the intention of deterring possible mentors, I have only been writing web applications for little more than four months. With that being said, I have a basic knowledge of HTML, CSS, PHP, MySQL, Javascript, and jQuery because I have been asked to write simple applications for the department I work for at my college. When I first arrived at this job, I was only supposed to work with parking to provide support, but my predecessor left a messy application with a lot of unignorable problems. My job then became maintaining, and eventually rewriting, his code. I would like to have a good understanding of choosing and using PHP frameworks, OOP, Model-View-Controller design pattern, maintainability, security, revision control, and proper commenting and documentation so I can leave good code for the people ahead of me. Along with that, I love my job and want to do it well. 
+***
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
