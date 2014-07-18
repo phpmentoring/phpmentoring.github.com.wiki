@@ -937,7 +937,7 @@ I'm looking to expand my knowledge. I've been a PHP dev for 2-3 years and try to
 * **Tony Kirchner** (apprentice)  ([email](mailto:kirchaj@gmail.com), [github](https://github.com/kirchaj)) Bowling Green, KY -
 Hey mentors, I am looking for a mentor to assist me in furthering my php, mysql, and laravel skills.  I am not a newb and have a computer science background, but am struggling to grasp the OOP model.  I have actually developed two large applications with a RAD tool that made that job very easy and now I want to be able to move away from that tool (it doesn't appear that it will be around long) and take the mystery out of the black box.  Thanks for your consideration.
  
-* **Alvin Sanchez** (aphprentice) ([email](mailto:a.sanchez@atechapart.com), [github](https://github.com/atechapart)) Austin, TX - 
+* **Alvin Sanchez** (apprentice) ([email](mailto:a.sanchez@atechapart.com), [github](https://github.com/atechapart)) Austin, TX - 
 Hey devs, I'd like to pair up with a mentor who can help me take my PHP, MySQl and database design skills from beginner to the next level with an emphasis on object-oriented programming. My goal is to be more comfortable/effective in building and deploying quality, scalable applications that incorporate best practices, security and testing. I'm experienced in HTML and CSS, beginner in javascript/jquery too. I'd like to discuss with a mentor on how best to proceed to meet my goal as an apprentice and also your goal as a mentor, cheers.
 
 * **Ray Lew** ([email](mailto:raymund.lew@gmail.com), [github](https://github.com/18thletter)) San Francisco, CA
@@ -977,6 +977,8 @@ Thanks for the opportunity! :)
 
 * **Eric Chan** (ericcch, [github](https://github.com/ericcch)) - I have been developing web applications in PHP, MySQL, Javascript, HTML and CSS for about 2 years now. I am looking forward to improve my skills in OOP, SOLID Principles, Design Patterns, Unit Testing and Domain Driven Design. Currently working on a HR Project using Laravel and wish to have a mentor who can review and guide me on writing clean effective codes. Thanks in advance!
 ***
+
+* **Nephi Duff** (boatwall, [github](https://github.com/boatwall)) - Without the intention of deterring possible mentors, I have only been writing web applications for little more than four months. With that being said, I have a basic knowledge of HTML, CSS, PHP, MySQL, Javascript, and jQuery because I have been asked to write simple applications for the department I work for at my college. When I first arrived at this job, I was only supposed to work with parking to provide support, but my predecessor left a messy application with a lot of unignorable problems. My job then became maintaining, and eventually rewriting, his code. I would like to have a good understanding of choosing and using PHP frameworks, OOP, Model-View-Controller design pattern, maintainability, security, revision control, and proper commenting and documentation so I can leave good code for the people ahead of me. Along with that, I love my job and want to do it well. 
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
