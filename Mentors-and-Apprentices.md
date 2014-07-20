@@ -157,7 +157,7 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 * Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) - I've been developing for 14 years, 8 of them in PHP. I would like to mentor someone on TDD, CI, Best Practices, career, continuous improvement.
 
-* Ghislain Rodrigues (padawin, [github](https://github.com/padawin), [website](http://ghislain-rodrigues.fr/en) - I've been developing since 6 years, professionaly in PHP, but also in Python, JavaScript and C. I would like to mentor someone to share my knowledges in the language itself (and in programing in general), about how to write efficient, elegant and maintainable code. And through all that, I also want to learn as well about how to be a better mentor and developer.
+* Ghislain Rodrigues (padawin, [github](https://github.com/padawin), [website](http://ghislain-rodrigues.fr/en)) - I've been developing since 6 years, professionaly in PHP, but also in Python, JavaScript and C. I would like to mentor someone to share my knowledges in the language itself (and in programing in general), about how to write efficient, elegant and maintainable code. And through all that, I also want to learn as well about how to be a better mentor and developer.
 
 ## Apprentices Currently Accepting Mentors
 
