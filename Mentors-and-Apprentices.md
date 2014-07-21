@@ -167,9 +167,6 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 Hi, I am an intermediate developer currently working building web apps in PHP and interested in improving my application architecture skills. I have already been reading and learning quite a bit about SOLID principles, test-driven development and hexagonal + event-based architecture. Based on what I learned, I have already started separating domain logic into plain PHP domain objects, injecting dependencies and coding against interfaces and using (poorly implemented) service layers and repositories. However, I am now at a point where I need guidance in order to execute these principles better and tie them together into technically beautiful applications. Feel free to contact me if you feel you could provide me with guidance on one or more of the listed areas, I will be grateful for any advice I can get! Preferred frameworks: Laravel or Symfony.
 Located in The Netherlands, UTC +2
 
-* **Sovello Hildebrand Mgani** ([github](https:github.com/sovello)) -
-Hi, I have been learning (solidly) and using PHP for the past 3-4 years. Am based in Tanzania [Dar es Salaam]. I know quite enough of PHP concepts which am looking of utilizing them. I am currently working in a project that focuses on Human Resources for Health specifically supporting the Sub-Saharan Region and my role has been doing data migration [tasks that I have been able to accomplish with PHP] and customizing the software. I am seriously looking for a mentor who can take me through the steps that will impart confidence in the end by putting to practice in a standard way what I know and building other PHP skills.
-
 * **Tony Quilkey** ([github](https://github.com/trq) or [twitter](https://twitter.com/trq)) - Have been using PHP for around the last 8-9 years, the last 4-5 or so commercially. I hail from Australia and currently work remotely on Symfony based applications. I also help run a large PHP community. I feel like I still have a lot to learn, yet also a lot to share. As an apprentice, I would definately love to learn more about patterns, theory regarding (*) driven development and gain a better understanding of Symfony. As a mentor I could definately help a newcomer get more comfortable with there development environment and help them learn to make use of the ecosystem around PHP.
 
 * **Rajib**, [github](https://github.com/rajibmp) [website](http://www.rajibpaudyal.com)) - I am DevOp who have developed eagerness about just about every tool to make life easier/harder. I do Drupal development, and System Administration. I am familiar with PHP too, but been a while haven't practiced in day to day life. So, I want to learn PHP in-depth and also/or with the Symfony2/Laravel framework. Learning Best practices, Testing, TDD, BDD, etc.
@@ -973,7 +970,7 @@ Everything about PHP if possible.
 Public speaking problem
 I have passion to indulge myself in anything, but lacks the guidance to sharpen my skills.
 I will be grateful to if someone can help me in if possible all the points above I have mentioned. 
-
+ave
 * Tiffani Hill (aninemity, [twitter](https://twitter.com/Aninemity)): I am self taught in programming, including PHP, MySQL, javascript and have been programming for about 8-ish years in single developer environments. I'm sure I've picked up plenty of bad habits! 
 My primary goal is to get a better understanding / grasp on UnitTesting. I get the principals, but the practical applications have been failing me. 
 I'm also interested in security best practices and beefing up my understanding of Vagrant and Laravel. 
@@ -985,6 +982,8 @@ Thanks for the opportunity! :)
 * **Nephi Duff** (boatwall, [github](https://github.com/boatwall)) - Without the intention of deterring possible mentors, I have only been writing web applications for little more than four months. With that being said, I have a basic knowledge of HTML, CSS, PHP, MySQL, Javascript, and jQuery because I have been asked to write simple applications for the department I work for at my college. When I first arrived at this job, I was only supposed to work with parking to provide support, but my predecessor left a messy application with a lot of unignorable problems. My job then became maintaining, and eventually rewriting, his code. I would like to have a good understanding of choosing and using PHP frameworks, OOP, Model-View-Controller design pattern, maintainability, security, revision control, and proper commenting and documentation so I can leave good code for the people ahead of me. Along with that, I love my job and want to do it well.
 
 * **Bobby Kozora** (bkozora, [github](https://github.com/bkozora)) - I've been developing websites for quite some time but feel I'm not taking advantage of the newer feature sets of PHP. I'd love to have an experienced developer to do code reviews and discuss architectural problems with. 
+
+* **Dinh Trung** (tdtrung17693, [github](https://github.com/dtrung17693)) - I'm self-taught in web development and have a basic knowledge of CSS, HTML, Javascript, OOP, ... I'm looking forward to improve my skills in PHP as well as Web Development such as: Design Pattern, Application Architecture, Unit Testing,.... I wish that I can find a mentor who could guide me on writing effective, clean code, and building robust, secure ,.. Web App. Thanks in advance! 
 
 ***
 
