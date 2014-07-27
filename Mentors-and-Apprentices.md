@@ -984,6 +984,8 @@ Thanks for the opportunity! :)
 
 * **Dinh Trung** (tdtrung17693, [github](https://github.com/dtrung17693)) - I'm self-taught in web development and have a basic knowledge of CSS, HTML, Javascript, OOP, ... I'm looking forward to improve my skills in PHP as well as Web Development such as: Design Pattern, Application Architecture, Unit Testing,.... I wish that I can find a mentor who could guide me on writing effective, clean code, and building robust, secure ,.. Web App. Thanks in advance! 
 
+* Ed Martinez (eddaddy, [github](https://github.com/eddaddy)) - Seeking mentor to guide me in becoming more active in the community and ultimately giving talks and/or mentoring to future apprentices.  I don't consider myself a complete beginner as I started working with PHP4 as a developer mainly writing a whole lot of CRM spaghetti code as I didn't have a mentor or resources to do internal code reviews or bounce ideas off of.  My background is predominantly sysadmin/ops bouncing between development.  The last few jobs I've had I was able to do development full time for a couple months or so before someone from the sysadmin/ops team would leave and become short handed. I'm basically looking to improve my PHP skills with best practices, katas, clean code, and unit testing.  I'd like to take the ZCE in 6 months. 
+
 ***
 
 ## Currently Paired
