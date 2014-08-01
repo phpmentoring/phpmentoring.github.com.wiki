@@ -11,7 +11,7 @@ Mentoring is not too dissimilar from dating. Which makes PHPMentoring a bit like
  * Preferred language and alternatives. Not everyone speaks a language well enough to learn or teach in. If you have preferred languages listed it will set the expectation for both parties and assist in paring people up.
  * General available hours, including timezone. So you can find someone with the same availability as yourself. Along the lines of "Thursday's after 9pm UTC". 
 * Review [the mentor and apprentice listings](Mentors-and-Apprentices) for someone you believe might be a suitable match and contact them.
-* Be Patient. We all have some sembalance of a life and might be busy.
+* Be Patient. We all have some semblance of a life and might be busy.
 * Be Prompt. A corollary to the previous one, try to be as prompt as possible getting back to the person that contacted you, they are busy as well and have made the effort to reach out to you.
 
 ## What's Next
