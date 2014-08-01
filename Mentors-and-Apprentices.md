@@ -986,6 +986,8 @@ Thanks for the opportunity! :)
 
 * Ed Martinez (eddaddy, [github](https://github.com/eddaddy)) - Seeking mentor to guide me in becoming more active in the community and ultimately giving talks and/or mentoring to future apprentices.  I don't consider myself a complete beginner as I started working with PHP4 as a developer mainly writing a whole lot of CRM spaghetti code as I didn't have a mentor or resources to do internal code reviews or bounce ideas off of.  My background is predominantly sysadmin/ops bouncing between development.  The last few jobs I've had I was able to do development full time for a couple months or so before someone from the sysadmin/ops team would leave and become short handed. I'm basically looking to improve my PHP skills with best practices, katas, clean code, and unit testing.  I'd like to take the ZCE in 6 months. 
 
+* Diego Oliveira (diegoholiveira, [github](http://github.com/diegoholiveira), [twitter](http://twitter.com/diegoholiveira)) - I've been working with php since 2006 in several kind of projects and I want to improve my skills in tecnical writing and public speaking. I'm always looking for ways to improve my tecnical skills also, but I think it's time to learn how can I help others.
+
 ***
 
 ## Currently Paired
