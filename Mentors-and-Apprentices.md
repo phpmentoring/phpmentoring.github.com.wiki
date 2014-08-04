@@ -988,6 +988,8 @@ Thanks for the opportunity! :)
 
 * Diego Oliveira (diegoholiveira, [github](http://github.com/diegoholiveira), [twitter](http://twitter.com/diegoholiveira)) - I've been working with php since 2006 in several kind of projects and I want to improve my skills in tecnical writing and public speaking. I'm always looking for ways to improve my tecnical skills too, but I think it's time to learn how can I help others.
 
+* Bruno Caetano (bruno2c, [github](https://github.com/bruno2c)) - I'm a self-motivated learner and working with PHP for 3 years. Now I want to improve my skills with Design Patterns, Web Services' design and application's architecture.
+
 ***
 
 ## Currently Paired
