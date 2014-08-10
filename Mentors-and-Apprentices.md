@@ -160,6 +160,12 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 * Ghislain Rodrigues (padawin, [github](https://github.com/padawin), [website](http://ghislain-rodrigues.fr/en)) - I've been developing since 6 years, professionaly in PHP, but also in Python, JavaScript and C. I like to code until the end of the night and post tips on my website or on Coderwall (among many other things... ;-)). I would like to mentor someone to share my knowledges in the language itself (and in programing in general), about how to write efficient, elegant and maintainable code. And through all that, I also want to learn as well about how to be a better mentor and developer. I'm currently located in London.
 
+* **David White** ([monkeyphp](https://twitter.com/monkeyphp), [github](https://github.com/monkeyphp)) - I've previously been a Senior Developer (whatever that means?), but have since moved from working in a team to being the sole developer for a small startup.
+I've been learning and using PHP for about 8 years, I started with CakePHP but now mainly using Zend Framework 1 and 2.
+As a mentor, I'm looking to help out and mentor new developers with how to develop better applications, sharing some of the knowledge I have gathered from others during my programming career or anything else I can help them out with.
+As an apprentice, I now know enough now to know that I know very little, and would be looking guidance in problem solving and career development.
+I'm UK based, so I am available most evenings and weekends.
+
 ## Apprentices Currently Accepting Mentors
 
 * Allan Joseph Cagadas ([github](https://github.com/paparts) or [twitter](https://twitter.com/tux644)) - I have been wrestling with PHP for 5 years.  I had stumbled with "copy paste re-structure" code with smarty for 2 years, codeigniter for more than a year and lately with laravel.  I need some guidance in code architecture,  design patterns, optimization and TDD.  I am based in Singapore.  
