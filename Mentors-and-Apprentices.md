@@ -1001,7 +1001,7 @@ Located in The Netherlands, UTC/GMT +2:00
 
 * **Lizanne Fernandez** ([email](mailto:fernandezl-@hotmail.com), [github](https://github.com/Lizanne))
 
-I've been learning HTML & CSS, with some Javascript for the past year and learning PHP in the last 6 months.   I'd really like to improve my overall development skills. I'd appreciate anyone who can give me some good tips, review code with, discuss architectural problems, front end design.. Basically anything that I can learn from and implement the right way! 
+I've been learning HTML & CSS, with some Javascript/JQuery for the past year and learning PHP in the last 6 months.   I'd really like to improve my overall development skills. I'd appreciate anyone who can give me some good tips, review code with, discuss architectural problems, front end design.. Basically anything that I can learn from and implement the right way! 
 
 
 ## Currently Paired
