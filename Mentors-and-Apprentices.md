@@ -999,7 +999,10 @@ Located in The Netherlands, UTC/GMT +2:00
 
 * **Mark Hearton** ([email](mailto:markhearton@hotmail.com), [github](https://github.com/markhearton)) - I've been working with PHP for around 5 years mainly self taught but also had the luck to work with some very good coders. I've now changed jobs and am continuing to learn, but would really benefit from a mentor that I could bounce ideas off and ensure that my code can be understood by others and I'm not doing anything I shouldn't do! Being self taught I've picked up some do's and don'ts of coding, but would appreciate feedback from someone who knows them all... or some :) I'm concentrating on OO PHP and would like ideas for home projects that I could complete and then the mentor look over (my github is very empty at the moment!). Also any pointers on books, sites or course that would improve me as a developer is all appreciated. From Bristol, UK.
 
-***
+* **Lizanne Fernandez** ([email](mailto:fernandezl-@hotmail.com), [github](https://github.com/Lizanne))
+
+I've been learning HTML & CSS, with some Javascript for the past year and learning PHP in the last 6 months.   I'd really like to improve my overall development skills. I'd appreciate anyone who can give me some good tips, review code with, discuss architectural problems, front end design.. Basically anything that I can learn from and implement the right way! 
+
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
