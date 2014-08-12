@@ -1003,6 +1003,8 @@ Located in The Netherlands, UTC/GMT +2:00
 
 I've been learning HTML & CSS, with some Javascript/JQuery for the past year and learning PHP in the last 6 months.   I'd really like to improve my overall development skills. I'd appreciate anyone who can give me some good tips, review code with, discuss architectural problems, front end design.. Basically anything that I can learn from and implement the right way! 
 
+* **Amine Matmati** ([twitter](https://twitter.com/aminemat), [github](https://github.com/aminemat), [blog](http://matmati.net))
+I've been creating web apps with PHP for the last 4 years, mostly in Paris/France, And I'd really appreciate it if someone can help me getting on page with TDD and testing in general. I'm available every day from 8 to 11 pm, GMT + 2
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
