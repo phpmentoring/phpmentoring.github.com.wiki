@@ -166,6 +166,8 @@ As a mentor, I'm looking to help out and mentor new developers with how to devel
 As an apprentice, I now know enough now to know that I know very little, and would be looking guidance in problem solving and career development.
 I'm UK based, so I am available most evenings and weekends.
 
+* **Donald Organ** ([github](https://github.com/dorgan), [twitter](https://twitter.com/dorgan1983), [blog](http://blog.donaldorgan.com/) ) - Web Developer that got started with PHP v 3.2.  I would consider myself a advanced PHP developer.  I have experience with ZF1, Magento, CodeIgnitor and I am the current maintainer of Andromeda, a PHP framework / development tool (http://www.andromeda-project.org)
+
 ## Apprentices Currently Accepting Mentors
 
 * Allan Joseph Cagadas ([github](https://github.com/paparts) or [twitter](https://twitter.com/tux644)) - I have been wrestling with PHP for 5 years.  I had stumbled with "copy paste re-structure" code with smarty for 2 years, codeigniter for more than a year and lately with laravel.  I need some guidance in code architecture,  design patterns, optimization and TDD.  I am based in Singapore.  
@@ -1006,7 +1008,7 @@ I've been creating web apps with PHP for the last 4 years, mostly in Paris/Franc
 
 * **Roberto Rizzo** ([github](https://github.com/rob25)) - Junior Developer strongly interested in learning and/or improve in interactive graphics programming, OOP, design patterns, best practices, frameworks, TDD, Agile, GIT, LAMP and MEAN stacks. Now in particularly I need to expertise in ZF2 and Symfony, Web services (REST, SOAP) and URL Rewriting and a mentor would be extremely helpful, besides the fact that I do not like to be a lone programmer. I am also interested in open source projects.
 
-* **Donald Organ** ([github](https://github.com/dorgan), [twitter](https://twitter.com/dorgan1983), [blog](http://blog.donaldorgan.com/) ) - Web Developer that got started with PHP v 3.2.  I would consider myself a advanced PHP developer.  I have experience with ZF1, Magento, CodeIgnitor and I am the current maintainer of Andromeda, a PHP framework / development tool (http://www.andromeda-project.org)
+
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
