@@ -1008,6 +1008,8 @@ I've been creating web apps with PHP for the last 4 years, mostly in Paris/Franc
 
 * **Roberto Rizzo** ([github](https://github.com/rob25)) - Junior Developer strongly interested in learning and/or improve in interactive graphics programming, OOP, design patterns, best practices, frameworks, TDD, Agile, GIT, LAMP and MEAN stacks. Now in particularly I need to expertise in ZF2 and Symfony, Web services (REST, SOAP) and URL Rewriting and a mentor would be extremely helpful, besides the fact that I do not like to be a lone programmer. I am also interested in open source projects.
 
+* **Donald Organ** ([github](https://github.com/dorgan), [twitter](https://twitter.com/dorgan1983)) - Web Developer that got started with PHP v 3.2.  I would consider myself a advanced PHP developer.  I have experience with ZF1, Magento, CodeIgnitor and I am the current maintainer of Andromeda, a PHP framework / development tool (http://www.andromeda-project.org)
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
