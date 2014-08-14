@@ -1006,6 +1006,8 @@ I've been learning HTML & CSS, with some Javascript/JQuery for the past year and
 * **Amine Matmati** ([twitter](https://twitter.com/aminemat), [github](https://github.com/aminemat), [blog](http://matmati.net))
 I've been creating web apps with PHP for the last 4 years, mostly in Paris/France, And I'd really appreciate it if someone can help me getting on page with TDD and testing in general. I'm available every day from 8 to 11 pm, GMT + 2
 
+* **Roberto Rizzo** ([github](https://github.com/rob25)) - Junior Developer strongly interested in learning and/or improve in interactive graphics programming, OOP, design patterns, best practices, frameworks, TDD, GIT, LAMP and MEAN stacks. I am also interested in open source projects.
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
