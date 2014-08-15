@@ -1006,7 +1006,7 @@ Located in The Netherlands, UTC/GMT +2:00
 * **Amine Matmati** ([twitter](https://twitter.com/aminemat), [github](https://github.com/aminemat), [blog](http://matmati.net))
 I've been creating web apps with PHP for the last 4 years, mostly in Paris/France, And I'd really appreciate it if someone can help me getting on page with TDD and testing in general. I'm available every day from 8 to 11 pm, GMT + 2
 
-* **Roberto Rizzo** ([github](https://github.com/rob25)) - Junior Developer strongly interested in learning and/or improve in interactive graphics programming, OOP, design patterns, best practices, frameworks, TDD, Agile, GIT, LAMP and MEAN stacks. Now in particularly I need to expertise in ZF2 and Symfony, Web services (REST, SOAP) and URL Rewriting and a mentor would be extremely helpful, besides the fact that I do not like to be a lone programmer. I am also interested in open source projects.
+* **Roberto Rizzo** ([github](https://github.com/qrob)) - Junior Developer strongly interested in learning and/or improve in interactive graphics programming, OOP, design patterns, best practices, frameworks, TDD, Agile, GIT, LAMP and MEAN stacks. Now in particularly I need to expertise in ZF2 and Symfony, Web services (REST, SOAP) and URL Rewriting and a mentor would be extremely helpful, besides the fact that I do not like to be a lone programmer. I am also interested in open source projects.
 
 
 
