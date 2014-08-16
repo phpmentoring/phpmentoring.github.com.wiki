@@ -1008,6 +1008,8 @@ I've been creating web apps with PHP for the last 4 years, mostly in Paris/Franc
 
 * **Roberto Rizzo** ([github](https://github.com/qrob)) - Junior Developer strongly interested in learning and/or improve in interactive graphics programming, OOP, design patterns, best practices, frameworks, TDD, Agile, GIT, LAMP and MEAN stacks. Now in particularly I need to expertise in ZF2 and Symfony, Web services (REST, SOAP) and URL Rewriting and a mentor would be extremely helpful, besides the fact that I do not like to be a lone programmer. I am also interested in open source projects.
 
+Zachary Green ([email](emailto: zachjamesgreen@gmail.com), [twitter](https://twitter.com/Criddles_Mcgee), [github](https://github.com/zachjamesgreen)) - I am a US sailor trying to gain skills for when my contract ends. My wife is an awesome front-end developer am I want to compliment her skills by learning backend development. I have a basic knowledge of php. I have use online resources like Treehouse, Codecademy, Lynda, and others. I want to take what I know and be able to apply in usefully. I realized the need to learn php when I started a project on building a photography website and the ease of using databases. I would be happy to be able to gain whatever I can be it php or otherwise.
+
 
 
 ## Currently Paired
