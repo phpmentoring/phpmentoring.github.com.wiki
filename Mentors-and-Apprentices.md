@@ -170,6 +170,9 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
+* James Johnson excellentingen or jsam84 ([github](https://github.com/excellentingenuity)) - I am mainly a self taught developer (with a few CS courses from College) working in multiple languages but mainly with PHP in webdev. I need someone who can guide and teach mainly in application architecture/design and also the use of design patterns so that I can develop maintainable apps.
+
+
 * Allan Joseph Cagadas ([github](https://github.com/paparts) or [twitter](https://twitter.com/tux644)) - I have been wrestling with PHP for 5 years.  I had stumbled with "copy paste re-structure" code with smarty for 2 years, codeigniter for more than a year and lately with laravel.  I need some guidance in code architecture,  design patterns, optimization and TDD.  I am based in Singapore.  
 
 * **Andreas Lindeboom** ([github](https://github.com/andreaslindeboom/)) - 
