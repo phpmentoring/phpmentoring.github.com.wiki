@@ -1016,6 +1016,8 @@ I've been creating web apps with PHP for the last 4 years, mostly in Paris/Franc
 * **Shad Mickelberry** (shad [twitter](https://twitter.com/tradshad), [github](https://github.com/ShadMickelberry)) - I have been interested in technology my whole life but only started in the industry about 2 years ago. I am pretty much a one man tech department at my company and rarely have the opportunity to bounce ideas off of other developers. In my free time I enjoy working on applications for my own use and websites for friends (example http://bowerscoaching.com using Twitter Bootstrap framework). On my day job most of my development is on our SugarCRM instance which I manage.
 Since I work alone I haven't had the chance to work with Git as much as I'd like so that is definitely one aspect I would like to improve. Also interested in improving proficiency on LAMP environments, using jQuery in applications, OOP, and starting to work with frameworks. Really excited about learning.
 
+* Joan Boixadós (mezod [twitter](https://twitter.com/mezood), [github](https://github.com/mezod)) Done a little bit of everything but not enough of anything. My goal is to be able to entirely code a web application, from backend to frontend as well as design it. I have a certain preference for frontend/deisgn/ux but I really want to understand the whole cycle. For this purpose I came up with a very simple web app idea to hopefully complete it on my own, but with the help and guidance of someone more experimented. I suffer from analysis paralysis so hopefully I'll also improve in the way of getting dirty with code. For the project I intend to use the following: Backend (MongoDB, Silex (PHP), REST API), Frontend (Backbone.js, Marionette.js, Underscore.js, Require.js, jQuery, Grunt, Bower, CSS3, LESS, Bootstrap). This project is simple but at the same time very ambitious considering my current knowledge so any help is very welcome!
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
@@ -1067,3 +1069,4 @@ Since I work alone I haven't had the chance to work with Git as much as I'd like
 * martynthewolf (mentor) / wanmore (apprentice) - Testing, architecture, security, other topics of interest
 * deadlugosi (mentor) / serafino corriero - Seraph63 - (apprentice) - All about PHP
 * elazar (mentor) / ericcch (apprentice) - PHP, Best practices, Clean Code, OOP, Design Patterns
+* elazar (mentor) / mezod (apprentice) - General web app development guidance
