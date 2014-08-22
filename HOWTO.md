@@ -3,7 +3,7 @@
 Mentoring is not too dissimilar from dating. Which makes PHPMentoring a bit like a dating service. Like dating, mentoring and being mentored is a relationship between people. Both parties have expectations in what they will get out of the relationship and what they have to offer. The relationship between mentor and apprentice is not one way, the mentor will also learn much.
 
 ## Finding a Mentor or Apprentice
-* Add yourself to [the mentor and apprentice listings](Mentors-and-Apprentices), consider that it is not to dissimilar from a dating profile as you are finding someone to work together with.
+* Add yourself to [the mentor and apprentice listings](Mentors-and-Apprentices), consider that it is not too dissimilar from a dating profile as you are finding someone to work together with.
  * Contact information. It is difficult to find or be found if you have no method of contacting you. **NOTE** that this is a public site and may very well be indexed on google or bing for the general public to see.
  * For potential apprentices explain what you are seeking to learn.
  * For potential mentors explain what you hope to instruct others in.
