@@ -170,8 +170,13 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
-* James Johnson excellentingen or jsam84 ([github](https://github.com/excellentingenuity)) - I am mainly a self taught developer (with a few CS courses from College) working in multiple languages but mainly with PHP in webdev. I need someone who can guide and teach mainly in application architecture/design and also the use of design patterns so that I can develop maintainable apps.
+* **Andy Hoebeke** ([github](https://github.com/ahoebeke/), [linkedin](https://www.linkedin.com/profile/view?id=27051062)) - 
+Hi :) I am an 'intermediate' web developer. Have been working freelance for the past 2 years, perfectioning my HTML/CSS skills and getting a bit familiar with javascript and jQuery (but not much). CS Bachelor, I easily picked up PHP/MySQL/Ajax, but never had a big project to work on. Recently started looking for stable web dev job, so I can finally specialize and be more serious about (web) development. I just got a job in HK (I'm from Belgium), as PHP/Drupal dev. I've never worked with Drupal (Wordpress experience not much help) and not very familiar with PHP beyond the basic MySQL/Ajax-related stuff. Good C++ foundations from Uni do help with learning new stuff though. Currently picking up Angularjs, looking a bit into Nodejs as well.
+But I'm looking for a PHP mentor (if Drupal possible too, awesome). Not a teacher, just a mentor. Point out what kind of exercise I could work on; glance at my code, point out stuff I should learn or improve; offer guidance about what to learn/improve next and help me see my mistakes. Also, importantly, help me get a little push so that I'm not stuck in indecision.
+I'm passionate, motivated, learn easily and have free time.. Just get stuck in researching things and trying to decide how to start. 
+In exchange for your help, I can offer friendship, a place to crash in HK, and I wouldn't mind working on tasks that can help you if it helps me practice and improve :)
 
+* James Johnson excellentingen or jsam84 ([github](https://github.com/excellentingenuity)) - I am mainly a self taught developer (with a few CS courses from College) working in multiple languages but mainly with PHP in webdev. I need someone who can guide and teach mainly in application architecture/design and also the use of design patterns so that I can develop maintainable apps.
 
 * Allan Joseph Cagadas ([github](https://github.com/paparts) or [twitter](https://twitter.com/tux644)) - I have been wrestling with PHP for 5 years.  I had stumbled with "copy paste re-structure" code with smarty for 2 years, codeigniter for more than a year and lately with laravel.  I need some guidance in code architecture,  design patterns, optimization and TDD.  I am based in Singapore.  
 
