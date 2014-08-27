@@ -1024,6 +1024,9 @@ Since I work alone I haven't had the chance to work with Git as much as I'd like
 
 * Joan Boixadós (mezod [twitter](https://twitter.com/mezood), [github](https://github.com/mezod)) Done a little bit of everything but not enough of anything. My goal is to be able to entirely code a web application, from backend to frontend as well as design it. I have a certain preference for frontend/deisgn/ux but I really want to understand the whole cycle. For this purpose I came up with a very simple web app idea to hopefully complete it on my own, but with the help and guidance of someone more experimented. I suffer from analysis paralysis so hopefully I'll also improve in the way of getting dirty with code. For the project I intend to use the following: Backend (MongoDB, Silex (PHP), REST API), Frontend (Backbone.js, Marionette.js, Underscore.js, Require.js, jQuery, Grunt, Bower, CSS3, LESS, Bootstrap). This project is simple but at the same time very ambitious considering my current knowledge so any help is very welcome!
 
+* **Gerdi Budi** (gerdibs, [github](https://github.com/gerdi), [email](mailto:gerdibs@gmail.com), [twitter](http://www.twitter.com/gerdibs) ) - I'm a Junior Developer and Looking for a mentor to assign me some tasks and review my code to improve my coding skills. I think i have been writing what I believe now is called Legacy code, So I really need to update my understanding on many topics like Design Pattern, OOP, TDD, Application Architecture, Project Workflow, Git and Best Practices.
+
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
