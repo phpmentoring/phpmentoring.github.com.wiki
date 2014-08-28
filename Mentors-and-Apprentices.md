@@ -44,7 +44,7 @@ Once you have added yourself to the list, take a look through the list to see if
 
 * Kannan Rajendiran (kannanru, [github](https://github.com/kannanru)) - I would be glad to help someone who are struggling to get some mentor. I have 7+ years of experience in web development. Currently leading 6 members of team as a Team Lead/System Architect. I could help some to pick right technology for their project. Familiar in architecting the software. Technologies: HTML5, PHP, Code Igniter, Zend Framework. 
 
-* Kyle Hudson (kylehudson, [github](https://github.com/kylejmhudson), [email](hello@kylehudson.co.uk)) - Eight years of professional application development. Accepting developers of all levels looking for guidance in PHP, OOP, design patterns, TDD, web application architecture, git, jQuery, Frameworks (Zend, CodeIgniter, Laravel), MySQL, MongoDB, scalable applications and distributed systems. Consult on anything cloud or security related. __ Based in the United Kingdom __
+* Kyle Hudson (kylehudson, [github](https://github.com/kylejmhudson), [email](hello@kylehudson.co.uk)) - Eight years of professional application development. Accepting developers of all levels looking for guidance in PHP, OOP, design patterns, TDD, web application architecture, git, jQuery, Frameworks (Zend, CodeIgniter, Laravel), MySQL, MongoDB, scalable applications and distributed systems. Consult on anything cloud or security related. **Based in the United Kingdom**
 
 * ~~Ole Aass (oaass, [github](https://github.com/oaass)). Interested in helping developers who want's to learn the actual PHP language and not just frameworks. I have been working with PHP and MySQL for over a decade.~~
 
