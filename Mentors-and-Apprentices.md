@@ -1031,6 +1031,7 @@ Since I work alone I haven't had the chance to work with Git as much as I'd like
 
 * **Gerdi Budi** (gerdibs, [github](https://github.com/gerdi), [email](mailto:gerdibs@gmail.com), [twitter](http://www.twitter.com/gerdibs) ) - I'm a Junior Developer and Looking for a mentor to assign me some tasks and review my code to improve my coding skills. I think i have been writing what I believe now is called Legacy code, So I really need to update my understanding on many topics like Design Pattern, OOP, TDD, Application Architecture, Project Workflow, Git and Best Practices.
 
+* **Dawid Esterhuizen** ([linkedin](http://uk.linkedin.com/in/desterhuizen/), [twitter](https://twitter.com/desterhuizen)) - I am a South African that has been living in the United Kingdom for about 10 years. I have a very wide skill set ranging from PHP, SQL, C++, Java, big data processing using hadoop and quite a few others. I have mostly worked with existing code bases in PHP and although this is an amazing way to learn I am looking to get more than 1 point of view on code. Many of my skills are self taught and I would like some more input on projects that I am attempting. I’m sure I have quite a few skills that might be of interest to any mentor as I have done the stack setup and code for a major MMO(Robocraft).
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
