@@ -178,8 +178,9 @@ I'm a brazilian science computer dude working full-time at an Internet Service P
 I have been doing PHP for almost 5 years. Even working mostly (unfortunately) with legacy code at my job, I still have some understanding about OOP, OOD, MVC, and other fancy names. :)
 I really would like to improve my skills with best practices, writing clean, readable and maintainable code.
 My interest include OOP, OOD, SOLID, design patterns, best practices, MVC, frameworks, testing, new features of PHP, git, MySQL, Apache, Vim, Linux, and so on.
-Besides coding, I would love to improve my english too. So, although my native language is brazilian portuguese, and I can talk, read an write in english pretty good.
-I think we all have something to learn from someone and this project is really amazing for accomplishing that,  also allowing new friendships and making the web a better place.
+Besides coding, I would love to improve my english too. So, although my native language is brazilian portuguese, I can talk, read an write in english pretty good.
+I think we all have something to learn from someone and this project is really amazing for accomplishing that,  also allowing new friendships being made and making the web a better place.
+Thanks a lot everyone!
 
 * **Diego Concha** ([github](https://github.com/diegoconcha),[linkedin](http://www.linkedin.com/in/diegoconcha)) - 
 I'm a Boston-based, budding full-stack web dev interested in web app architecture using JavaScript (NodeJS, Meteor) and PHP (Laravel). I started Fall 2013 by taking an evening Front-End course at [General Assemb.ly](https://generalassemb.ly/education/front-end-web-development) where I learned basic HTML5, CSS3, and JavaScript. From there I've been reading [EloquentJS](http://eloquentjavascript.net/) and have done several of the JS courses at [CodeSchool](https://www.codeschool.com/paths/javascript). I work full-time as a junior full-stack web dev at [Wayfair](http://www.wayfair.com/) using a home-brewed PHP MVC framework. I find that I spend more time reading about frameworks and language features than I do writing code or building apps. I want some guidance as to how to scope toy projects in such a way that I can have small frequent wins and also learn valuable lessons.
