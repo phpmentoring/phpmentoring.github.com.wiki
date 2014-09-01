@@ -174,7 +174,7 @@ I'm UK based, so I am available most evenings and weekends.
 ## Apprentices Currently Accepting Mentors
 
 * **Rod Elias** ([github](https://github.com/chapeupreto), [twitter](https://twitter.com/chapeupreto)) - 
-I'm a brazilian science computer dude working full-time at an Internet Service Provider performing tasks envolving network administrator, linux/freebsd administration and, of course, PHP coding. :)
+I'm a brazilian science computer student working full-time at an Internet Service Provider performing tasks envolving network administrator, linux/freebsd administration and, of course, PHP coding. :)
 I have been doing PHP for almost 5 years. Even working mostly (unfortunately) with legacy code at my job, I still have some understanding about OOP, OOD, MVC, and other fancy names. :)
 I really would like to improve my skills with best practices, writing clean, readable and maintainable code.
 My interest include OOP, OOD, SOLID, design patterns, best practices, MVC, frameworks, testing, new features of PHP, git, MySQL, Apache, Vim, Linux, and so on.
