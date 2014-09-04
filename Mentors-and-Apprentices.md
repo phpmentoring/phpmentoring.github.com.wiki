@@ -1046,6 +1046,8 @@ Since I work alone I haven't had the chance to work with Git as much as I'd like
 
 * **Aaron Jackson** ([github](https://github.com/aaronjcksn), [twitter](https://twitter.com/aaronjcksn), [email](mailto:aaron@aaronjcksn.net) - I have a very strong interest in PHP. I am currently a Web Developer at a company called Red8 Interactive. Were I am on a team of developers that build sites in WordPress. I really like WordPress but I would like to take my understanding of PHP much further. I'd like to be able to build my own apps by hand. So now I am really nailing down the fundamentals and building on top of that. I will get to my 10000+ hrs of coding one way or another. It would be great to have someone there I could ask questions and help guide me on my journey. I am open to all frameworks since I read that it is good to try them all before making a decision to which one I will use on a daily bases. I have a very strong work ethic, so I don't mind putting in hrs to learn something new. I'd like to learn more about OOP, Best Practices, Security, Frameworks, and Design Patterns. 
 
+* **anomander** (hostyle, [github](https://github.com/hostyle)) - jack of all trades, pretty useless at many of them. apparently OOP is a lot of fun - I would like more fun in my life. 
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
