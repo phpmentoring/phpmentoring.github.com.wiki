@@ -175,6 +175,12 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
+* **Nilamkumar Patel** ([github](https://github.com/pateln54), [twitter](https://twitter.com/nilamkumarpatel)) - 
+I'm a web application developer mainly working in WordPress for last 3 years and want to learn corePHP and frameworks :)
+I feel corePHP and frameworks are for developers and programmers and I have experienced that working with wordpress and other CMS over 3 years that I lack basic fundamentals a lot, OOP is no where in that. :)
+I want to improve my skills and work on development part rather than setting up ready made themes and concepts where there is very little to do with real coding part.
+I also want to work for my community and a project in my mind for last few years to work on but lacking the skills I couldn't take it farther.
+
 * **Rod Elias** ([github](https://github.com/chapeupreto), [twitter](https://twitter.com/chapeupreto)) - 
 I'm a brazilian science computer student working full-time at an Internet Service Provider performing tasks envolving network administrator, linux/freebsd administration and, of course, PHP coding. :)
 I have been doing PHP for almost 5 years. Even working mostly (unfortunately) with legacy code at my job, I still have some understanding about OOP, OOD, MVC, and other fancy names. :)
