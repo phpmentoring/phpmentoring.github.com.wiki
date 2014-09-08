@@ -175,6 +175,9 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
+* **Max Heckel** (okawei [github](https://github.com/maxheckel), [website](http://maxheckel.me) - 
+I've been creating web applications for around 5 or 6 years now.  I've been mostly working the startup scene and started the company I've been working for currently for about 2 years.  I'd love to get a mentor who can help me get more well versed in PHP, mostly because I've been flying solo for a scary amount of time now (and I've heard some horror stories).
+
 * **Nilamkumar Patel** ([github](https://github.com/pateln54), [twitter](https://twitter.com/nilamkumarpatel)) - 
 I'm a web application developer mainly working in WordPress for last 3 years and want to learn corePHP and frameworks :)
 I feel corePHP and frameworks are for developers and programmers and I have experienced that working with wordpress and other CMS over 3 years that I lack basic fundamentals a lot, OOP is no where in that. :)
