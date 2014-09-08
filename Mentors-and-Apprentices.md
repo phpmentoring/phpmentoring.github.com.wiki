@@ -1025,7 +1025,7 @@ Thanks for the opportunity! :)
 
 * Bruno Caetano (bruno2c, [github](https://github.com/bruno2c)) - I'm a self-motivated learner and working with PHP for 3 years. Now I want to improve my skills with Design Patterns, Web Services' design and application's architecture.
 
-* Cristian Toffanin (ctoffanin, [github](https://github.com/ctoffanin), [twitter](https://twitter.com/ctoffa9)) - I'm a self-taught back-end PHP webdeveloper. I started developing with PHP about 7 years ago, for a few years I mostly worked with Joomla, Drupal and Wordpress. I used Java for a couple of years and since 3 years I'm back on PHP.
+* Cristian Toffanin (ctoffanin, [github](https://github.com/ctoffanin), [twitter](https://twitter.com/ctoffann)) - I'm a self-taught back-end PHP webdeveloper. I started developing with PHP about 7 years ago, for a few years I mostly worked with Joomla, Drupal and Wordpress. I used Java for a couple of years and since 3 years I'm back on PHP.
 In those 3 years I worked with Kohana, a bit of Zend 1 and a bit of Yii.
 My Goal is to improve and learn more about clean code and best practices, design patterns, OOD and web app design/architecture, code maintainability, TDD and acceptance tests, API design and packages design.
 Located in The Netherlands, UTC/GMT +2:00
