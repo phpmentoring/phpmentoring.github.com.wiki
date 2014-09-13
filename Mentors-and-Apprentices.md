@@ -175,7 +175,7 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
-* Rick Scott (bigroddy, [github](https://github.com/bigroddy)) - I have been working in web application development for 8 or 9 years now, mainly in .Net.  I have some knowledge of PHP, and want to expand my skills/knowledge to be able to build applications using best practices/standards, including environment set up and optimization.
+* Rick Scott (bigroddy, [github](https://github.com/bigroddy)) - I have been working in web application development for 8 or 9 years now, mainly in .Net.  I have some knowledge of PHP, and want to expand my skills/knowledge to be able to build applications using best practices/standards, including environment set up and optimization.  I'm in Ontario, Canada (GMT - 5:00).
 
 * Jeff Udall (azwebdev [github](https://github.com/azwebdev)) - I've recently completed a university program in web development and I'm looking for a bridge from the basic PHP I learned there to skills to be employed as PHP developer. I'm seeking a mentorship in PHP best practices, OOP and MVC and why and how to implement them in web development. 
 
