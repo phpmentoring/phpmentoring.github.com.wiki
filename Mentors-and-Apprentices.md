@@ -1116,3 +1116,4 @@ Since I work alone I haven't had the chance to work with Git as much as I'd like
 * deadlugosi (mentor) / serafino corriero - Seraph63 - (apprentice) - All about PHP
 * elazar (mentor) / ericcch (apprentice) - PHP, Best practices, Clean Code, OOP, Design Patterns
 * elazar (mentor) / mezod (apprentice) - General web app development guidance
+* geeh (mentor) / ctoffanin (apprentice) - OOP, unit testing, app design
