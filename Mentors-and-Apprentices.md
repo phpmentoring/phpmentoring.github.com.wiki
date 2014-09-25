@@ -1062,7 +1062,9 @@ Since I work alone I haven't had the chance to work with Git as much as I'd like
 
 * **Joseph M. Matembu** (https://github.com/jmatembu) - I am looking for a mentor in PHP to take me through from Beginner level to an advanced level. I have already been playing around with PHP, laravel together with MySQL, HTML and CSS but only have grasped a few concepts. I will greatly appreciate a mentor that will steer me to the right direction to learn PHP with Laravel. I promise to be committed and be as interactive as possible.
 
-* **Juan Carrillo** (https://github.com/jrcscarrillo) - Hello mentors, I am a very passionate programmer. I am having issues with one of my projects. This project must use 4 web service methods, and signing xml business documents with xmldsig.  
+* **Juan Carrillo** (https://github.com/jrcscarrillo) - Hello mentors, I am a very passionate programmer. I am having issues with one of my projects. This project must use 4 web service methods, and signing xml business documents with xmldsig.
+
+* **Danny Wilson** ([twitter] (https://twitter.com/iamdannywilson), [github](https://github.com/dannywilson), [linkedin](http://uk.linkedin.com/in/iamdannywilson/)) - After leaving uni with CS degree I've been working on commercial projects for the last 2-3 years, mainly theme-ing CMS builds and custom plugins (Wordpress+Joomla). I work from home in a rural area in the North East of Scotland, I am the sole, full-stack developer for the agency I work at and want to break the routine up and learn more. I've been using Laravel and TDD on some side projects to try and get a better understanding. I am looking for someone that could help with continued learning, I'm not looking to be spoon fed, just someone to point me in the right direction and bounce ideas off.
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
