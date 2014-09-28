@@ -141,8 +141,6 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 * Beth Tucker Long (e3betht, [github](https://github.com/e3betht)) - I'm looking to help others because so many in the community have helped/inspired me. I teach intro PHP classes, so I am happy to take on a beginner. I'm also always happy to mentor anyone on getting involved in the community and/or starting a user group. I can also help with speaking at conferences or doing technical writing. I am not a framework person, so I won't be much help with that.
 
-* Juan Treminio (jtreminio, [github](https://github.com/jtreminio), [twitter](http://twitter.com/juantreminio)) - I am a developer with a heavy focus on testing, testable code and talking about testing (unit/integration/behavioral using PHPUnit/Behat). I am available for anyone from entry to mid level for mentoring in topics such as OOP, design patterns (MVC, Dependency Injection [DI], Dependency Injection Containers [DIC], Inversion of Control, etc), unit/integration/behavioral testing, setting up a proper development environment (ex: a virtual machine) and what tools make development easier and more enjoyable. Se habla español.
-
 * Xander Guzman (theshadow, [github](https://github.com/theshadow), [twitter](http://twitter.com/theshad0wz)) - I'd be happy to mentor anyone who is interested I have 7 years of software development in a variety of languages and technologies but currently focus in PHP and web services. I have adequate experience in front-end development but really specialize in back-end development.
 
 * Patrick Schwisow (pschwisow, [github](https://github.com/PSchwisow)) - I actually studied Computer Science and am currently a Software Team Leader. I can mentor on OOP, Doctrine ORM, coding standards, code quality, and developer workflow.
@@ -1104,7 +1102,6 @@ Since I work alone I haven't had the chance to work with Git as much as I'd like
 * cgmartin (mentor) / caasjj (apprentice) - Architecture, OOP, best practices
 * john_deery (mentor) / danjswade (apprentice) - All about PHP
 * john_deery (mentor) / kamronb (apprentice) - All about PHP
-* jtreminio (mentor) / 0r1 (apprentice) - All about PHP
 * elazar (mentor) / TerryG (apprentice) - General PHP & assorted topics
 * dragonbe (mentor) / ramsai007 (apprentice) - Zend Framework
 * dragonbe (mentor) / hbeague (apprentice) - Scalable Application architectures and best practices
