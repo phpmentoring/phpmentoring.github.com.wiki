@@ -10,7 +10,7 @@ Where to put my name?
 
 How to put my name?
 
-Use this template to add yourself to the list: ```* <Kodjo Ackah> (<kodjo12345>, [github](https://github.com/<pagelink>)) - <I need a mentor seriously!!!! I want to know php.>```
+Use this template to add yourself to the list: ```* <Kodjo Ackah> (<kodjo12345>, [github](https://github.com/<pagelink>)) - <I need a mentor seriously!!!! I want to know the inner workings of php.I am a Drupal developer hoping to leverage my skills in PHP:OOP. And possibly learn how to use a framework like Symfony2 to have a firm footing in Drupal 8.>```
 
 Once you have added yourself to the list, take a look through the list to see if anyone might be a good match for you. We'll try to match people up, but your best bet is to help yourself.
 
