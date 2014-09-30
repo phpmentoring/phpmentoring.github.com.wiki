@@ -1,0 +1,1 @@
+I am Kodjo Ackah. I have the basics of php. I really don't know what to do going forward. Would you please be my mentor? Please.
