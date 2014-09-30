@@ -1064,7 +1064,7 @@ Since I work alone I haven't had the chance to work with Git as much as I'd like
 
 * **Danny Wilson** ([twitter] (https://twitter.com/iamdannywilson), [github](https://github.com/dannywilson), [linkedin](http://uk.linkedin.com/in/iamdannywilson/)) - After leaving uni with CS degree I've been working on commercial projects for the last 2-3 years, mainly theme-ing CMS builds and custom plugins (Wordpress+Joomla). I work from home in a rural area in the North East of Scotland, I am the sole, full-stack developer for the agency I work at and want to break the routine up and learn more. I've been using Laravel and TDD on some side projects to try and get a better understanding. I am looking for someone that could help with continued learning, I'm not looking to be spoon fed, just someone to point me in the right direction and bounce ideas off.
 
- * ** Kodjo Ackah** (https://github.com/kodjo12345)) - I need a mentor seriously!!!! I want to know the inner workings of php.I am a Drupal developer hoping to leverage my skills in PHP:OOP. And possibly learn how to use a framework like Symfony2 to have a firm footing in Drupal 8.
+ * ** Kodjo Ackah** (Apprentice) (https://github.com/kodjo12345)) - Hello Mentors, I need a mentor seriously!!!! I want to know the inner workings of php.I am a Drupal developer hoping to leverage my skills in PHP:OOP. And possibly learn how to use a framework like Symfony2 to have a firm footing in Drupal 8.
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
