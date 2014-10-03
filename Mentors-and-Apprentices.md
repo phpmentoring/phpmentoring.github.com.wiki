@@ -171,6 +171,8 @@ I'm UK based, so I am available most evenings and weekends.
 
 * **Donald Organ** ([github](https://github.com/dorgan), [twitter](https://twitter.com/dorgan1983), [blog](http://blog.donaldorgan.com/) ) - Web Developer that got started with PHP v 3.2.  I would consider myself a advanced PHP developer.  I have experience with ZF1, Magento, CodeIgnitor and I am the current maintainer of Andromeda, a PHP framework / development tool (http://www.andromeda-project.org)
 
+* **Jason Ragsdale** ([github](https://github.com/jasrags), [twitter](https://twitter.com/jasrags)) - Web Programmer, I have been working with PHP personally since 1997 and living since 2007. I have focused most my career on backend systems. I can help with general PHP and OOP programming as well as the Yii2 framework.
+
 ## Apprentices Currently Accepting Mentors
 * **Bryan Knight** ([twitter] (https://twitter.com/bknightent), [github](https://github.com/blacknight811), [linkedin](http://www.linkedin.com/pub/bryan-knight/96/a6b/80b/)) - I'm a relatively beginner programmer that's self motivated and self taught for the most part. I've taken several courses on teamtreehouse.com in PHP, Font End Dev etc and have a few websites under my belt. I'm working on a larger web application and would like a mentor to help me get unstuck when I hit a roadblock. I'm intersted in learning OOP, design concepts, test driven development and writing clean code.
 
