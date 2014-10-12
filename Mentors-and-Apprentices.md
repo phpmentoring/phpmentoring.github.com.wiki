@@ -445,8 +445,6 @@ So I would be very grateful for a mentor who would like to help me grow and nurt
 
 * Borko (Lojpur, [github](https://github.com/Lojpur)) - Looking for a mentor to improve my PHP
 
-* Oliver Lorton (olorton, [github](https://github.com/olorton)) - I am a freelance website designer and developer and have several years experience of using PHP. I am looking to improve best practice techniques and my OOP knowledge by learning how to implement OOP Patterns properly. I am also very inexperienced with git and ide programming, and would really like to ask someone a ton of questions about those topics and general workflow.
-
 * Christopher Martin (bl00dyg33k, [github](https://github.com/bl00dyg33k)) - Beginner. I have multiple ideas for projects that will eventually find their way to github that require PHP, MySQL, and possibly JS. Self-learning HTML and CSS as well. I'm eager to learn but sometimes it takes time for me to understand certain concepts.
 
 * Peter Meth (mrpmeth, [github](https://github.com/pmeth)) - Would love to pair with senior PHP developers to learn more about building scalable apps and application architecture.  Other specific topics I'd like to learn include Symfony, Vagrant, Puppet, Testing, Backbone.js, APIs, and probably a few other things.
