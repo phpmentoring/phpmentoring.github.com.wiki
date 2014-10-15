@@ -1074,8 +1074,7 @@ Since I work alone I haven't had the chance to work with Git as much as I'd like
 * **Felipe Erazo** (Apprentice) (https://github.com/Ferazo)) - Hello , I am 27 years old programmer currently working in an agency. I live in Santiago - Chile.
 I have a reasonable grip in PHP : OOP (basic),Framework (Codeigniter, Laravel),Security (basic).
 Others Knowledge:HTML,CSS,Javascript / Jquery,Mysql,CMS (Wordpress - Magento) (basic)
-
-- I want learn any topic you think is valuable to learn in PHP and general computer programming.
+I want learn any topic you think is valuable to learn in PHP and general computer programming.
 
 * **Jeremy Law** (Apprentice) ([github](https://github.com/lawjeremy) , [email] (mailto:jeremy@jeremylaw.ca), [twitter] (https://twitter.com/lawjeremy)) - I am an Intermediate Web Developer working at an agency, writing/maintaining Codeigniter and Laravel applications. I am looking for a Mentor to help me reach the next level of my career and really master design patterns and write clean, reusable code in PHP.
 
