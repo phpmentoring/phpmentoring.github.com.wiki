@@ -1072,40 +1072,14 @@ Since I work alone I haven't had the chance to work with Git as much as I'd like
 * **Kodjo Ackah** (Apprentice) (https://github.com/kodjo12345)) - Hello Mentors, I need a mentor seriously!!!! I want to know the inner workings of php.I am a Drupal developer hoping to leverage my skills in PHP:OOP. And possibly learn how to use a framework like Symfony2 to have a firm footing in Drupal 8.
 
 * **Felipe Erazo** (Apprentice) (https://github.com/Ferazo)) - Hello , I am 27 years old programmer currently working in an agency. I live in Santiago - Chile.
+I have a reasonable grip in PHP : OOP (basic),Framework (Codeigniter, Laravel),Security (basic).
+Others Knowledge:HTML,CSS,Javascript / Jquery,Mysql,CMS (Wordpress - Magento) (basic)
+
+- I want learn any topic you think is valuable to learn in PHP and general computer programming.
 
 * **Jeremy Law** (Apprentice) ([github](https://github.com/lawjeremy) , [email] (mailto:jeremy@jeremylaw.ca), [twitter] (https://twitter.com/lawjeremy)) - I am an Intermediate Web Developer working at an agency, writing/maintaining Codeigniter and Laravel applications. I am looking for a Mentor to help me reach the next level of my career and really master design patterns and write clean, reusable code in PHP.
 
 * Dennis Tupas (Apprentice)( [github](https://github.com/denis0826) , [email] (denis0826@gmail.com)) - Hi, I am looking for a mentor  in PHP to take me through from procedural programming to object oriented programming. I'm a front-end developer/wordpress developer for 1 and half years. I really want to improve on how to write clean code, learn more on MYSQL, OOP, MVC, Frameworks, Design Paterns. I'm from Philippines.
-
-I have a reasonable grip in PHP :
-
-- OOP (basic)
-- Framework (Codeigniter, Laravel)
-- Security (basic)
-
-Others Knowledge:
-
-- HTML
-- CSS
-- Javascript / Jquery
-- Mysql
-- CMS (Wordpress - Magento) (basic)
-
-But I still need more reinforcement in various areas.
-
-- OOP (more advanced topics)
-- Unit Testing
-- Cache
-- Design patterns
-- Dependency Injection
-- Advanced use of database
-- Security (more advanced topics)
-- HTTP
-- Handle errors and exceptions
-- Debug
-- Composer
-- Any topic you think is valuable to learn in PHP or general computer programming
-
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
