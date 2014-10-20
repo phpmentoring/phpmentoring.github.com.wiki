@@ -173,7 +173,7 @@ I'm UK based, so I am available most evenings and weekends.
 
 * **Jason Ragsdale** ([github](https://github.com/jasrags), [twitter](https://twitter.com/jasrags)) - Web Programmer, I have been working with PHP personally since 1997 and living since 2007. I have focused most my career on backend systems. I can help with general PHP and OOP programming as well as the Yii2 framework.
 
-* **Ajay S** ([github](https://github.com/ayejay)[twitter](https://twitter.com/ayejayys) - Hi, I have been developing in PHP for past 4 years. I have good enough knowledge of OOPS, design patterns, application architecture, MVC, Frameworks, APIs, Unit Testing, TDD, MySql, Apache. I can be contacted if anybody is looking for help in these topics. I am currently living in India.
+* **Ajay S** ([github](https://github.com/ayejay), [twitter](https://twitter.com/ayejayys)) - Hi, I have been developing in PHP for past 4 years. I have good enough knowledge of OOPS, design patterns, application architecture, MVC, Frameworks, APIs, Unit Testing, TDD, MySql, Apache. I can be contacted if anybody is looking for help in these topics. I am currently living in India.
 
 ## Apprentices Currently Accepting Mentors
 
@@ -1082,7 +1082,7 @@ I want learn any topic you think is valuable to learn in PHP and general compute
 
 * Dennis Tupas (Apprentice)( [github](https://github.com/denis0826) , [email] (denis0826@gmail.com)) - Hi, I am looking for a mentor  in PHP to take me through from procedural programming to object oriented programming. I'm a front-end developer/wordpress developer for 1 and half years. I really want to improve on how to write clean code, learn more on MYSQL, OOP, MVC, Frameworks, Design Paterns. I'm from Philippines.
 
-* **Ajay S** ([github](https://github.com/ayejay)[twitter](https://twitter.com/ayejayys) - Hi, I have been developing in PHP for past 4 years. I have good enough knowledge of OOPS, design patterns, application architecture, MVC, Frameworks, APIs, Unit Testing, TDD, MySql, Apache. I am looking forward to learn more about the under-the-hood things (more specifically about the various language development things being done like php-ng, php7, HipHop etc) so that I can also contribute to the PHP community. I am currently living in India.
+* **Ajay S** ([github](https://github.com/ayejay), [twitter](https://twitter.com/ayejayys)) - Hi, I have been developing in PHP for past 4 years. I have good enough knowledge of OOPS, design patterns, application architecture, MVC, Frameworks, APIs, Unit Testing, TDD, MySql, Apache. I am looking forward to learn more about the under-the-hood things (more specifically about the various language development things being done like php-ng, php7, HipHop etc) so that I can also contribute to the PHP community. I am currently living in India.
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
