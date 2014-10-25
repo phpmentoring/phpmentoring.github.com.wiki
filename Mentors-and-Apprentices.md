@@ -4,8 +4,8 @@ If your email address is not available via your GitHub profile, please leave it 
 
 Where to put my name?
 
-* If you want to BE a mentor add your name to the list of [Mentors Currently Accepting an Apprentice](#mentors-currently-accepting-an-apprentice),
-* If you want to BE an apprentice add your name to the list of [Apprentices Currently Accepting Mentors](#apprentices-currently-accepting-mentors)
+* If you want to be a mentor add your name to the list of [Mentors Currently Accepting an Apprentice](#mentors-currently-accepting-an-apprentice),
+* If you want to be an apprentice add your name to the list of [Apprentices Currently Accepting Mentors](#apprentices-currently-accepting-mentors)
 * If you found a match, add that to the list of [Currently Paired](#currently-paired) mentors and apprentices.
 
 How to put my name?
