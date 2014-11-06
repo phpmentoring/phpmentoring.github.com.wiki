@@ -1088,6 +1088,8 @@ I want learn any topic you think is valuable to learn in PHP and general compute
 
 * **Ajay S** ([github](https://github.com/ayejay), [twitter](https://twitter.com/ayejayys)) - Hi, I have been developing in PHP for past 4 years. I have good enough knowledge of OOPS, design patterns, application architecture, MVC, Frameworks, APIs, Unit Testing, TDD, MySql, Apache. I am looking forward to learn more about the under-the-hood things (more specifically about the various language development things being done like php-ng, php7, HipHop etc) so that I can also contribute to the PHP community. I am currently living in India.
 
+* **Jim H** ([github](https://github.com/jhcorsair)) - I'm just scratching the surface of Web Development...HTML5, PHP, CSS, Jquery, Javascript. Working on the second half of a Certified Web Development certificate: https://learntoprogram.tv/course/certified-web-developer-2/ . What got me hooked? Sitting next to an AS400 programmer and watching him work. I love this stuff. Developed a working Wordpress plugin a while ago (my very first dive into programming). My latest interest is a Bill of Material application using PHP for the aviation overhaul / repair industry. Just starting to get the hang of OOP and would love to spend some quality time with a mentor.
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
