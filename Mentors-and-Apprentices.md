@@ -1042,11 +1042,6 @@ Thanks for the opportunity! :)
 
 * Bruno Caetano (bruno2c, [github](https://github.com/bruno2c)) - I'm a self-motivated learner and working with PHP for 3 years. Now I want to improve my skills with Design Patterns, Web Services' design and application's architecture.
 
-* Cristian Toffanin (ctoffanin, [github](https://github.com/ctoffanin), [twitter](https://twitter.com/ctoffann)) - I'm a self-taught back-end PHP webdeveloper. I started developing with PHP about 7 years ago, for a few years I mostly worked with Joomla, Drupal and Wordpress. I used Java for a couple of years and since 3 years I'm back on PHP.
-In those 3 years I worked with Kohana, a bit of Zend 1 and a bit of Yii.
-My Goal is to improve and learn more about clean code and best practices, design patterns, OOD and web app design/architecture, code maintainability, TDD and acceptance tests, API design and packages design.
-Located in The Netherlands, UTC/GMT +2:00
-
 * **Mark Hearton** ([email](mailto:markhearton@hotmail.com), [github](https://github.com/markhearton)) - I've been working with PHP for around 5 years mainly self taught but also had the luck to work with some very good coders. I've now changed jobs and am continuing to learn, but would really benefit from a mentor that I could bounce ideas off and ensure that my code can be understood by others and I'm not doing anything I shouldn't do! Being self taught I've picked up some do's and don'ts of coding, but would appreciate feedback from someone who knows them all... or some :) I'm concentrating on OO PHP and would like ideas for home projects that I could complete and then the mentor look over (my github is very empty at the moment!). Also any pointers on books, sites or course that would improve me as a developer is all appreciated. From Bristol, UK.
 
 * **Lizanne Fernandez** ([email](mailto:fernandezl-@hotmail.com), [github](https://github.com/Lizanne)) - I've been learning HTML & CSS, with some Javascript/JQuery for the past year and learning PHP in the last 6 months.   I'd really like to improve my overall development skills. I'd appreciate anyone who can give me some good tips, review code with, discuss architectural problems, front end design.. Basically anything that I can learn from and implement the right way! 
