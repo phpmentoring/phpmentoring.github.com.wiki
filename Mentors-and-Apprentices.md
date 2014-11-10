@@ -1143,3 +1143,4 @@ I want learn any topic you think is valuable to learn in PHP and general compute
 * elazar (mentor) / ericcch (apprentice) - PHP, Best practices, Clean Code, OOP, Design Patterns
 * elazar (mentor) / mezod (apprentice) - General web app development guidance
 * geeh (mentor) / ctoffanin (apprentice) - OOP, unit testing, app design
+* DragonBe (mentor) / zombiesplat (apprentice) - Time Travel, Gravity Manipulation, Technomancy, PHPUnit Testing
