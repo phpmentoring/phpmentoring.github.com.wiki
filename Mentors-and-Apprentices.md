@@ -1146,3 +1146,4 @@ I want learn any topic you think is valuable to learn in PHP and general compute
 * elazar (mentor) / mezod (apprentice) - General web app development guidance
 * geeh (mentor) / ctoffanin (apprentice) - OOP, unit testing, app design
 * DragonBe (mentor) / zombiesplat (apprentice) - Time Travel, Gravity Manipulation, Technomancy, PHPUnit Testing
+* Ocramius (mentor) / malukenho (apprentice) - PHP, OOP best practices, Testing, Open Source management
