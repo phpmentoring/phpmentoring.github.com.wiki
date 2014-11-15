@@ -9,7 +9,7 @@ Mentoring is not too dissimilar from dating. Which makes PHPMentoring a bit like
  * For potential mentors explain what you hope to instruct others in.
  * Explain what your current level of knowledge is. For potential apprentices this will establish where to start instruction for the mentor. For potential mentors this will showcase your offerings and help find an appropriate level apprentice.
  * Preferred language and alternatives. Not everyone speaks a language well enough to learn or teach in. If you have preferred languages listed it will set the expectation for both parties and assist in paring people up.
- * General available hours, including timezone. So you can find someone with the same availability as yourself. Along the lines of "Thursday's after 9pm UTC". 
+ * General available hours, including timezone. So you can find someone with the same availability as yourself. Along the lines of "Thursdays after 9pm UTC". 
 * Review [the mentor and apprentice listings](Mentors-and-Apprentices) for someone you believe might be a suitable match and contact them.
 * Be Patient. We all have some semblance of a life and might be busy.
 * Be Prompt. A corollary to the previous one, try to be as prompt as possible getting back to the person that contacted you, they are busy as well and have made the effort to reach out to you.
