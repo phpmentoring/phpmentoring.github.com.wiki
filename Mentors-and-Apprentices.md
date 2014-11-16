@@ -1092,7 +1092,7 @@ I want learn any topic you think is valuable to learn in PHP and general compute
 * **Mahesh Sankhala** ([github](https://github.com/msankhala), [twitter](https://twitter.com/MutantMahesh), [D.O profile](https://www.drupal.org/user/882726)) - I am Drupal developer. I am good in Drupal 6/7 and started learning Drupal 8. I am very comfortable with PHP, HTML5, CSS3, JAVASCRIPT, python. I Can do Design as well as Development. I am familiar with MVC, Design pattern, application architecture, TDD, Mysql, OOPs and much of the web technology required to create a functional and good looking web application. I am also familiar with Nodejs but haven't created any real time application with Nodejs. I am familiar with Several PHP development tools and library like Symfony, Composer, phpcs, phpunit etc. I want to contribute to community and want to be part of any open source project. I want to work with Mentor to improve my skills and grow in career. I want to learn best practice of Development. I am from india. 
 
 * **Ruslan** Valiev (acerrusm, [github](https://github.com/acerrusm), [email](rvaliev22@gmail.com)) - a beginner in PHP and would like to improve my skills the right way. Interested in PHP OOP, PDO, MVC, Symonfy, Zend framework and best practices.
-Currently live in Belgium. 
+Currently live in Belgium.<br/>
 Spoken languages: English, Dutch, Russian. 
 
 ## Currently Paired
