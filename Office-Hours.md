@@ -34,3 +34,4 @@ and writing another app when the mentor match tool isn't even done is not an opt
 | Name       | irc handle| topics|
 | ------------- |-------------| -----|
 |Elizabeth M Smith| auroraeosrose | php-internals, app architecture, sockets, streams, C and C++ |
+|Matthew Turland| elazar | oop, design patterns, testing, web scraping, web services, git, speaking at conferences |
