@@ -99,7 +99,7 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 * Carl Sutton (dogmatic69, [github](https://github.com/dogmatic69)) - Accepting developers of any level interested in PHP, OOP, design patterns, testing, CI, git, MySQL, jQuery, especially CakePHP related.
 
-* Matthew Turland (elazar, [github](https://github.com/elazar)) - Accepting developers of any level interested in PHP, Zend Framework, JavaScript, OOP, design patterns, testing, web scraping, web services, git, speaking at conferences, and other assorted development-related topics.
+* Matthew Turland (elazar, [github](https://github.com/elazar)) - Accepting developers of any level interested in PHP, OOP, design patterns, testing, web scraping, web services, git, speaking at conferences, and other assorted development-related topics.
 
 * Harry Walter (haswalt/versionable, [github](https://github.com/haswalt)) - Accepting those interested in both learning from scrath PHP and those looking to improve their PHP knowledge. I specialize in high performance and scalable applications, test driven development and general PHP community help.I am also to mentor those looking to get into the PHP community and work world that need either a boost of tips for applying themselves to finding the right aspect of PHP for them.
 
