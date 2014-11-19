@@ -12,7 +12,7 @@ It should also help with the problem that several people on the irc channel have
 
 ## Times and Dates
 
-Our first office hours will be Wednesday morning from 8:30-10:30 [EDT](http://www.timeanddate.com/time/zones/edt) and Friday afternoon from 3:00-5:00 [EDT](http://www.timeanddate.com/time/zones/edt)
+Our first office hours will be Wednesday morning from 8:30-10:30AM [Eastern](https://www.google.co.uk/search?hl=en&q=current%20time%20in%20America%2FNew_York) and Friday afternoon from 3:00-5:00PM [Eastern](https://www.google.co.uk/search?hl=en&q=current%20time%20in%20America%2FNew_York)
 
 If you're interested in being a mentor during these time slots - add yourself to the list below and contact auroraeosrose on irc
 
