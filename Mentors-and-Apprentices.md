@@ -173,7 +173,7 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
-* <Brandon Seekins> (<bseekins>, [github](https://github.com/<bseekins>)) - <Hello, my name is Brandon and I'm looking for someone to mentor me. I started web when I was younger and didn't know much about coding so I used a lot of WYSIWYG builders. Then when I was about 24 I learned HTML and CSS. Since then I've been attending college for communications and majoring in Web Media.
+* Brandon Seekins (<bseekins>, [github](https://github.com/<bseekins>)) - <Hello, my name is Brandon and I'm looking for someone to mentor me. I started web when I was younger and didn't know much about coding so I used a lot of WYSIWYG builders. Then when I was about 24 I learned HTML and CSS. Since then I've been attending college for communications and majoring in Web Media.
 
 I'm looking for someone that will help me learn PHP, PDO, OOP, CI, MVC, jQuery and more. I have so many ideas but don't know how to code them. I want to start from the ground up and become a great developer and take my ideas and make them a reality. I enjoy working on skype and using Team Viewer. I'm from Maine, USA I hope someone feels I would be a great match for them. >
 
