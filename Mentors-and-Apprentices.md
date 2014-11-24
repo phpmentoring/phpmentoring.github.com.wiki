@@ -1097,7 +1097,10 @@ I want learn any topic you think is valuable to learn in PHP and general compute
 
 * **Ruslan** Valiev (acerrusm, [github](https://github.com/acerrusm), [email](rvaliev22@gmail.com)) - a beginner in PHP and would like to improve my skills the right way. Interested in PHP OOP, PDO, MVC, Symonfy, Zend framework and best practices.
 Currently live in Belgium.<br/>
-Spoken languages: English, Dutch, Russian. 
+Spoken languages: English, Dutch, Russian.
+
+* **Stephanie Spring** (@StephsaDesigner, [github](https://github.com/StephsaDesigner)) - I started working with PHP when I began developing custom WordPress themes. Currently I have been working towards a Web Developer Certificate where I have taken a class on PHP. I want to learn more abut PHP and expand my skills. Some of the topics I'd like to learn are Drupal, OOP, and different frameworks (Zend, Symfony, Laravel). The PHP community is great and I'm looking forward to being a contributor to it.  
+ 
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
