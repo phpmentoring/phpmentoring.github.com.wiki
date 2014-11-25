@@ -1101,6 +1101,7 @@ Spoken languages: English, Dutch, Russian.
 
 * **Stephanie Spring** (@StephsaDesigner, [github](https://github.com/StephsaDesigner)) - I started working with PHP when I began developing custom WordPress themes. Currently I have been working towards a Web Developer Certificate where I have taken a class on PHP. I want to learn more abut PHP and expand my skills. Some of the topics I'd like to learn are Drupal, OOP, and different frameworks (Zend, Symfony, Laravel). The PHP community is great and I'm looking forward to being a contributor to it.  
  
+* **Ryan Masters** ([twitter](https://twitter.com/tehfinch), [email](alldevallday@gmail.com)) - I have a degree in Computer Science from Clemson University and am currently employed there as well. I thoroughly enjoy using and  building the tools that we use to build applications and I would love to increase my knowledge of building easily configurable, testable, and maintainable applications. I'm fairly new to Github and open source in general, but I want to be able to build things that are used by more people that just my team at work. Any help is greatly appreciated.
 
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
