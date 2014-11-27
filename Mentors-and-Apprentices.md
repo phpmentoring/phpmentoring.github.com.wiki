@@ -1101,6 +1101,8 @@ Spoken languages: English, Dutch, Russian.
  
 * **Ryan Masters** ([twitter](https://twitter.com/tehfinch), [email](alldevallday@gmail.com)) - I have a degree in Computer Science from Clemson University and am currently employed there as well. I thoroughly enjoy using and  building the tools that we use to build applications and I would love to increase my knowledge of building easily configurable, testable, and maintainable applications. I'm fairly new to Github and open source in general, but I want to be able to build things that are used by more people that just my team at work. Any help is greatly appreciated.
 
+* **Tom Stuttard** ([twitter](https://twitter.com/gettroll), [github](https://github.com/tstuttard)) - I have been doing web development for 3 years now using PHP. I am looking to improve at TDD through proper use of unit tests and integration tests. I would also like to learn about Build Automation & Auto Deployment of websites. The reasons for wanting to learn about TDD is because I believe TDD will help improve the quality of my code making it more SOLID, improving my knowledge of Object Oriented Design Patterns and being able to add more features to a site knowing that if a test fails I have broken something. I want to learn about Build Automation & Auto Deployment is to be able to release features quickly. I am hoping it will also lead me to build more scalable applications so I can make release changes to multiple servers and databases. 
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
