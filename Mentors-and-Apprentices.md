@@ -151,7 +151,7 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 * Nicolò Pignatelli ([nicolopigna](https://twitter.com/nicolopigna), [github](https://github.com/nicolopignatelli)) - PHP developer over the past 10 years. I would like to mentor someone and, at the same time, learn along with on any of the following: PHP, Symfony, OOD, design patterns, TDD, AWS, git, Javascript, domain driven design. I'm on CET/CEST.
 
-* Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) - I've been developing for 14 years, 8 of them in PHP. I would like to mentor someone on TDD, CI, Best Practices, career, continuous improvement.
+* ~~ Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) - I've been developing for 14 years, 8 of them in PHP. I would like to mentor someone on TDD, CI, Best Practices, career, continuous improvement.
 
 * Ghislain Rodrigues (padawin, [github](https://github.com/padawin), [website](http://ghislain-rodrigues.fr/en)) - I've been developing since 6 years, professionaly in PHP, but also in Python, JavaScript and C. I like to code until the end of the night and post tips on my website or on Coderwall (among many other things... ;-)). I would like to mentor someone to share my knowledges in the language itself (and in programing in general), about how to write efficient, elegant and maintainable code. And through all that, I also want to learn as well about how to be a better mentor and developer. I'm currently located in London.
 
@@ -174,8 +174,6 @@ I'm UK based, so I am available most evenings and weekends.
 ## Apprentices Currently Accepting Mentors
 
 * **Bishop Bautista** ([github](https://github.com/mladitoklee)) - Hello, my name is Bishop Bautista and live in Reno Nevada, USA. I’d like to find a mentor that is as passionate about sharing their knowledge as I am in learning. I'm completely self taught picking up any good programming books I could find and joined several online training programs i.e. (lynda.com /skillsfeed.com..etc). I'm now a online marketing consultant and front end developer wanting to learn proper php/mysqli programming to become well rounded. As a apprentice I commit to being a learning sponge and pushing myself daily to implement the lessons shared. If there is ever an assignment or project that needs to be done, I will do everything in my power to have it ready and tested before we discuss the next topic. I promise to respect and value your time as I do my own. If you are a professional php developer and enjoy teaching someone that appreciates your time, please contact me for mentoring. Thank you.
-
-* **Brandon Seekins** (bseekins, [github](https://github.com/bseekins), [Twitter](https://twitter.com/bseekinsdev)) Maine, USA - Hello, my name is Brandon and I'm looking for someone to mentor me. I started web when I was younger and didn't know much about coding so I used a lot of WYSIWYG builders. Then I learned some HTML and CSS. Since then I've been attending college for communications and majoring in Web Media. I'm looking for someone that will help me learn PHP, PDO, OOP, CI, MVC, jQuery, SQL and more. I have so many ideas but don't know how to code them. I want to make my ideas into reality. I would like to start from the ground up and become a great developer. I enjoy working on skype and using Team Viewer and other tools to learn. I hope someone feels I would be a great match for them.
 
 * **Tom Campbell** ([HTMLCheats](http://htmlcheats.com),[github](https://github.com/leadola)) - American (Seattle area, GMT-8) interested in creating an open source database-backed relationship visualizer (see what musical instrument company acquired what other company when, for example). Average PHP/JS programmer who wants to be way better. Very interested in best practices and reactive programming. Enough of a full stack dev to shoot myself in the foot, & want to make that situation better too. Expert C & asm programmer who used to develop and sell an in-memory compiler ages ago. I would be a low bandwidth apprentice: my ideal way of working is to study something from every angle I can think of, then ask someone experienced in that particular area very specific questions while working. [email](mailto:leadola@gmail.com.)
 
@@ -1116,7 +1114,7 @@ Spoken languages: English, Dutch, Russian.
 * elazar (mentor) / keelerm84 (apprentice) - Architecture, web services, frameworks
 * elazar (mentor) / conord (apprentice) - Design patterns, best practices, git
 * ramsey (mentor) / jwoodcock (apprentice) - OOP, git, best practices
-* EricHogue (mentor/ wissem (apprentice) - TDD, OOP, PHP architecture 
+* EricHogue (mentor) / wissem (apprentice) - TDD, OOP, PHP architecture 
 * dogmatic69 (mentor) / BigHeadCreations (apprentice) - CakePHP, OOP
 * mfrost503 (mentor) / tyleretters (apprentice) - World Domination
 * tyleretters (mentor) / davidcarlsten (apprentice) - Fundamentals, Web Development, Computer Science
@@ -1157,3 +1155,4 @@ Spoken languages: English, Dutch, Russian.
 * geeh (mentor) / ctoffanin (apprentice) - OOP, unit testing, app design
 * DragonBe (mentor) / zombiesplat (apprentice) - Time Travel, Gravity Manipulation, Technomancy, PHPUnit Testing
 * Ocramius (mentor) / malukenho (apprentice) - PHP, OOP best practices, Testing, Open Source management
+* EricHogue (mentor) / bseekins (apprentice) - PHP, OOP, git 
