@@ -62,7 +62,7 @@ Once you have added yourself to the list, take a look through the list to see if
 
 * **Dennis Kupec** (denniskupec, [github](https://github.com/denniskupec)) - Looking to help out beginner and intermediate developers. I try to keep my code up to some standards. I like to work mostly without frameworks for most small projects. I am familiar with the Laravel framework to some extent.
 
-* Chris Cornutt (enygma, [github](https://github.com/enygma)) - Accepting developers on all levels, beginner to experienced, on topics about PHP or PHP+Javascript combos and web application security. Also available for mentoring on development related topics (testing, deployment, architecture, etc).
+* ~~Chris Cornutt (enygma, [github](https://github.com/enygma)) - Accepting developers on all levels, beginner to experienced, on topics about PHP or PHP+Javascript combos and web application security. Also available for mentoring on development related topics (testing, deployment, architecture, etc).
 
 * Daniel Cousineau (dcousineau, [github](https://github.com/dcousineau)) - Accepting anyone interested in mentoring/advice for conference proposals, speaking, and organizing. Available for quick reviews and sanity checks as well.
 
