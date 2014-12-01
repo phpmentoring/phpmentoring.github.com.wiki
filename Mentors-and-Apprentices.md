@@ -151,7 +151,7 @@ in the areas including, but not limited to, PHP, HTML, CSS, OOP, MySQL, JavaScri
 
 * Nicolò Pignatelli ([nicolopigna](https://twitter.com/nicolopigna), [github](https://github.com/nicolopignatelli)) - PHP developer over the past 10 years. I would like to mentor someone and, at the same time, learn along with on any of the following: PHP, Symfony, OOD, design patterns, TDD, AWS, git, Javascript, domain driven design. I'm on CET/CEST.
 
-* ~~ Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) - I've been developing for 14 years, 8 of them in PHP. I would like to mentor someone on TDD, CI, Best Practices, career, continuous improvement.
+* ~~Eric Hogue (EricHogue, [github](https://github.com/EricHogue)) - I've been developing for 14 years, 8 of them in PHP. I would like to mentor someone on TDD, CI, Best Practices, career, continuous improvement.~~
 
 * Ghislain Rodrigues (padawin, [github](https://github.com/padawin), [website](http://ghislain-rodrigues.fr/en)) - I've been developing since 6 years, professionaly in PHP, but also in Python, JavaScript and C. I like to code until the end of the night and post tips on my website or on Coderwall (among many other things... ;-)). I would like to mentor someone to share my knowledges in the language itself (and in programing in general), about how to write efficient, elegant and maintainable code. And through all that, I also want to learn as well about how to be a better mentor and developer. I'm currently located in London.
 
