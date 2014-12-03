@@ -1161,3 +1161,4 @@ Spoken languages: English, Dutch, Russian.
 * DragonBe (mentor) / zombiesplat (apprentice) - Time Travel, Gravity Manipulation, Technomancy, PHPUnit Testing
 * Ocramius (mentor) / malukenho (apprentice) - PHP, OOP best practices, Testing, Open Source management
 * EricHogue (mentor) / bseekins (apprentice) - PHP, OOP, git 
+* elazar (mentor) / elstamey (apprentice) - OOP, design patterns
