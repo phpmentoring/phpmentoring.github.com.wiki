@@ -1138,6 +1138,7 @@ Spoken languages: English, Dutch, Russian.
 * nilamdoctor (mentor) / praveenbhat (apprentice) - PHP basics along with CakePHP.
 * jmather (mentor) / coderabbi (apprentice) - Object-Oriented PHP, Architecture & Design Patterns
 * mfrost (mentor) / coderabbi (apprentice) - Test-Driven Development
+* coderabbi (mentor) / bygreenes (apprentice) - Object-Oriented PHP, Laravel
 * dragonbe (mentor) / nicolasiugo (apprentice) - Quality Assurance, Unit Testing, Continuous Integration and PSR standards
 * jcarouth (mentor) / wallylawless (apprentice) - OOP, TDD, Architecture
 * cgmartin (mentor) / caasjj (apprentice) - Architecture, OOP, best practices
