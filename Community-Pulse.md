@@ -26,3 +26,7 @@ Jacob Mather, IRC: jmather, Blog: [It's Majax][its_majax], Twitter: [@thejmather
 Eric Hogue, IRC: EricHogue, Blog: [erichogue.ca][erichogue], Twitter: [@ehogue][twitter_ehogue]
 [erichogue]: http://erichogue.ca/
 [twitter_ehogue]: https://twitter.com/ehogue
+
+Yitzchok Willroth, IRC: coderabbi, Blog: [coderabbi.gihub.io][coderabbi], Twitter: [@coderabbi][twitter_coderabbi]
+[coderabbi]: http://coderabbi.gihub.io/
+[twitter_coderabbi]: https://twitter.com/coderabbi
