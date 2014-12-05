@@ -1103,6 +1103,9 @@ Spoken languages: English, Dutch, Russian.
 
 * **Kobus Myburgh** ([twitter](https://twitter.com/Impero_Consult), [github](https://github.com/bliksempie)) - I have been a developer for over 15 years now, but as with many developers, you get stuck into a rut of things you know and do well, and sometimes just do not move on with the times accordingly. I can most likely develop almost anything you want in Code Igniter, and even in procedural style PHP coding I can do quite my fair share of magic. I am coding with security in mind, and I protect my code well in general. I do the basics right, so any looming security hole is very unlikely. But here is where my problem comes in: How do I code with scalability in mind? How do I code OOP like a boss? With both of these, I do not even know where to start in terms of a popular framework. I can start from scratch with OOP, but I would like to understand these concepts how they are used in Laravel and other popular frameworks, because I do not want to re-invent the wheel by writing my own framework from scratch. I am not sure what I need to get there, but maybe someone here knows...
 
+* **Antonis Kamamis** ([twitter](http://twitter.com/pixel_grid), [github](https://github.com/pixelgrid))
+I consider my self self taught even though i went to an engineering university, from which i dropped off eventually. I 'accidentally' found a job related to programming. I struggle with learning how to write well structured code even though i can solve the problebs that are presented. Trying to achieve 'enlightment' im experimenting with a handfull of programming languages
+
 ## Currently Paired
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
