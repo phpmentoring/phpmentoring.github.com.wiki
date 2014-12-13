@@ -1124,7 +1124,10 @@ Spoken languages: English, Dutch, Russian.
 * **Antonis Kamamis** ([twitter](http://twitter.com/pixel_grid), [github](https://github.com/pixelgrid))
 I consider my self self taught even though i went to an engineering university, from which i dropped off eventually. I 'accidentally' found a job related to programming. I struggle with learning how to write well structured code even though i can solve the problebs that are presented. Trying to achieve 'enlightment' im experimenting with a handfull of programming languages
 
-## Currently Paired
+* **Theo Kouzelis** ([@tkouzelis](https://twitter.com/tkouzelis), [github](https://github.com/TheoKouzelis))
+I have got 6 years of commercial experiance as a LAMP stack developer. I would like to learn how to improve my PHP code with TDD/BDD.
+
+## Currently Paired 
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
