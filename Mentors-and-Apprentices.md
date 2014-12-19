@@ -1127,7 +1127,7 @@ I consider my self self taught even though i went to an engineering university, 
 * **Theo Kouzelis** ([@tkouzelis](https://twitter.com/tkouzelis), [github](https://github.com/TheoKouzelis))
 I have got 6 years of commercial experiance as a LAMP stack developer. I would like to learn how to improve my PHP code with TDD/BDD.
 
-* **Nana Owusu** ([@nanaowusunyamekye](https://twitter.com/nanaowusu4), [github](https://github.com/nanaowusunyamekye))
+* **Nana Owusu** ([@nanaowusu4](https://twitter.com/nanaowusu4), [github](https://github.com/nanaowusunyamekye))
 I am a beginner web developer from Ghana. Taught myself HTML and CSS and recently just started back-end development using PHP. I would like some help in getting to know and code PHP better. Any help will be greatly appreciated. Thank y'all. Looking forward to meeting someone.
 
 ## Currently Paired 
