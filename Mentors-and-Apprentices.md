@@ -179,6 +179,9 @@ I'm UK based, so I am available most evenings and weekends.
 ## Apprentices Currently Accepting Mentors
 
 * * *
+
+* **Bill Condo** (mavrck, [github](https://github.com/mavrck), [twitter](https://twitter.com/mavrck), [web](http://billcondo.com)) - Seeking a mentor for public speaking, conference proposals, technical writing, and community building. I’ve been a long time web developer but now I’d like to improve my communication skills in order to share my knowledge.
+
 * **Loreto E. Torres** (towers1209, [github](https://github.com/towers1209), [twitter](https://twitter.com/Loreto_E_Torres)) - I am from New Jersey, USA. I graduated with **B.S. Electronics and Communications Engineering / CompSci** with background in C, C++, and Java with much of my career focused in software QA/Test and technical writing after a stint in software design and coding. Currently, I am transitioning to web app development.
 
     I learned about this PHP mentoring organization through a local PHP meetup group (http://shorephp.org). I am a beginner in PHP and would like to learn and improve my web application development skills the best way possible.  
