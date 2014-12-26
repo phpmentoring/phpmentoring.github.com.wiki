@@ -1135,6 +1135,8 @@ I have got 6 years of commercial experiance as a LAMP stack developer. I would l
 * **Nana Owusu** ([@nanaowusu4](https://twitter.com/nanaowusu4), [github](https://github.com/nanaowusunyamekye))
 I am a beginner web developer from Ghana. Taught myself HTML and CSS and recently just started back-end development using PHP. I would like some help in getting to know and code PHP better. Any help will be greatly appreciated. Thank y'all. Looking forward to meeting someone.
 
+* <Gabriel Barrios> ((https://github.com/gbarriosf)) - <I'm an intermediate programmer with no much experience in PHP development, but I'm very interested in become an expert user of this programming language. Looking forward to meeting someone.>
+
 ## Currently Paired 
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
