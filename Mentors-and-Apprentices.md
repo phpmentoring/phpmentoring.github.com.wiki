@@ -1137,7 +1137,8 @@ I am a beginner web developer from Ghana. Taught myself HTML and CSS and recentl
 
 * <Gabriel Barrios> ((https://github.com/gbarriosf)) - <I'm an intermediate programmer with no much experience in PHP development, but I'm very interested in become an expert user of this programming language. Looking forward to meeting someone.>
 
-* <Gedion Woldeselassie> ((https://github.com/gedion)) - <I am a web application developer with Java background. I am migrating to PHP and in need of a mentor.>
+* **Gedion Woldeselassie** ([github](https://github.com/gedion))
+I am a web application developer with Java background. I am migrating to PHP and in need of a mentor. At the moment, I am going through http://www.phptherightway.com/#phpdoc doc to get myself started. I am a TDD enthusiast. 
 
 ## Currently Paired 
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
