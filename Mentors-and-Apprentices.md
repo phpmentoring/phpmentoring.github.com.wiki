@@ -1145,7 +1145,7 @@ Specializing in Object Oriented Design and Analysis with extensive experience in
 life cycle of the software design process including requirements definition, prototyping,
 proof of concept, design, interface implementation, testing and maintenance.
 
-* **Clement Cole** ([github](https://github.com/clementcole), [twiter(https://twitter.com/clement_cole)) -I just started programming in PHP, javascript, html5, css and jquery since last 2 months. I have over 5years experience with c/c++, java, matlab and visio basic. Always wanted to learn more about web application development, and I think pairing up with a mentor in the field of PhP, javascript, HTML5, CSS and jquery will help me improve on my skills. I'm very interested in creating rich, user friendly(highly interactive),and highly secured web application.    
+* **Clement Cole** ([github](https://github.com/clementcole), [twiter](https://twitter.com/clement_cole)) -I just started programming in PHP, javascript, html5, css and jquery since last 2 months. I have over 5years experience with c/c++, java, matlab and visio basic. Always wanted to learn more about web application development, and I think pairing up with a mentor in the field of PhP, javascript, HTML5, CSS and jquery will help me improve on my skills. I'm very interested in creating rich, user friendly(highly interactive),and highly secured web application.    
 
 ## Currently Paired 
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
