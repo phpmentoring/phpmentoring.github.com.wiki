@@ -1145,6 +1145,9 @@ Specializing in Object Oriented Design and Analysis with extensive experience in
 life cycle of the software design process including requirements definition, prototyping,
 proof of concept, design, interface implementation, testing and maintenance.
 
+** Clement Cole, Clementacole75@gmail.com/ (github == > https://github.com/clementcole)-
+I just started programming in PHP and so far so good. I will love to have a mentor that works with php, jquery/java scripts in terms of building interactive, graphics based web design. I have 5 years of experience with c/c++, matlab and java. Just started learning html, css and javascript. I also want to learn how to use git.    
+
 ## Currently Paired 
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
