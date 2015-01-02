@@ -180,6 +180,8 @@ I'm UK based, so I am available most evenings and weekends.
 
 * * *
 
+* **Greg Militello** (awildeep, [github](https://github.com/awildeep), [twitter](https://twitter.com/awildeep)) - I am PHP developer (since 2000) with experience working in Symfony, Symfony2, ZendFramework, CodeIgniter, Cake, and several custom frameworks.  I have been building large scale websites for various USA based service industries since 2002.  I have a lot of interest in PostgreSQL, but as for this mentoring program I am looking to get involved in PHP documentation, and into the internals themselves.
+
 * **Bill Condo** (mavrck, [github](https://github.com/mavrck), [twitter](https://twitter.com/mavrck), [web](http://billcondo.com)) - Seeking a mentor for public speaking, conference proposals, technical writing, and community building. I’ve been a long time web developer but now I’d like to improve my communication skills in order to share my knowledge.
 
 * **Loreto E. Torres** (towers1209, [github](https://github.com/towers1209), [twitter](https://twitter.com/Loreto_E_Torres)) - I am from New Jersey, USA. I graduated with **B.S. Electronics and Communications Engineering / CompSci** with background in C, C++, and Java with much of my career focused in software QA/Test and technical writing after a stint in software design and coding. Currently, I am transitioning to web app development.
