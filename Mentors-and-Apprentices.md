@@ -1151,6 +1151,8 @@ proof of concept, design, interface implementation, testing and maintenance.
 
 * **Clement Cole** ([github](https://github.com/clementcole), [twiter](https://twitter.com/clement_cole)) -I just started programming in PHP, javascript, html5, css and jquery since last 2 months. I have over 5years experience with c/c++, java, matlab and visio basic. Always wanted to learn more about web application development, and I think pairing up with a mentor in the field of PhP, javascript, HTML5, CSS and jquery will help me improve on my skills. I'm very interested in creating rich, user friendly(highly interactive),and highly secured web application.    
 
+```* <Dave Orian> ([github](https://github.com/daveorian) - <Hi! I'm interested in making a website with my own two hands over the next two weeks, but I would love to have a tutor. I am interested in hiring someone to help me out here -- if you think this is a good fit for you please email 11185d@gmail.com and let me know what your hourly rate is. My skill level: HTML/CSS - Beginner/Intermediate (I can put together a website, I believe) JQuery - Beginner. Just finished the first part of the 3-part series on Codecademy. Thanks and I hope to hear from you!>```
+
 ## Currently Paired 
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
