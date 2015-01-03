@@ -180,6 +180,8 @@ I'm UK based, so I am available most evenings and weekends.
 
 * * *
 
+* **Erica Hughes** ([github](https://github.com/DancingPegasus) I am somebody who has been doing web development, as a hobby, since the year 2000 but despite spending many years studying and practicing, I never felt qualified to do this as a career. This is because of several holes in my skillset. The biggest one is the fact that I have virtually no experience working with another programmer or with making a site for anyone besides myself. I see mentorship as an opportunity to patch up my skills and become ready for my first dev job. || Native Language: English. || Skills: HTML, CSS, PHP (OOP and procedural), MySQL, CodeIgniter and some JavaScript.|| Preferred Meeting Times: Any day, between 10 AM and 3 PM.
+
 * **Greg Militello** (awildeep, [github](https://github.com/awildeep), [twitter](https://twitter.com/awildeep)) - I am PHP developer (since 2000) with experience working in Symfony, Symfony2, ZendFramework, CodeIgniter, Cake, and several custom frameworks.  I have been building large scale websites for various USA based service industries since 2002.  I have a lot of interest in PostgreSQL, but as for this mentoring program I am looking to get involved in PHP documentation, and into the internals themselves.
 
 * **Bill Condo** (mavrck, [github](https://github.com/mavrck), [twitter](https://twitter.com/mavrck), [web](http://billcondo.com)) - Seeking a mentor for public speaking, conference proposals, technical writing, and community building. I’ve been a long time web developer but now I’d like to improve my communication skills in order to share my knowledge.
