@@ -1153,6 +1153,8 @@ proof of concept, design, interface implementation, testing and maintenance.
 
 ```* <Dave Orian> ([github](https://github.com/daveorian) - <Hi! I'm interested in making a website with my own two hands over the next two weeks, but I would love to have a tutor. I am interested in hiring someone to help me out here -- if you think this is a good fit for you please email 11185d@gmail.com and let me know what your hourly rate is. My skill level: HTML/CSS - Beginner/Intermediate (I can put together a website, I believe) JQuery - Beginner. Just finished the first part of the 3-part series on Codecademy. Thanks and I hope to hear from you!>```
 
+* **Dionisio Fernandez** ([twitter] (http://twitter.com/zeroblack), [github] (http://github.com/zeroblack)) - I'm looking for a mentor to help me improve my programming skills, I’m currently working with Laravel, php and that kind of stuff, I’m not happy with my code , I know have a lot to learn about patterns, SOLID, DRY, etc, I'm fed up wanting to do fun things, learn and then transfer knowledge from the other side ;)
+
 ## Currently Paired 
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
