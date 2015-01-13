@@ -1155,7 +1155,9 @@ proof of concept, design, interface implementation, testing and maintenance.
 
 ```* <Dave Orian> ([github](https://github.com/daveorian) - <Hi! I'm interested in making a website with my own two hands over the next two weeks, but I would love to have a tutor. I am interested in hiring someone to help me out here -- if you think this is a good fit for you please email 11185d@gmail.com and let me know what your hourly rate is. My skill level: HTML/CSS - Beginner/Intermediate (I can put together a website, I believe) JQuery - Beginner. Just finished the first part of the 3-part series on Codecademy. Thanks and I hope to hear from you!>```
 
-* **Dionisio Fernandez** ([twitter] (http://twitter.com/zeroblack), [github] (http://github.com/zeroblack)) - I'm looking for a mentor to help me improve my programming skills, I’m currently working with Laravel, php and that kind of stuff, I’m not happy with my code , I know have a lot to learn about patterns, SOLID, DRY, etc, I'm fed up wanting to do fun things, learn and then transfer knowledge from the other side ;)
+* **Dionisio Fernandez** ([twitter] (https://twitter.com/zeroblack), [github] (http://github.com/zeroblack)) - I'm looking for a mentor to help me improve my programming skills, I’m currently working with Laravel, php and that kind of stuff, I’m not happy with my code , I know have a lot to learn about patterns, SOLID, DRY, etc, I'm fed up wanting to do fun things, learn and then transfer knowledge from the other side ;)
+
+* **John Fourie** ([twitter] (https://twitter.com/jopieadam)) - I have done all the courses and watched all the videos and as a result I can now read code, but I am still struggling a lot to write code.  I am looking for help with Bootstrap, jQuery, PHP and SQL.  I have a web application that I want to develop.  I do not expect from a mentor to write code, just to tell me where I have gone wrong, why that is wrong, make your suggestions and then leave me to it again. 
 
 ## Currently Paired 
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
