@@ -1157,7 +1157,7 @@ proof of concept, design, interface implementation, testing and maintenance.
 
 * **Dionisio Fernandez** ([twitter] (https://twitter.com/zeroblack), [github] (http://github.com/zeroblack)) - I'm looking for a mentor to help me improve my programming skills, I’m currently working with Laravel, php and that kind of stuff, I’m not happy with my code , I know have a lot to learn about patterns, SOLID, DRY, etc, I'm fed up wanting to do fun things, learn and then transfer knowledge from the other side ;)
 
-* **John Fourie** ([twitter] (https://twitter.com/jopieadam)) - I have done all the courses and watched all the videos and as a result I can now read code, but I am still struggling a lot to write code.  I am looking for help with Bootstrap, jQuery, PHP and SQL.  I have a web application that I want to develop.  I do not expect from a mentor to write code, just to tell me where I have gone wrong, why that is wrong, make your suggestions and then leave me to it again. 
+* **John Fourie** ([twitter] (https://twitter.com/jopieadam, [github] (https://github.com/GrootBaasJohn)) - I have done all the courses and watched all the videos and as a result I can now read code, but I am still struggling a lot to write code.  I am looking for help with Bootstrap, jQuery, PHP and SQL.  I have a web application that I want to develop.  I do not expect from a mentor to write code, just to tell me where I have gone wrong, why that is wrong, make your suggestions and then leave me to it again. 
 
 ## Currently Paired 
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
