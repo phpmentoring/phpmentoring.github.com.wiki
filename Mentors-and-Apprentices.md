@@ -1165,6 +1165,9 @@ proof of concept, design, interface implementation, testing and maintenance.
 
 * **Luca Cherubin** (kerruba,[github](https://github.com/Kerruba),[twitter](https://twitter.com/Kerruba)) I'm junior/mid-level software developer currently working on projects in Java, Matlab and C#. About a year ago I started to learn web design and web development (HTML, CSS, Javascript-jQuery, PHP). I really like it and I would like to improve my knowledge with PHP and Full-Stack web development in the areas of OOP, design patterns, TTD and best practices and frameworks. I would like also to know how to make my code secure and maintainable. I would like mentor who can help me with real-world examples and that maybe needs little help in side projects. I can be mentored in Italian and English, my preferred hours are in the evening, past 19:00 pm GMT +1, or during the weekend.
 
+* **Andrew Poryadin** (dronlinux, [github] (https://github.com/dronlinux), dron600@gmail.com) I'm junior/mid-level software developer in C# (WCF, ASP.NET MVC, Sql Server). I beginner in PHP and would like to improve my skills the right way: OOP, TDD, Design Patterns, Yii/Other framework. Languages: Russian(Native), English(Good reading/writing,poor speaking).
+
+
 ## Currently Paired 
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
