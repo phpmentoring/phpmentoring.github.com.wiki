@@ -1161,6 +1161,14 @@ proof of concept, design, interface implementation, testing and maintenance.
 
 * **John Fourie** ([twitter] (https://twitter.com/jopieadam, [github] (https://github.com/GrootBaasJohn)) - I have done all the courses and watched all the videos and as a result I can now read code, but I am still struggling a lot to write code.  I am looking for help with Bootstrap, jQuery, PHP and SQL.  I have a web application that I want to develop.  I do not expect from a mentor to write code, just to tell me where I have gone wrong, why that is wrong, make your suggestions and then leave me to it again. 
 
+* **Orlando Briceno** (orlybg, [github](https://github.com/orlybg), [twitter](http://twitter.com/orlybg)) - I've been a web developer since I left college almost 8 years ago (I studied computer engineering), most of that time has been working with LAMP. Despite of the time I've been involved with PHP, and being in senior positions the last few years, I know I haven't stopped being a journeyman. I consider myself from intermediate to advanced.
+
+I am proficient with OOP in practice, I know the theory for TDD, design patterns and SOLID, but I rarely get to apply them. I haven't used frameworks in quite a while, in the past I used cakePHP, codeigniter, yii, and an in house built one. Currently I been in a legacy project, with the most horrendous codebase I've ever since, also I spend most of my time in meetings and doing documentation and metrics, so I feel pretty rusty coding-wise.
+
+I like new technology trends and be updated and keep learning. I completed a couple of courses in coursera about python and one about web architecture (using rails), I've tried to understand FP playing with scheme and haskell. As for PHP, I try to keep up with the latest updates, composer, traits, namespaces but I don't apply any of these, so as I see it I'm somewhat up to date theoretically but pretty dusty in the pragmatic side.
+
+I think that with my learning style, having a mentor would be great for me, and I will finally be able to become a real senior web developer.
+
 ## Currently Paired 
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
