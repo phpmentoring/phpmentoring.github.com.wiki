@@ -1229,3 +1229,4 @@ proof of concept, design, interface implementation, testing and maintenance.
 * Ocramius (mentor) / malukenho (apprentice) - PHP, OOP best practices, Testing, Open Source management
 * EricHogue (mentor) / bseekins (apprentice) - PHP, OOP, git 
 * elazar (mentor) / elstamey (apprentice) - OOP, design patterns
+* U-Zyn Chua(mentor) / msisside (apprentice) - cakePHP, design pattern
