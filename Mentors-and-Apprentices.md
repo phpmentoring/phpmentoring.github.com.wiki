@@ -1170,6 +1170,8 @@ proof of concept, design, interface implementation, testing and maintenance.
 
 * **Andrew Poryadin** (dronlinux, [github] (https://github.com/dronlinux), dron600@gmail.com) I'm junior/mid-level software developer in C# (WCF, ASP.NET MVC, Sql Server). I beginner in PHP and would like to improve my skills the right way: OOP, TDD, Design Patterns, Yii/Other framework. Languages: Russian(Native), English(Good reading/writing,poor speaking).
 
+* **Wouter Sioen** (woutersioen, [github](https://github.com/WouterSioen), [twitter](https://twitter.com/WouterSioen))
+I'm a PHP developer with around 3 years of experience in medium sized web projects, Symfony, [open source](https://github.com/forkcms/forkcms/), refactoring,... I read a lot on the web and in books on development, so I know the basics of TDD, Solid, Design patterns, DDD, but I'd like some guidance in implementing some of these principles (especially TDD) in hard to test legacy code. I'm also looking to improve my Design patterns knowledge.
 
 ## Currently Paired 
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
