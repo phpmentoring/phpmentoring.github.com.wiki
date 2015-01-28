@@ -1177,6 +1177,8 @@ proof of concept, design, interface implementation, testing and maintenance.
 * **Wouter Sioen** (woutersioen, [github](https://github.com/WouterSioen), [twitter](https://twitter.com/WouterSioen))
 I'm a PHP developer with around 3 years of experience in medium sized web projects, Symfony, [open source](https://github.com/forkcms/forkcms/), refactoring,... I read a lot on the web and in books on development, so I know the basics of TDD, Solid, Design patterns, DDD, but I'd like some guidance in implementing some of these principles (especially TDD) in hard to test legacy code. I'm also looking to improve my Design patterns knowledge.
 
+* **Ben Plummer** (benplummer, [github](https://github.com/benplummer), [twitter] (https://twitter.com/Ben_Plummer)) - I've been a PHP Developer for over 2 years and have only been using PHP a little longer than that. I read and research a lot on development related topics. In recent months I've been concentrating more on design patterns, SOLID principles and application structure. I'm very interested in framework agnostic packages and have recently released my own which has went well so far. I'd like to get some guidance on improving my code and package structure even more and getting more involved in open source, as well as getting some direction on other topics I should be learning about. I'd also like to look at more real examples of design patterns and structuring being used e.g. in frameworks.
+
 ## Currently Paired 
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
