@@ -175,7 +175,7 @@ I'm UK based, so I am available most evenings and weekends.
 
 * **Rob Allen** ([twitter](https://twitter.com/akrabat), [website](http://akrabat.com)) - Software engineer for many years, currently working mostly in PHP with Slim and Zend Framework. I am based in the UK and happy to help someone become a better developer.
 
-* Andreas Heigl ([github](https://github.com/heiglandreas)) - I've beein in PHP for many years having profited from different sources and would like to give back to less experienced developers. Mainly technichal.
+* Andreas Heigl (heiglandreas, [github](https://github.com/heiglandreas)) - I've beein in PHP for many years having profited from different sources and would like to give back to less experienced developers. Mainly technichal.
 
 
 ## Apprentices Currently Accepting Mentors
