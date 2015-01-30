@@ -177,7 +177,7 @@ I'm UK based, so I am available most evenings and weekends.
 
 * **Rob Allen** ([twitter](https://twitter.com/akrabat), [website](http://akrabat.com)) - Software engineer for many years, currently working mostly in PHP with Slim and Zend Framework. I am based in the UK and happy to help someone become a better developer.
 
-* Andreas Heigl ([github](https://github.com/heiglandreas)) - I've beein in PHP for many years having profited from different sources and would like to give back to less experienced developers. Mainly technichal.
+* **Andreas Heigl** ([twitter](https://twitter.com/heiglandreas), [github](https://github.com/heiglandreas)) - I've been in PHP since 2001 having profited from different sources and would like to give back. Mainly technichal.
 
 
 ## Apprentices Currently Accepting Mentors
@@ -1162,7 +1162,7 @@ proof of concept, design, interface implementation, testing and maintenance.
 
 * **Clement Cole** ([github](https://github.com/clementcole), [twiter](https://twitter.com/clement_cole)) -I just started programming in PHP, javascript, html5, css and jquery since last 2 months. I have over 5years experience with c/c++, java, matlab and visio basic. Always wanted to learn more about web application development, and I think pairing up with a mentor in the field of PhP, javascript, HTML5, CSS and jquery will help me improve on my skills. I'm very interested in creating rich, user friendly(highly interactive),and highly secured web application.    
 
-```* <Dave Orian> ([github](https://github.com/daveorian) - <Hi! I'm interested in making a website with my own two hands over the next two weeks, but I would love to have a tutor. I am interested in hiring someone to help me out here -- if you think this is a good fit for you please email 11185d@gmail.com and let me know what your hourly rate is. My skill level: HTML/CSS - Beginner/Intermediate (I can put together a website, I believe) JQuery - Beginner. Just finished the first part of the 3-part series on Codecademy. Thanks and I hope to hear from you!>```
+* <Dave Orian> ([github](https://github.com/daveorian) - Hi! I'm interested in making a website with my own two hands over the next two weeks, but I would love to have a tutor. I am interested in hiring someone to help me out here -- if you think this is a good fit for you please email 11185d@gmail.com and let me know what your hourly rate is. My skill level: HTML/CSS - Beginner/Intermediate (I can put together a website, I believe) JQuery - Beginner. Just finished the first part of the 3-part series on Codecademy. Thanks and I hope to hear from you!
 
 * **Dionisio Fernandez** ([twitter] (https://twitter.com/zeroblack), [github] (http://github.com/zeroblack)) - I'm looking for a mentor to help me improve my programming skills, I’m currently working with Laravel, php and that kind of stuff, I’m not happy with my code , I know have a lot to learn about patterns, SOLID, DRY, etc, I'm fed up wanting to do fun things, learn and then transfer knowledge from the other side ;)
 
@@ -1174,7 +1174,7 @@ proof of concept, design, interface implementation, testing and maintenance.
 
 * **Andrew Poryadin** (dronlinux, [github] (https://github.com/dronlinux), dron600@gmail.com) I'm junior/mid-level software developer in C# (WCF, ASP.NET MVC, Sql Server). I beginner in PHP and would like to improve my skills the right way: OOP, TDD, Design Patterns, Yii/Other framework. Languages: Russian(Native), English(Good reading/writing,poor speaking).
 
-* Andreas Heigl (@heiglandreas, [github](https://github.com/heiglandreas)) - Looking out to improve my soft-skills.
+* **Andreas Heigl** ([twitter](https://twitter.com/heiglandreas), [github](https://github.com/heiglandreas)) - I've been in PHP since 2001 and am pretty much self instructed. I'm mainly looking out to improve my soft-skills to be able to give back to the community. So mentoring in the areas of organizing events (usergroups, confs) and speaking/writing would be highly appreciated.
 
 * **Wouter Sioen** (woutersioen, [github](https://github.com/WouterSioen), [twitter](https://twitter.com/WouterSioen))
 I'm a PHP developer with around 3 years of experience in medium sized web projects, Symfony, [open source](https://github.com/forkcms/forkcms/), refactoring,... I read a lot on the web and in books on development, so I know the basics of TDD, Solid, Design patterns, DDD, but I'd like some guidance in implementing some of these principles (especially TDD) in hard to test legacy code. I'm also looking to improve my Design patterns knowledge.
