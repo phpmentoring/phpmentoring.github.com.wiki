@@ -179,6 +179,7 @@ I'm UK based, so I am available most evenings and weekends.
 
 * **Andreas Heigl** ([twitter](https://twitter.com/heiglandreas), [github](https://github.com/heiglandreas)) - I've been in PHP since 2001 having profited from different sources and would like to give back. Mainly technichal.
 
+* **Joe Ferguson**  (JoePFerguson, [github](https://github.com/svpernova09), [email] (mailto:joe@joeferguson.me)) A long time PHP developer spent seven years building a custom order management system around a PHP shopping cart (opencart) for previous employer. Currently working for a small webdev agency as a PHP developer working on custom applications and a SaaS CMS system. Can help introduce developers to automating build testing, starting to test their applications, server deployment strategies, local development virtualization (building / managing Vagrant), and community involvement (Getting involved / starting User Groups).
 
 ## Apprentices Currently Accepting Mentors
 
