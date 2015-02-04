@@ -1192,6 +1192,8 @@ I'm a PHP developer with around 3 years of experience in medium sized web projec
 
 * **Severin Neumann** (svrnm, [github](https://github.com/svrnm)) - Being a PHP developer for a long time, I tend to do things the way I'm used to it. So I'm looking for new perspectives, like how to go from "knowing about TDD/BDD" to actually using it. I'm interested in learning more about DDD and I'm currently fascinated by the idea of hexagonal architecture, to name a few buzzwords. For my daily work, I need some support or advice how to integrate new knowledge in my existing code and how to refactor effectively.
 
+* **Mohamed** (https://github.com/elkabanym) - OOP, Design patterns, TDD, UML, Security, and Modeling.
+
 ## Currently Paired 
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
@@ -1252,4 +1254,3 @@ I'm a PHP developer with around 3 years of experience in medium sized web projec
 * elazar (mentor) / elstamey (apprentice) - OOP, design patterns
 * U-Zyn Chua(mentor) / msisside (apprentice) - cakePHP, design pattern
 * airbone42 (mentor) / d0nske (apprentice) - Magento, OOP, Clean Code
-* Mohamed (https://github.com/elkabanym) - OOP, Design patterns, TDD, UML, Security, and Modeling. I'm seeking to be an apprentice
