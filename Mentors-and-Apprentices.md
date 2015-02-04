@@ -1252,3 +1252,4 @@ I'm a PHP developer with around 3 years of experience in medium sized web projec
 * elazar (mentor) / elstamey (apprentice) - OOP, design patterns
 * U-Zyn Chua(mentor) / msisside (apprentice) - cakePHP, design pattern
 * airbone42 (mentor) / d0nske (apprentice) - Magento, OOP, Clean Code
+* Mohamed (https://github.com/elkabanym) - Design patterns, TDD, UML, Security, and Modeling
