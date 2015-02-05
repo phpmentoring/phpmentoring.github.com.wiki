@@ -1194,6 +1194,8 @@ I'm a PHP developer with around 3 years of experience in medium sized web projec
 
 * **Mohamed** (https://github.com/elkabanym) - OOP, Design patterns, TDD, UML, Security, and Modeling.
 
+* **Ciprian Cirstea** (cipriancirstea, [github](https://github.com/cipriancirstea)) - Self tought web developer who has mostly done personal projects. Recently I've been involved in a few paid projects. I am very interested to learn more about PHP's priciples, design patterns, best practices and optimization (especially OOP). || Languages: English, Romanian || Skills: HTML, CSS, PHP, MySQL, Codeigniter, JQuery.
+
 ## Currently Paired 
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
