@@ -1194,6 +1194,8 @@ I'm a PHP developer with around 3 years of experience in medium sized web projec
 
 * **Ciprian Cirstea** (cipriancirstea, [github](https://github.com/cipriancirstea)) - Self tought web developer who has mostly done personal projects. Recently I've been involved in a few paid projects. I am very interested to learn more about PHP's priciples, design patterns, best practices and optimization (especially OOP). || Languages: English, Romanian || Skills: HTML, CSS, PHP, MySQL, Codeigniter, JQuery.
 
+* Anita (xesha, [github](https://github.com/xesha)) - I've been teaching myself PHP and C# for many years now, but I'm not sure what I need to know to get a programming job. I'm good at figuring out how to get my personal projects to do what I want, but I don't really know what the best practices are. Looking for a mentor to give me guidance on how to improve my programming enough to impress an employer. I can be reached at xesha at yahoo dot com.
+
 ## Currently Paired 
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
