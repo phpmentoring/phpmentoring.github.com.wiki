@@ -185,6 +185,8 @@ I'm UK based, so I am available most evenings and weekends.
 
 * * *
 
+* **Andrew Showalter** (Deevoweb, [github](https://github.com/deevoweb), [twitter](https://twitter.com/deevoweb)) - I live in Ohio and Mexico depending on the time of the year.  I started learning PHP in 2012 while trying to build a website for a business I was starting.  I quickly fell into the Wordpress trap and though I can build themes, I am trying to get into better coding practices.  OOP, Testing, DDD, etc.  I rely heavily on Laracasts to build my skills, but I really just need someone to help with architecture concepts and composition.  I struggle with things like messaging, repositories and contracts.  I have so many ideas for things I was to do, but, I have no confidence that I am doing things correctly for long term scalability.  Thank you to all in advance.
+
 * **Prasetyo Wicaksono** (Jowy, [github](https://github.com/Atriedes), [twitter](https://twitter.com/cryptographic)) - I live in Indonesia (GMT +7), I have started developing PHP in 2009. I'd like to learn best practice in SOLID programming and DDD. I have low confidance about code that I write, I would appreciated if someone can guide me to write better code. Thanks
 
 * **James Titcumb** (asgrim, [github](https://github.com/asgrim), [twitter](https://twitter.com/asgrim)) - I'm extremely rusty on C++ (talking VC++6 era), but I'd like to learn about working on [HHVM/Hack](https://github.com/facebook/hhvm) itself. I'd like someone to help refresh myself on C++ (and update me), and also show me around the code for HHVM so that I can begin fixing bugs and submitting PRs. I'm located in England (GMT). Ping me on IRC or Twitter please if you can help me out. Thanks!
