@@ -173,7 +173,7 @@ I'm UK based, so I am available most evenings and weekends.
 
 * **Tobias Zander** ([github](https://github.com/airbone42), [twitter](https://twitter.com/airbone42), [website](http://www.tobiaszander.de)) - I'm a professional PHP Developer for over 10 years (starting in the dark ages with PHP 3). I got into coding as a child building my own computer games. Over the last years I worked a lot with Magento and are passionate about the clean code movement. I'm also happy to share some experience of building up an agile development team in my current company, as well as sharing the knowledge I got from speaking at conferences lately (even when I'm still not a real pro in that).
 
-* ~~ **Rob Allen** ([twitter](https://twitter.com/akrabat), [website](http://akrabat.com)) - Software engineer for many years, currently working mostly in PHP with Slim and Zend Framework. I am based in the UK and happy to help someone become a better developer. ~~
+* ~~**Rob Allen** ([twitter](https://twitter.com/akrabat), [website](http://akrabat.com)) - Software engineer for many years, currently working mostly in PHP with Slim and Zend Framework. I am based in the UK and happy to help someone become a better developer.~~
 
 * **Andreas Heigl** ([twitter](https://twitter.com/heiglandreas), [github](https://github.com/heiglandreas)) - I've been in PHP since 2001 having profited from different sources and would like to give back. Mainly technichal.
 
