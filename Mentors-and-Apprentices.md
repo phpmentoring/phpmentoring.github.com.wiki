@@ -187,15 +187,13 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
-* * *
+* **Miha Izda** (mihax,[github](https://github.com/mihaLJ))  - I know some html, css and bootstrap, but I am still learnig it. And just a little basic about PHP, not much. I am looking mentor for PHP, I want learn PHP. I am from Slovenia. Thanks.
 
 * **Andrew Showalter** (Deevoweb, [github](https://github.com/deevoweb), [twitter](https://twitter.com/deevoweb)) - I live in Ohio and Mexico depending on the time of the year.  I started learning PHP in 2012 while trying to build a website for a business I was starting.  I quickly fell into the Wordpress trap and though I can build themes, I am trying to get into better coding practices.  OOP, Testing, DDD, etc.  I rely heavily on Laracasts to build my skills, but I really just need someone to help with architecture concepts and composition.  I struggle with things like messaging, repositories and contracts.  I have so many ideas for things I was to do, but, I have no confidence that I am doing things correctly for long term scalability.  Thank you to all in advance.
 
 * **Prasetyo Wicaksono** (Jowy, [github](https://github.com/Atriedes), [twitter](https://twitter.com/cryptographic)) - I live in Indonesia (GMT +7), I have started developing PHP in 2009. I'd like to learn best practice in SOLID programming and DDD. I have low confidance about code that I write, I would appreciated if someone can guide me to write better code. Thanks
 
 * **James Titcumb** (asgrim, [github](https://github.com/asgrim), [twitter](https://twitter.com/asgrim)) - I'm extremely rusty on C++ (talking VC++6 era), but I'd like to learn about working on [HHVM/Hack](https://github.com/facebook/hhvm) itself. I'd like someone to help refresh myself on C++ (and update me), and also show me around the code for HHVM so that I can begin fixing bugs and submitting PRs. I'm located in England (GMT). Ping me on IRC or Twitter please if you can help me out. Thanks!
-
-* **Miha Izda** (mihaLJ,[github](https://github.com/mihaLJ))  - I know some html, css and bootstrap, but I am still learnig it. And just a little basic about PHP, not much. I am looking mentor for PHP, I want learn PHP. I am from Slovenia. 
 
 * **Boško Stupar** (shkabo or shkabo_tm, [github](https://github.com/shkabo), [twitter](https://twitter.com/shkabo_tm)) - Junior developer located in Europe/Serbia (GMT+1, CET) that wants to learn, improve and advance. Main focus is on back-end development. Not a fan of front-end development, but I have required knowledge. Need some guidance with OOP. Interested in best practices, pattern and DB designs, MVC, TDD, big systems. I'd like to do some side by side project with mentor if that's possible, or on some opensource project(s), or anything else, as long as learning is involved :) Skills: PHP, OOP (with some holes in it), HTML, CSS, JS (basics), frameworks - Laravel & Codeigniter. Available: Weekends and workdays after 6PM. Best way to contact is via twitter.
 
