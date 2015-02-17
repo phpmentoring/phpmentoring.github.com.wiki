@@ -187,6 +187,8 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
+* **C0nn0l2** (c0nn0l2@hotmail.com) My name is Connor, I am learning programming for a specific purpose; a project I have been dreaming off for over three years. I am looking for a mentor who doesn't mind frequent questions, but only needs to point me in the right direction. I can walk through the door and leave you to do your own thing. I am a mentor myself, outside of programming, so I know about giving back and paying it forward. I would love to become competent enough to give back to this community in time. 
+
 * **Miha Izda** (mihax,[github](https://github.com/mihaLJ))  - I know some html, css and bootstrap, but I am still learnig it. And just a little basic about PHP, not much. I am looking mentor for PHP, I want learn PHP. I am from Slovenia. Thanks.
 
 * **Andrew Showalter** (Deevoweb, [github](https://github.com/deevoweb), [twitter](https://twitter.com/deevoweb)) - I live in Ohio and Mexico depending on the time of the year.  I started learning PHP in 2012 while trying to build a website for a business I was starting.  I quickly fell into the Wordpress trap and though I can build themes, I am trying to get into better coding practices.  OOP, Testing, DDD, etc.  I rely heavily on Laracasts to build my skills, but I really just need someone to help with architecture concepts and composition.  I struggle with things like messaging, repositories and contracts.  I have so many ideas for things I was to do, but, I have no confidence that I am doing things correctly for long term scalability.  Thank you to all in advance.
