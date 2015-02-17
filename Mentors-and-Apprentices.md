@@ -187,7 +187,7 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
-* **C0nn0l2** (c0nn0l2@hotmail.com) My name is Connor, I am learning programming for a specific purpose; a project I have been dreaming off for over three years. I am looking for a mentor who doesn't mind frequent questions, but only needs to point me in the right direction. I can walk through the door and leave you to do your own thing. I am a mentor myself, outside of programming, so I know about giving back and paying it forward. I would love to become competent enough to give back to this community in time. 
+*  Connor (C0nn0l2, c0nn0l2@hotmail.com [github](https://github.com/C0nn0l2))  I am learning programming for a specific purpose; a project I have been dreaming off for over three years. I am looking for a mentor who doesn't mind frequent questions, but only needs to point me in the right direction. I can walk through the door and leave you to do your own thing. I am a mentor myself, outside of programming, so I know about giving back and paying it forward. I would love to become competent enough to give back to this community in time. 
 
 * **Miha Izda** (mihax,[github](https://github.com/mihaLJ))  - I know some html, css and bootstrap, but I am still learnig it. And just a little basic about PHP, not much. I am looking mentor for PHP, I want learn PHP. I am from Slovenia. Thanks.
 
