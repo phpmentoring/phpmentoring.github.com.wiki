@@ -1207,6 +1207,7 @@ I'm a PHP developer with around 3 years of experience in medium sized web projec
 * Anita (xesha, [github](https://github.com/xesha)) - I've been teaching myself PHP and C# for many years now, but I'm not sure what I need to know to get a programming job. I'm good at figuring out how to get my personal projects to do what I want, but I don't really know what the best practices are. Looking for a mentor to give me guidance on how to improve my programming enough to impress an employer. I can be reached at xesha at yahoo dot com.
 
 ## Currently Paired 
+* Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
 * elazar (mentor) / iflista (apprentice) - php architecture, testing, OOP, Drupal, frameworks, design patterns, best practices, wordpress
 * EvanDotPro (mentor) / jesusnin (apprentice) - zend framework / symphony / jquery /testing
