@@ -1208,6 +1208,8 @@ I'm a PHP developer with around 3 years of experience in medium sized web projec
 
 * **Matthew Marcus** (thesunneversets, [github](https://github.com/BeggarsMattM) / email: osirun@gmail.com) - 5 years working with PHP, mostly for some well-known UK independent record labels, but with a big problem: I'm essentially self-taught and have never really worked with another PHP developer. So I hope I'm okay at what I do, but how can I *tell*? Would love to get together with other programmers to talk PHP frameworks (e.g. Laravel, CakePHP), testing, design patterns, and especially how to start getting more involved in open source (I'm very shy). I also love languages of all sorts so if you want to distract me from PHP by talking about FP or the aesthetics of modern programming languages that's good too. Hope to hear from you!
 
+* **Rick Yentzer** (ryentzer [github](https://github.com/ryentzer), [twitter] (https://twitter.com/ryentzer)) - Boston, GA (-0500 UTC) - I'm a self-taught, full-time front-end dev with 10+ years with HTML & CSS, and 1.5 years with JS/jQuery. But, my entry into programming was WordPress and I still do WP work on the side. I've dabbled with PHP over the years but never stuck with it. I'm interested in becoming a solid PHP developer and would like to learn about frameworks, REST, SOLID, OOP, and how to build a project I can be proud of. I'm currently reading PHP/MySQL for Web Development by Luke and Laura. I'm looking for friendship and guidance. Thanks.
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
