@@ -62,8 +62,6 @@ Once you have added yourself to the list, take a look through the list to see if
 
 * ~~Jeff Carouth (jcarouth, [github](https://github.com/jcarouth)) - Accepting developers of all levels looking for guidance in a career working with PHP, OOP, design patterns, web application architecture, testing, git/github, JavaScript, MySQL or SQL, conference speaking, and related topics.~~
 
-* Ben Chapman (BenChapman, [github](https://github.com/BenChapman)) - Accepting beginner/intermediate developers. Have experience writing web apps and designing web apps for scaling.
-
 * U-Zyn Chua (uzyn, [github](https://github.com/uzyn)) - Accepting complete beginner or intermediate PHP developers, especially in CakePHP.
 
 * **Dennis Kupec** (denniskupec, [github](https://github.com/denniskupec)) - Looking to help out beginner and intermediate developers. I try to keep my code up to some standards. I like to work mostly without frameworks for most small projects. I am familiar with the Laravel framework to some extent.
