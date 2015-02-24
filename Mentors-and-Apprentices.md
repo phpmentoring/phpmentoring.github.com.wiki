@@ -183,6 +183,8 @@ I'm UK based, so I am available most evenings and weekends.
 
 * **Severin Neumann** (svrnm, [github](https://github.com/svrnm)) - Coding in PHP for almost 15 years (it is my native programming language), located in Germany. Currently i'm working a lot with laravel, creating applications to deliver learning content to different learning (management) systems. I have some knowledge about more theoretical subjects like data structures, functional programming and design patterns. Finally I already tutored cryptography classes and can help you with security fundamentals 
 
+* Jack Wall (@jackw411 [website](http://jackwall.io) [email](mailto:jw@jack.gd)) - Developer with five years experience looking to mentor somebody looking to learn about Modern PHP Development (SOLID principles, DI, Loose Coupling, TDD, DDD, Application Architecture, etc)
+
 ## Apprentices Currently Accepting Mentors
 
 * **Matthew Setter** ([twitter](https://twitter.com/settermjd), [github](https://github.com/settermjd), [website](http://www.matthewsetter.com)) - I'm a freelance software developer and technical writer, specialising primarily in PHP & Node.js/JavaScript. I've been developing and writing for a number of years, but feel that I need help learning how to better balance my workload, and know how to do financial budgeting and forecasting. If someone has time to mentor me, I'd be most appreciative.
@@ -1223,6 +1225,9 @@ I'm a PHP developer with around 3 years of experience in medium sized web projec
 * **Rick Yentzer** (ryentzer [github](https://github.com/ryentzer), [twitter] (https://twitter.com/ryentzer)) - Boston, GA (-0500 UTC) - I'm a self-taught, full-time front-end dev with 10+ years with HTML & CSS, and 1.5 years with JS/jQuery. But, my entry into programming was WordPress and I still do WP work on the side. I've dabbled with PHP over the years but never stuck with it. I'm interested in becoming a solid PHP developer and would like to learn about frameworks, REST, SOLID, OOP, and how to build a project I can be proud of. I'm currently reading PHP/MySQL for Web Development by Luke and Laura. I'm looking for friendship and guidance. Thanks.
 
 * **David McCurdy** (meldon, [github](https://github.com/david-mccurdy>)) - I have been working in the IT industry since 2002 when I graduated with a degree in computer science and in that time I have held numerous positions including testing, system administration and coding in Perl, Java, C++ and now PHP.  Most of the work I am doing at the moment is in Magento and Wordpress and what I would like from a Mentor is someone who can help me to do it right the first time!  I don't want to make the common mistakes in modifying core code and making my installations unupgradable or creating code that adds excessive load to an extensive code base.  Advice on the best way to approach problems in this environment of CMS based programming and how to use the work of others in the open source community.  In return I can help with advice on the sys admin side of systems and help to bridge that gulf that always seems to exist between operations and development teams.
+
+* Jack Wall (@jackw411 [website](http://jackwall.io) [email](mailto:jw@jack.gd)) - Developer with five years experience looking for a mentor mainly to help me understand BigO, algorithmic complexity, application design for high throughput sites and also some help from an MySQL wizard.
+
 
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
