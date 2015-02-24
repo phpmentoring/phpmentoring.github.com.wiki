@@ -184,6 +184,9 @@ I'm UK based, so I am available most evenings and weekends.
 * **Severin Neumann** (svrnm, [github](https://github.com/svrnm)) - Coding in PHP for almost 15 years (it is my native programming language), located in Germany. Currently i'm working a lot with laravel, creating applications to deliver learning content to different learning (management) systems. I have some knowledge about more theoretical subjects like data structures, functional programming and design patterns. Finally I already tutored cryptography classes and can help you with security fundamentals 
 
 ## Apprentices Currently Accepting Mentors
+
+* Matthew Setter ([twitter](https://twitter.com/settermjd, [github](https://github.com/settermjd), [website](http://www.matthewsetter.com)) - I'm a freelance software developer and technical writer, specialising primarily in PHP & Node.js/JavaScript. I've been developing and writing for a number of years, but feel that I need help learning how to better balance my workload, and know how to do financial budgeting and forecasting. If someone has time to mentor me, I'd be most appreciative.
+
 * **[Ian Jenkins](#jenko)** ([twitter](https://twitter.com/jenko), [github](https://github.com/jenkoian)) - YAPD (Yet Another PHP Developer) looking for someone to push me into writing that blog post I drafted last week, submit that talk I've been curating in my head for the past month, finish that side project I started in 2012. Other than kicking my ass into gear, also would like to find someone who can proof said blog posts, discuss software design, in particular (D|B|T)DD and introduce me to new concepts and ideas.
 
 * **Mike Lovely** ([twitter](https://twitter.com/mike__lovely), [github](https://github.com/mikelovely)) - I have been working with PHP since about 2010. Prior to that I only had some basic HTML and MySQL knowledge. 
