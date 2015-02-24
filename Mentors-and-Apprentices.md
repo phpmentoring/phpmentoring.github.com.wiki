@@ -1228,6 +1228,7 @@ I'm a PHP developer with around 3 years of experience in medium sized web projec
 
 * Jack Wall (@jackw411 [website](http://jackwall.io) [email](mailto:jw@jack.gd)) - Developer with five years experience looking for a mentor mainly to help me understand BigO, algorithmic complexity, application design for high throughput sites and also some help from an MySQL wizard.
 
+* Daniel Newns (@dnewns [github](https://github.com/dannewns) [email](mailto:dan@dannewns.co.uk)) - PHP Developer with around 7 years experience. Worked with many different Frameworks in that time, ive only recently started to get into TDD so really looking for any kind of help or advice I could get on things like that as I would love to be able to say with confidence that I really understand it and know how to write the correct kind of tests and not just writing them for the sake of having tests. 
 
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
