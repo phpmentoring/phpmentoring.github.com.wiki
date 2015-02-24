@@ -260,6 +260,8 @@ As well as PHP, I would also like to improve my JavaScript, Ajax, using Vagrant,
 
 * Jeff Udall (azwebdev [github](https://github.com/azwebdev)) - I've recently completed a university program in web development and I'm looking for a bridge from the basic PHP I learned there to skills to be employed as PHP developer. I'm seeking a mentorship in PHP best practices, OOP and MVC and why and how to implement them in web development. 
 
+* **Bernie Davies** (skinnyvin, [github](https://github.com/skinnyvin)) - I'm a self-taught web developer and have probably got some bad habits from years of getting things done. I really want to move on from Procedural to OOP and get modern. I have a good grasp of related tech (css/html/jquery/mysql) but find I get bogged down in all the new php stuff and end up no better off. Due to this I find I sit on things that I'd like to be able to share. I'm based in Wales, UK.
+
 * **Max Heckel** (okawei [github](https://github.com/maxheckel), [website](http://maxheckel.me) )- 
 I've been creating web applications for around 5 or 6 years now.  I've been mostly working the startup scene and started the company I've been working for currently for about 2 years.  I'd love to get a mentor who can help me get more well versed in PHP, mostly because I've been flying solo for a scary amount of time now (and I've heard some horror stories).
 
