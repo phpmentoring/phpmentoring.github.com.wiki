@@ -1230,6 +1230,9 @@ I'm a PHP developer with around 3 years of experience in medium sized web projec
 
 * batz bar ( [email](mailto:bezulel@gmail.com)) - PHP Developer for about 2 years. I have some knowledge in php, MYSQL, Jquery , HTML and CSS. I developed a few websites and a booking system, But i want a learn to program PHP the "right way". With some framework and program like a pro. I love to program, nothing like the feeling to complete something you worked hard to get done.
 
+* **Aurelien Navarre** ([github](https://github.com/anavarre), [twitter](https://twitter.com/AurelienNavarre), [site](http://anavarre.net)) - 
+I'm not currently a PHP developer but trying to become one as my day job is to work with Drupal 8 which requires excellent OO PHP skills and uses Symfony components and lots of other libraries. I'm a hard worker and good learner who'd like to work on a common project with a mentor, whether it's Drupal 8 or Silex, Symfony, etc. I'm happy work on anything to help you as your code reviews and guidance will greatly help me. I have a sysadmin background and excellent Drupal skills. I also have a great interest in performance and security.
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
