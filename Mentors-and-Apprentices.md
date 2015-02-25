@@ -1228,6 +1228,8 @@ I'm a PHP developer with around 3 years of experience in medium sized web projec
 
 * Daniel Newns (@dnewns [github](https://github.com/dannewns) [email](mailto:dan@dannewns.co.uk)) - PHP Developer with around 7 years experience. Worked with many different Frameworks in that time, ive only recently started to get into TDD so really looking for any kind of help or advice I could get on things like that as I would love to be able to say with confidence that I really understand it and know how to write the correct kind of tests and not just writing them for the sake of having tests. 
 
+* batz bar ( [email](mailto:bezulel@gmail.com)) - PHP Developer for about 2 years. I have some knowledge in php, MYSQL, Jquery , HTML and CSS. I developed a few websites and a booking system, But i want a learn to program PHP the "right way". With some framework and program like a pro. I love to program, nothing like the feeling to complete something you worked hard to get done.
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
