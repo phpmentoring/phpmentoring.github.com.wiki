@@ -1235,6 +1235,8 @@ I'm not currently a PHP developer but trying to become one as my day job is to w
 
 * **Diego Mariani** ([github](https://github.com/diegomariani) or [twitter](https://twitter.com/diegomariani11) or [site](http://diegomariani.com)) - I am a young web developer (19 years old) from Italy and I'am specializing in PHP back-end development. I worked with Codeigniter framework and now I am studying Symfony 2 PHP framework. I am skilled also in front-end development using Bootstrap framework, MaterializeCss framework, Jquery. My aim is to became very expert in design patterns and PHP design architecture to build best powerful PHP applications using best practies 
 
+* Jacob Sherman (NYCJacob, [github](https://github.com/NYCJacob)) - I studied HTML and css several years ago but last year I studied C through Harvard's MOOC CS50x and it motivated me to do more.  I have a lot of javascript experience but for the past 6 months I have been working on PHP as I try to build my site webesq.net.  I want to take it to the next level.  I am using a basic mvc structure but no framework yet. Also I need help with workflow technologies such as composer, gulp, grunt, laravel and code testing. I would be grateful for someone who might review my code and just give me pointers one where to go next.  I would like to try contributing to open source as well if I can find some easy bugs to fix.
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
