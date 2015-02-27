@@ -187,7 +187,7 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
-* **Darren Tarrant** (djt1975, [github](https://github.com/djt1975) or [twitter](https://twitter.com/darrenjtarrant)) - <I have been working as a PHP full stack developer for 9 years. I have a background with Java and OOP but struggle with OOPHP in key aspects and would like some guidance. I would also like to work with Python and build some API's/web services. I am interested in contributing to an Open Source project, but don't know where to start. Some help with GIT would also be appreciated...I live in Cambridge, UK.
+* **Darren Tarrant** (djt1975, [github](https://github.com/djt1975) or [twitter](https://twitter.com/darrenjtarrant)) - <I have been working as a PHP full stack developer for a number of years. I have a background with Java and OOP but struggle with OOPHP in key aspects and would like some guidance. I would also like to work with Python and build some API's/web services. I am interested in contributing to an Open Source project, but don't know where to start. Some help with GIT would also be appreciated...I live in Cambridge, UK.
 Key Facts:
 Location: Cambridge, UK
 Help: OOP/Python
