@@ -1245,6 +1245,8 @@ I'm not currently a PHP developer but trying to become one as my day job is to w
 
 * Jacob Sherman (NYCJacob, [github](https://github.com/NYCJacob)) - I studied HTML and css several years ago but last year I studied C through Harvard's MOOC CS50x and it motivated me to do more.  I have a lot of javascript experience but for the past 6 months I have been working on PHP as I try to build my site webesq.net.  I want to take it to the next level.  I am using a basic mvc structure but no framework yet. Also I need help with workflow technologies such as composer, gulp, grunt, laravel and code testing. I would be grateful for someone who might review my code and just give me pointers one where to go next.  I would like to try contributing to open source as well if I can find some easy bugs to fix.
 
+* **Pasindu De Silva** (pasindu, [pasindud](https://github.com/pasindud)) - Been doing PHP development for sometime and recently going through php internals trying to fix some bugs and commenting on some, would like to know more about PHP internals.
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
