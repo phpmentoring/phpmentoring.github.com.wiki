@@ -16,8 +16,6 @@ Once you have added yourself to the list, take a look through the list to see if
 
 ## Mentors Currently Accepting an Apprentice
 
-```* Darren Tarrant (djt1975, [github](https://github.com/djt1975) or [twitter](https://twitter.com/darrenjtarrant)) - <I have been working as a PHP full stack developer for 9 years. I have a background with Java and OOPP but struggle with OOPHP in key aspects and would like some guidance. I would also like to work with Python and build some API's/web services. I am interested in contributing to an Open Source project, but don't know where to start. Some help with GIT would also be appreciated...I live in Cambridge, UK.>```
-
 * **Christopher Pecoraro** ([github](https://github.com/chrispecoraro) or [twitter](https://twitter.com/chris__pecoraro)) - I have been working in PHP for around the last 13 years. I am originally from Pittsburgh, Pennsylvania and now I live in Palermo, Italy where I founded the local user group. I work in Laravel 4 and 5 and I am currently writing a book "Mastering Laravel 5". 
 
 * **Tony Quilkey** ([github](https://github.com/trq) or [twitter](https://twitter.com/trq)) - Have been using PHP for around the last 8-9 years, the last 4-5 or so commercially. I hail from Australia and currently work remotely on Symfony based applications. I also help run a large PHP community. I feel like I still have a lot to learn, yet also a lot to share. As an apprentice, I would definately love to learn more about patterns, theory regarding (*) driven development and gain a better understanding of Symfony. As a mentor I could definately help a newcomer get more comfortable with there development environment and help them learn to make use of the ecosystem around PHP.
@@ -188,6 +186,14 @@ I'm UK based, so I am available most evenings and weekends.
 * Jack Wall (@jackw411 [website](http://jackwall.io) [email](mailto:jw@jack.gd)) - Developer with five years experience looking to mentor somebody looking to learn about Modern PHP Development (SOLID principles, DI, Loose Coupling, TDD, DDD, Application Architecture, etc)
 
 ## Apprentices Currently Accepting Mentors
+
+* **Darren Tarrant** (djt1975, [github](https://github.com/djt1975) or [twitter](https://twitter.com/darrenjtarrant)) - <I have been working as a PHP full stack developer for 9 years. I have a background with Java and OOP but struggle with OOPHP in key aspects and would like some guidance. I would also like to work with Python and build some API's/web services. I am interested in contributing to an Open Source project, but don't know where to start. Some help with GIT would also be appreciated...I live in Cambridge, UK.
+Key Facts:
+Location: Cambridge, UK
+Help: OOP/Python
+Help: API's
+Help: Open Source
+>
 
 * **Matthew Setter** ([twitter](https://twitter.com/settermjd), [github](https://github.com/settermjd), [website](http://www.matthewsetter.com)) - I'm a freelance software developer and technical writer, specialising primarily in PHP & Node.js/JavaScript. I've been developing and writing for a number of years, but feel that I need help learning how to better balance my workload, and know how to do financial budgeting and forecasting. If someone has time to mentor me, I'd be most appreciative.
 
