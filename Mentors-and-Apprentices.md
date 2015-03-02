@@ -187,8 +187,6 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
-* **Kevin VanderWulp** (ruckbeard, [github](https://github.com/ruckbeard) - I am looking to learn more about what it takes to be a web developer. I am looking to go from being a noob that has a hobby to being able to make money from programming. I have been teaching myself PHP, HTML5, JavaScript, Python, Django, Node.js, C#, and C++ for the last few years. I am familiar with advanced concepts such as OOP, design patterns, data structures, algorithms, and security, but don't have much experience implementing these concepts into actual projects. I am interested in freelancing or working on an open source project to get some real experience.
-
 * **Darren Tarrant** (djt1975, [github](https://github.com/djt1975) or [twitter](https://twitter.com/darrenjtarrant)) - <I have been working as a PHP full stack developer for a number of years. I have a background with Java and OOP but struggle with OOPHP in key aspects and would like some guidance. I would also like to work with Python and build some API's/web services. I am interested in contributing to an Open Source project, but don't know where to start. Some help with GIT would also be appreciated...I live in Cambridge, UK.
 Key Facts:
 Location: Cambridge, UK
@@ -1248,6 +1246,8 @@ I'm not currently a PHP developer but trying to become one as my day job is to w
 * Jacob Sherman (NYCJacob, [github](https://github.com/NYCJacob)) - I studied HTML and css several years ago but last year I studied C through Harvard's MOOC CS50x and it motivated me to do more.  I have a lot of javascript experience but for the past 6 months I have been working on PHP as I try to build my site webesq.net.  I want to take it to the next level.  I am using a basic mvc structure but no framework yet. Also I need help with workflow technologies such as composer, gulp, grunt, laravel and code testing. I would be grateful for someone who might review my code and just give me pointers one where to go next.  I would like to try contributing to open source as well if I can find some easy bugs to fix.
 
 * **Pasindu De Silva** (pasindu, [pasindud](https://github.com/pasindud)) - Been doing PHP development for sometime and recently going through php internals trying to fix some bugs and commenting on some, would like to know more about PHP internals.
+
+* **Kevin VanderWulp** (ruckbeard, [github](https://github.com/ruckbeard)) - I am looking to learn more about what it takes to be a web developer. I am looking to go from being a noob that has a hobby to being able to make money from programming. I have been teaching myself PHP, HTML5, JavaScript, Python, Django, Node.js, C#, and C++ for the last few years. I am familiar with advanced concepts such as OOP, design patterns, data structures, algorithms, and security, but don't have much experience implementing these concepts into actual projects. I am interested in freelancing or working on an open source project to get some real experience.
 
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
