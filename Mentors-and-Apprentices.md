@@ -187,6 +187,8 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
+* **Kevin VanderWulp** (ruckbeard, [github](https://github.com/ruckbeard) - I am looking to learn more about what it takes to be a web developer. I am looking to go from being a noob that has a hobby to being able to make money from programming. I have been teaching myself PHP, HTML5, JavaScript, Python, Django, Node.js, C#, and C++ for the last few years. I am familiar with advanced concepts such as OOP, design patterns, data structures, algorithms, and security, but don't have much experience implementing these concepts into actual projects. I am interested in freelancing or working on an open source project to get some real experience.
+
 * **Darren Tarrant** (djt1975, [github](https://github.com/djt1975) or [twitter](https://twitter.com/darrenjtarrant)) - <I have been working as a PHP full stack developer for a number of years. I have a background with Java and OOP but struggle with OOPHP in key aspects and would like some guidance. I would also like to work with Python and build some API's/web services. I am interested in contributing to an Open Source project, but don't know where to start. Some help with GIT would also be appreciated...I live in Cambridge, UK.
 Key Facts:
 Location: Cambridge, UK
