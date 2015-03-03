@@ -187,6 +187,8 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
+* **Matt Dawkins** ([github](https://github.com/mafu-d) or [twitter](https://twitter.com/mafu_d)) - I have been in web development since 2004. I love PHP, HTML, CSS (esp. SASS), Javascript (esp. jQuery). I use Laravel 4 and Kohana quite a bit, as well as Wordpress (and MODX, on occasion). I have a passion for simplicity and elegance, and an increasing interest in mobile. I tentatively use GIT, but because I'm the only developer where I work I have little/no experience of collaboration or contributing to open source projects. I'm based in Somerset, UK. I would love a mentor who can show me how to improve, check my code, suggest better ways of working, and get me involved in an open source project!
+
 * **Darren Tarrant** (djt1975, [github](https://github.com/djt1975) or [twitter](https://twitter.com/darrenjtarrant)) - <I have been working as a PHP full stack developer for a number of years. I have a background with Java and OOP but struggle with OOPHP in key aspects and would like some guidance. I would also like to work with Python and build some API's/web services. I am interested in contributing to an Open Source project, but don't know where to start. Some help with GIT would also be appreciated...I live in Cambridge, UK.
 Key Facts:
 Location: Cambridge, UK
