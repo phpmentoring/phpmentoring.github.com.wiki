@@ -1251,6 +1251,8 @@ I'm not currently a PHP developer but trying to become one as my day job is to w
 
 * **Kevin VanderWulp** (ruckbeard, [github](https://github.com/ruckbeard)) - I am looking to learn more about what it takes to be a web developer. I am looking to go from being a noob that has a hobby to being able to make money from programming. I have been teaching myself PHP, HTML5, JavaScript, Python, Django, Node.js, C#, and C++ for the last few years. I am familiar with advanced concepts such as OOP, design patterns, data structures, algorithms, and security, but don't have much experience implementing these concepts into actual projects. I am interested in freelancing or working on an open source project to get some real experience.
 
+* **Andrew Marcinkevičius** (ifdattic, [Twitter](https://twitter.com/ifdattic), [GitHub](https://github.com/ifdattic)) - I have been programming since 2011 (self-thought). I'm passionate about learning to expand my thinking horizonts. Mostly working with PHP, Symfony, AWS, MySQL, MongoDB. Got the ZCE & Symfony certificates. Also dabble with Node.js, Docker, Vagrant, Ansible. Recently started to learn about BDD. Find it very interesting and would love to increase my knowledge in TDD, BDD, DDD (testing in general). Would also be great to improve architecture and design skills so I could write better software solutions.
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
