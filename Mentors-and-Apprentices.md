@@ -1255,6 +1255,8 @@ I'm not currently a PHP developer but trying to become one as my day job is to w
 
 * **Andrew Marcinkevičius** (ifdattic, [Twitter](https://twitter.com/ifdattic), [GitHub](https://github.com/ifdattic)) - I have been programming since 2011 (self-thought). I'm passionate about learning to expand my thinking horizonts. Mostly working with PHP, Symfony, AWS, MySQL, MongoDB. Got the ZCE & Symfony certificates. Also dabble with Node.js, Docker, Vagrant, Ansible. Recently started to learn about BDD. Find it very interesting and would love to increase my knowledge in TDD, BDD, DDD (testing in general). Would also be great to improve architecture and design skills so I could write better software solutions.
 
+* **Jakub Zapletal** ([Twitter](https://twitter.com/ZapletalJakub), [GitHub](https://github.com/jakubzapletal)) - I am passionate developer always looking for new ways how to improve my skills. I am looking for a mentor who I could guide me and discuss my knowledge and ideas of implementation DDD, Behat scenarios for testing and documentation purpose and proper usage of enterprise design patterns with. I have about 12 years of experience in PHP. I am experienced in OOP, TDD, BDD (PhpSpec), standard design patterns and always trying to write clean code and good designed apps. 
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
