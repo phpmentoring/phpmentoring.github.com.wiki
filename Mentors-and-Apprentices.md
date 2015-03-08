@@ -1259,7 +1259,7 @@ I'm not currently a PHP developer but trying to become one as my day job is to w
 
 * **Va Lu** ( [GitHub](https://github.com/valu4298), [Facebook](https://www.facebook.com/luu.van.37)) - I have been programming with PHP since 2014 . I'm passionate about learning to expand my thinking horizonts. I have learned HTML, CSS, JavaScript and PHP. I hope i can improve my OOP knowledge and have some project to improve my coding style. Thanks
 
-* **Stewart Walter** (bigstylee, [github](https://github.com/bigstylee)) - I am based in Hampshire UK and have been using PHP for the last 10 years and been a professional full stack developer for the last 5 years.  I have a good understanding of OOP.  I am looking for someone to help to take my knowledge to the next level.  Topics which are of interest to me are SOLID principles, design patterns and TDD.  I recently started a personal project using ZF2 (see [github](https://github.com/bigstylee) to help me achieve these goals.  I would like a mentor to help oversee this project, bounce ideas off and generally advise on best practices.
+* **Stewart Walter** (bigstylee, [github](https://github.com/bigstylee)) - I am based in Hampshire UK and have been using PHP for the last 10 years and been a professional full stack developer for the last 5 years.  I have a good understanding of OOP.  I am looking for someone to help to take my knowledge to the next level.  Topics which are of interest to me are SOLID principles, design patterns and TDD.  I recently started a personal project using ZF2 (see [github](https://github.com/bigstylee)) to help me achieve these goals.  I would like a mentor to help oversee this project, bounce ideas off and generally advise on best practices.
 
 
 ## Currently Paired 
