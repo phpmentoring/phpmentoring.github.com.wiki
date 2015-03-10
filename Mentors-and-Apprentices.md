@@ -543,7 +543,7 @@ So I would be very grateful for a mentor who would like to help me grow and nurt
 
 * Josh Miller (dprvig, [github](https://github.com/dprvig)) - I am an intermediate PHP developer that understands the basics of MVC development. I want to advance my knowledge of OOP and learn how to build testable applications. I'm currently learning Laravel and have started to look into VIM as an editor (currently use Aptana, and sometimes Sublime Text 2).
 
-* Davi Moreira (davimoreira, [github](https://github.com/DaviMMoreira)) - I'm looking not only for a mentor but mainly for a professional partner with whom I can learn and share knowledge from now on. I have 8 months of experience with PHP 5.3.8 and MySQL 5.5.16, but I've worked with other languages (​​for desktop), and today I feel the need to have a focused direction to software quality, OOP, best practices and professional growth.
+* Davi Moreira (devdrops, [github](https://github.com/devdrops)) - I'm looking not only for a mentor but mainly for a professional partner with whom I can learn and share knowledge from now on. I have 8 months of experience with PHP 5.3.8 and MySQL 5.5.16, but I've worked with other languages (​​for desktop), and today I feel the need to have a focused direction to software quality, OOP, best practices and professional growth.
 
 * Dylan (mwuhahaha, [github](https://github.com/mwuhahaha)) - I'm a totally self taught guy that has reached (what I think is...) an intermediate level.  Currently, I am trying to move to specialize in Drupal and would love a Drupal mentor.  I am also hoping to find someone to help me fully understand OOP.  Thanks!
 
