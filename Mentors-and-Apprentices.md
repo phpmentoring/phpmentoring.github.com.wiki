@@ -1272,6 +1272,8 @@ I'm not currently a PHP developer but trying to become one as my day job is to w
 
 * **Stewart Walter** (bigstylee, [github](https://github.com/bigstylee)) - I am based in Hampshire UK and have been using PHP for the last 10 years and been a professional full stack developer for the last 5 years.  I have a good understanding of OOP.  I have been using ZF2 for some time now but would like to know how to get the most out of ZF2 while implementing SOLID princliples, apporopiate design patterns and TDD.  I have recently started work on a personal project ([github](https://github.com/bigstylee)) which I feel would benefit from validation and guidance.
 
+* **Allan Ramos** ( [Linkedin](br.linkedin.com/in/allangabrielrds), [Facebook](https://www.facebook.com/allangrds)) - I have learned HTML, CSS, JavaScript and PHP. I hope i can improve my OOP knowledge, best practices, how improve the php performance, design patterns and security practices. I can read in English, ut not talk so well.
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
