@@ -1272,7 +1272,7 @@ I'm not currently a PHP developer but trying to become one as my day job is to w
 
 * **Allan Ramos** ( [Linkedin](br.linkedin.com/in/allangabrielrds), [Facebook](https://www.facebook.com/allangrds)) - I have learned HTML, CSS, JavaScript and PHP. I hope i can improve my OOP knowledge, best practices, how improve the php performance, design patterns and security practices. I can read in English, ut not talk so well.
 
-* **Jeremy Trahan** ( [GitHub](github.com/wjtrahan)) - I've been developing in PHP professionally since September 2014.  I had built static sites before that for over 3 years.  My current goals in PHP right now are to improve my understanding of architecture, where everything goes in the MVC pattern, learning Laravel well, database design and queries, and improving with best practices.  I'm a strong self-learner, but would like some guidance in my development skills, career and someone to ask questions when I get stuck on something or just need some advice.  I currently live in Austin, TX.
+* **Jeremy Trahan** ( [GitHub](http://github.com/wjtrahan)) - I've been developing in PHP professionally since September 2014.  I had built static sites before that for over 3 years.  My current goals in PHP right now are to improve my understanding of architecture, where everything goes in the MVC pattern, learning Laravel well, database design and queries, and improving with best practices.  I'm a strong self-learner, but would like some guidance in my development skills, career and someone to ask questions when I get stuck on something or just need some advice.  I currently live in Austin, TX.
 
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
