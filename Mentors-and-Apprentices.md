@@ -1342,3 +1342,4 @@ I'm not currently a PHP developer but trying to become one as my day job is to w
 * airbone42 (mentor) / d0nske (apprentice) - Magento, OOP, Clean Code
 * Rob Allen (mentor) / John Durrant (apprentice) - ZF2
 * Jack Wall (mentor) / Glenn Kimble Jr (apprentice) - PHP, OOP, Laravel, Symfony2
+* svrnm (mentor) / zersiax (apprentice) - PHP, Laravel 
