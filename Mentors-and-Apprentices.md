@@ -1280,6 +1280,9 @@ I'm not currently a PHP developer but trying to become one as my day job is to w
 
 * **Bert Van de Casteele** ([Github](https://github.com/Alienpruts)) - I am a Drupal Developer currently working for 3SIGN.com, and would call myself a mediocre PHP developer, but always interested in learning from more experienced people than I am. Currently I am a bit in a 'pitfall' where I do not know what I would/should learn next, but for the moment my interest lies in OOP development (of which I have fair knowledge) and advanced PHP techniques / workflows. Other areas of interest include : Continuous integration, Debugging and Profiling , other CMS and Frameworks and general webdevelopment (CSS3, HTML5, JS). Also, I would like to improve my Git skills and basic knowledge of programming, but this strays a bit of the path of PHP Mentoring. I am Belgium based, BTW, but fluent in English / Dutch, so communication won't be a problem. I am active on the IRC channel under the moniker Alienpruts
 
+* **Max Kostjukevich** (maxicms [Github](https://github.com/maxicms)) - I'm working on a php developer since 2010, I can not say that I'm a novice, but sometimes my knowledge is not enough to solve the problems. I very much want to develop but is not there a man who could direct me in the right direction. I know the SSC, html. I want a more detailed understanding of Pattern MVC. There is another dream to learn English because I have it until the zero level. I live and work in Odessa, Ukraine
+
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
