@@ -185,6 +185,9 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
+* **Pete McFarlane** ([peterjohnmcfarlane@gmail.com](mailto:peterjohnmcfarlane@gmail.com), [@PeteJMcFarlane](https://twitter.com/PeteJMcFarlane), [github](https://github.com/petemcfarlane)) - Really want to learn more about BDD and DDD, and improve my testing skills with Behat and PHPSpec, and look into CI. I always seem to come up against hurdles at work so would like to do some other practice either with some made up little project or ideally contributing to another open source project. I have 5 years experience working as a developer, but I feel the more I know, the more I realise how much more there is to know! If you could spare even a very small amount of time or just answer some emails I would be very grateful. 
+Based in Leeds, UK
+
 *** Adam Morris *** @morris_fitness - have always worked in IT and more recently got my first position as a programmer developing main frame applications. Love everything about programming and would like to now like to add some more strings to my bow, interested in learning PHP, python and MySQL and anything else that an experienced developer thinks would be helpful! Already have experience in HTML CSS and some javascript and also mainframe programming, Very appreciative of any help that can be provided.
 Based in Nottingham UK.
 Please feel free to email me on morris_fitness@hotmail.co.uk 
