@@ -1295,6 +1295,8 @@ I'm not currently a PHP developer but trying to become one as my day job is to w
 
 * Jens Eeckhout (jenseeckhout, [github](https://github.com/jenseeckhout)) - I have been working as a PHP developer for almost 3 years. However, I feel that my knowledge of programming in PHP (or really just programming in general) has stagnated for a while now. Really want to start learning more again, but I feel like I need someone to push me in the right direction. I would like to learn more about frameworks and libraries, as well as databases (MySQL, mongodb especially). I'm located in Belgium, so timezone is GMT+1.
 
+* Alaina W (alaina13, [github](https://github.com/alaina13)) - I am fairly new to web development. I am beginner-intermediate/intermediate in HTML and CSS and have played with a few programming languages (Python, Ruby, and Java). I use WordPress and am a big fan of its CMS, but I want to learn PHP from the ground up. I live on the east cost of the United States, and my timezone is GMT-4.
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
