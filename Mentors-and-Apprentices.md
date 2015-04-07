@@ -1301,6 +1301,8 @@ I'm not currently a PHP developer but trying to become one as my day job is to w
 
 * Vyacheslav Leonov (LastRide, [github](https://github.com/LastRide)) - I worked for 2 years in PHP dev. What I used: PHP, JS, JQuery, Backbone, RabbitMQ, Redis, MySQL, huge projects, Kohana, Laravel, Codeigniter, CSS, HTML, GoogleAnalytics API, Adwords API, Twitter API, Payment systems API. I'm from Ukraine, Odessa. I would like to have a friend, master, to learn something new with him and to ask questions that I couldn't answer. I want to become real professional in PHP world.
 
+* **Tim Fevens** (tfevens, [github](https://github.com/tfevens), [twitter](https://twitter.com/tfevens)) - A self-taught PHP coder who wants to Level Up&trade;. I currently work doing basic front-end work, but my goal is to become a back-end engineer/full stack dev.. First 'real' experience with OOP in PHP was with Laravel 3 and 4 - but I'm still a hobby coder at best. Interested in PHP, OOP, Laravel, Redis, MySQL, NodeJS, Angular/Ember/React.
+
 
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
