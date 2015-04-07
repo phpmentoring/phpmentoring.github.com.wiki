@@ -1299,6 +1299,9 @@ I'm not currently a PHP developer but trying to become one as my day job is to w
 
 * **Chuyen Nguyen** (pastorale [Github](https://github.com/pastorale),[Twitter](https://twitter.com/ChuyenNguyen201) - I'm working on a php developer since mid 2013,Like Max Kostjukevich,I can not say that I'm a novice, but sometimes my knowledge is not enough to solve the problems.I want know more about PHP,JS,but i don't know where is the right way,i read a lot of book about programming but my skill improve very slowly,what is my wrong ? .I'm very happy to have a friend,a master to teach me about programming in PHP ,JS or other things, we can discuss about programming ,about life...so cool, i live in HCM city,Viet Nam ,so timezone is GMT+7, thanks .
 
+* Vyacheslav Leonov (LastRide, [github](https://github.com/LastRide)) - I worked for 2 years in PHP dev. What I used: PHP, JS, JQuery, Backbone, RabbitMQ, Redis, MySQL, huge projects, Kohana, Laravel, Codeigniter, CSS, HTML, GoogleAnalytics API, Adwords API, Twitter API, Payment systems API. I'm from Ukraine, Odessa. I would like to have a friend, master, to learn something new with him and to ask questions that I couldn't answer. I want to become real professional in PHP world.
+
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
