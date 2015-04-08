@@ -1301,6 +1301,10 @@ I'm not currently a PHP developer but trying to become one as my day job is to w
 
 * **Tim Fevens** (tfevens, [github](https://github.com/tfevens), [twitter](https://twitter.com/tfevens)) - A self-taught PHP coder who wants to Level Up&trade;. I currently work doing basic front-end work, but my goal is to become a back-end engineer/full stack dev.. First 'real' experience with OOP in PHP was with Laravel 3 and 4 - but I'm still a hobby coder at best. Interested in PHP, OOP, Laravel, Redis, MySQL, NodeJS, Angular/Ember/React.
 
+* **Hi, I am Henry from Canada, and I need a mentor to help me improve my php skills by guiding me through a project that I am working on for Volunteering. I know HTML and CSS to a intermediate extent. I have been working with MySQL and PHP. I am very enthusiastic and would love to learn with focus. I need a mentor who can help me with good practices, testing, basic debugging, opinions and preferably a little bit of java script. I am not asking for too much dedication, perhaps just one question every once in a while through the internet.
+Best regards,
+Henry  
+
 
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
