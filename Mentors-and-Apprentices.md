@@ -1305,6 +1305,7 @@ I'm not currently a PHP developer but trying to become one as my day job is to w
 Best regards,
 Henry  
 
+* **Anthony Allen (grassroot2013 [github](https://github.com/grassroot2013)) - I am currently a PHP software developer building data driven applications for insurance companies. I am looking to pair with someone so we can work together and I can grow into a full stack developer. I currently develop with a custom MVC framework that we use and I would like to gain a better understanding of OOP and design patterns. I have developed with WordPress mostly front end and I am familiar with Codeigniter and Laravel. I am 31 and used to do heating and air but 3 years ago I made the most awesome career change to become a developer and can't wait to learn more.  
 
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
