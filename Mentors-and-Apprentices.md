@@ -1307,6 +1307,8 @@ Henry
 
 * **Anthony Allen** (grassroot2013, [github](https://github.com/grassroot2013)) - I am currently a PHP software developer building data driven applications for insurance companies. I am looking to pair with someone so we can work together and I can grow into a full stack developer. I currently develop with a custom MVC framework that we use and I would like to gain a better understanding of OOP and design patterns. I have developed with WordPress mostly front end and I am familiar with Codeigniter and Laravel. I am 31 and used to do heating and air but 3 years ago I made the most awesome career change to become a developer and can't wait to learn more.  
 
+***Aaron Chock*** (Aaron, [github](https://github.com/achock)) - I'm a web developer with some experience, currently working as a frontend developer. I have been teaching myself PHP, JavaScript, Ruby, Rails, Node.js, Angular for the last few years.I am familiar with advanced concepts such as OOP, design patterns, data structures, algorithms, and security, but don't have much experience implementing these concepts into actual projects. I am interested in mobile architecture and maybe moving into e-commerce side of things. Would be willing to work on an open source project to get some real experience. I'm on UTC-6.
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
