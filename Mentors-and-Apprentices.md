@@ -1373,3 +1373,4 @@ Henry
 * Jack Wall (mentor) / Glenn Kimble Jr (apprentice) - PHP, OOP, Laravel, Symfony2
 * svrnm (mentor) / zersiax (apprentice) - PHP, Laravel 
 * svrnm (mentor) / manpenaloza (apprentice) - PHP, Laravel 
+* Jack Wall / Alienpruts - Modern PHP
