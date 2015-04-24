@@ -1311,6 +1311,8 @@ Henry
 
 * ***Aaron Chock*** (Aaron, [github](https://github.com/achock)) - I'm a web developer with some experience, currently working as a frontend developer. I have been teaching myself PHP, JavaScript, Ruby, Rails, Node.js, Angular for the last few years.I am familiar with advanced concepts such as OOP, design patterns, data structures, algorithms, and security, but don't have much experience implementing these concepts into actual projects. I am interested in mobile architecture and maybe moving into e-commerce side of things. Would be willing to work on an open source project to get some real experience. I'm on UTC-6.
 
+* ***Dominic Jones*** (haakym, [github](https://github.com/haakym)) - Currently working as a lone web developer at a non-tech company, developing mostly internal web applications. I use Laravel for all my projects and the usual front end technologies html/css/js. In terms of my current learning I read whatever I can get my hands on, I am a subscriber to laracasts and I'm currently trying to participate more on Stackoverflow. My aims are to learn and become more confident with PHP in general, OOP, design patterns, best practices and maybe even one day contribute to open source projects. I hope I'd be a great apprentice for whoever is willing to take me on, thanks!
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
