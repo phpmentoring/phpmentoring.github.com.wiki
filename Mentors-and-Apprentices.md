@@ -187,6 +187,9 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
+* **Kurt Aschliman** ([email](mailto:kurt.aschliman@gmail.com), [github](https://github.com/kurtaschliman)) - 
+Entrepreneur and mid-level developer seeking to increase overall capabilities in code quality, design and testing. Specifically interested in TDD and BDD in how they can help drive speed, efficiency and accuracy to client needs. As a business owner / partner, I'm interested in growing methodologies for leading teams well. I love to learn and grow in knowledge and wisdom and believe much more can be accomplished with others than alone.
+
 * **Alex Callard** ([email](mailto:alex@wearenotmachines.com), [github](https://github.com/wearenotmachines)) - Experienced Developer looking for support and reassurance in building larger and higher performing PHP applications. I'm senior dev in a small Agile team so I worry a lot about continuous integration, automated testing and proper project management techniques.  I would love to work with someone who could give me ocassional guidance and pass on some great tips in scaling out applications and building for the future.  I'm looking to build my skills in DDD, TDD and BDD in the immediate future so anyone up for talking about that would be awesome.
 
 * **Anel Bejtovic** ([email](mailto:anel.bejtovic@gmail.com), [github](https://github.com/housefrommars)) - I have around 5 years of experience in working with PHP and MySql. My main reason for joining apprentices program is to learn more about OOP concepts in PHP and also to learn how to write simple and clean code. I'm self-taught so for the first 2 years of my career as developer I have often written spaghetti code. Now I'm trying to fix that and I feel that this would be a good opportunity for me to first get more social with other developers and also improve my skills. 
