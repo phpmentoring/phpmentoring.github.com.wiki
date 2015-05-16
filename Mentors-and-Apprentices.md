@@ -187,6 +187,15 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
+* **Francisc Munteanu** ([email](mailto:munteanu.francisc@gmail.com) ([twitter](https://twitter.com/franciscmuntean)), - Modena Italy.
+Hello to everyone, i've just discovered this wonderfull website today, at the PHPDay in Verona Italy. 
+So now i've decided to search for someone that can help me to improve my skills as a web developer/programmer. I'm working in a company here in Italy that delivers average/big projects for big Italian companies. 
+I've started about 4 years ago with RPG,CLP,CGI,HTML and JS programming on IBMI systems, in the last two years we also started programming in php with Jquery,jQgrids for web development on IBMI.I just started to write Unit and Acceptance Tests with Codeception, i use composer, git, svn, DBAL and other Tools. I have some understanding about OOP, SOLID and Design Patterns but i don't have enough knowledge and experience to implement them in production.I really would like to improve my skills with best practices, writing clean, readable,maintainable code. My interest include OOP, SOLID, Design Patterns,DDD, TDD, BDD, MVC, frameworks( maybe ZF), Doctrine, Continuous Integration, Apache, Linux, Open Source .... as you can see i'm very passionate and really intrested to learn new things and share them with others. Besides coding, I would love to improve my english too.
+I'm 26 years old. 
+Languages: Romanian(Native), Italian(Native), English(Good reading/writing,poor speaking).
+My preferred hours are in the evening, past 20:00 pm GMT +1, or during the weekend.
+Thank you.. and hope that someone can answer me.
+
 * **Kurt Aschliman** ([email](mailto:kurt.aschliman@gmail.com), [github](https://github.com/kurtaschliman)) - 
 Entrepreneur and mid-level developer seeking to increase overall capabilities in code quality, design and testing. Specifically interested in TDD and BDD in how they can help drive speed, efficiency and accuracy to client needs. As a business owner / partner, I'm interested in growing methodologies for leading teams well. I love to learn and grow in knowledge and wisdom and believe much more can be accomplished with others than alone.
 
