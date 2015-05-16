@@ -1334,6 +1334,8 @@ Henry
 * HTTP/HTTPS protocols
 * Web services REST/SOAP
 
+* **Francesco Abeni** (@f_abeni, [github](https://github.com/zanardigit)) - PHP web developer evolving from Joomla to Symfony. Aiming to extend and enhance my knowledge in: Unit Testing & TDD, design patterns.
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
