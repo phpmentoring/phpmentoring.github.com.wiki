@@ -1345,6 +1345,9 @@ Henry
 
 * **Francesco Abeni** (@f_abeni, [github](https://github.com/zanardigit)) - PHP web developer evolving from Joomla to Symfony. Aiming to extend and enhance my knowledge in: Unit Testing & TDD, design patterns.
 
+* **Alessandro Galli** (@Algatux, [github](https://github.com/Algatux)) - Developer interested in every new technology. Actually I'm working for a company in Milan using Symfony 2. In the past I've worked with Zend Framework 1.*, Python, Objective-C (iOs). In my free time I'm exploring Laravel Framework, docker, queues and No-SQL databases.
+I'm Interested in Laravel, Node, Docker (PaaS), Mongo, Neo4js, websockets. My expectations are to use theese technologies to improve an open source project that I'm starting right now on my github account to exercise
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
