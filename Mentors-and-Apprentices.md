@@ -187,7 +187,7 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
-* <a name="canyavall">**Miguel Perello**</a> ([email](mailto:canyavall@gmail.com)  - Zurich - Switzerland.
+* <a name="canyavall">**Miguel Perello**</a> ([email](mailto:canyavall@gmail.com)) - Zurich - Switzerland.
 Hello! I'm an Spanish guy working in Switzerland in PHP, I've discovered this site thanks to PHPDay in Verona and I've decided to try to find a mentor to improve my skills. 
 My experience in PHP is no more than 2 year but I've been always in touch with it, I've also some experience programming in ABAP (2.5 years). Actually I'm working in a company in Switzerland and we have decided to rebuild the platform, so now is coming a lot of work and I have no partner to create it (still).
 I'd like to find a mentor that can help me to optimize my code, give me some tips, share information and learn each other, also, I think I need somebody with who I can discuss some project designs and to help me a bit with the interfaces (sorry, I got a bit stuck there to when implement them) and with the tests.
