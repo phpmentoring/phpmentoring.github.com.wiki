@@ -187,6 +187,8 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
+```* <Thomas Wilson> (<t0mm0r>, [github](https://github.com/t0mm0r)) - <I work as a web developer and systems administrator for a global non profit in the Christian publishing industry.  I am the primary Magento developer on my team.  I also do development for Wordpress and write automation scripts for our systems using bash, ruby, or python or a combination thereof.  I've only been programming for 2 years.  I'm starting to get pretty comfortable with PHP and OOP.  I am primarily looking for someone to help me better understand the Magento platform and how to write custom modules in a standard and clean way.  Before I got into programming I studied communication and media production.  If anyone needs help with photography, video production, technical communication, copywriting, or anything else along those lines, I'd love to help!>```
+
 * <a name="canyavall">**Miguel Perello**</a> ([email](mailto:canyavall@gmail.com)) - Zurich - Switzerland.
 Hello! I'm an Spanish guy working in Switzerland in PHP, I've discovered this site thanks to PHPDay in Verona and I've decided to try to find a mentor to improve my skills. 
 My experience in PHP is no more than 2 year but I've been always in touch with it, I've also some experience programming in ABAP (2.5 years). Actually I'm working in a company in Switzerland and we have decided to rebuild the platform, so now is coming a lot of work and I have no partner to create it (still).
