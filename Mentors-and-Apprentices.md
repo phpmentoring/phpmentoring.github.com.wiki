@@ -1362,6 +1362,8 @@ I'm Interested in Laravel, Node, Docker (PaaS), Mongo, Neo4js, websockets. My ex
 
 *  **Shouvik Roy** ([github](https://github.com/royshouvik),[twitter](https://twitter.com/shouvikroy)) - I am a beginner in the world of web development. I have basic skills on HTML/CSS, Javascript/jQuery and PHP. I want to learn about building scalable and secure applications using PHP and Full Stack Web Development in general. I am proficient in Automation testing in Selenium, so may be you can learn a thing or two from me as well.
 
+* **Mina Khalil** ([github](https://github.com/minaeakhalil)) - I am an intermediate to advanced PHP developer. I've been working with PHP since 4+ years now. I've good skills with JS, jQuery, Twig, Silex, HTML/CSS, MySQL, and LAMP. I need to improve my code designs, have better code optimization, more experience with exception handling, unit testing as well as behavior testing. Bottom line, I need to improve my developing skills by being mentored form the best in the PHP community, which will also pave the way for a new mentor.
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
