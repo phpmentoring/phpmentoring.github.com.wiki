@@ -78,7 +78,9 @@ Once you have added yourself to the list, take a look through the list to see if
 
 * ~~Court Ewing (epixa/Court, [github](https://github.com/epixa)) - Accepting any developers that wish to build maintainable, scalable apps in PHP~~
 
-* Sebastian Frohm (dasfisch, [github](https://github.com/dasfisch/) - Accepting developers of any level that are willing to learn; looking to start with PHP; or just want to talk about development strategies, scalability, front to end architecture, coding standards, or anything else said person can think of.
+* Sebastian Frohm (dasfisch, [github](https://github
+
+com/dasfisch/) - Accepting developers of any level that are willing to learn; looking to start with PHP; or just want to talk about development strategies, scalability, front to end architecture, coding standards, or anything else said person can think of.
 
 * ~~Lineke Kerckhoffs-Willems (lineke, [github](https://github.com/lineke)) - With over 9 years of experience with PHP and some experience with teaching I would love to get involved and teach the things I know like PHP in general, OOP, Design Patterns, Quality Assurance, MySQL, etc.~~
 
@@ -1363,6 +1365,10 @@ I'm Interested in Laravel, Node, Docker (PaaS), Mongo, Neo4js, websockets. My ex
 *  **Shouvik Roy** ([github](https://github.com/royshouvik),[twitter](https://twitter.com/shouvikroy)) - I am a beginner in the world of web development. I have basic skills on HTML/CSS, Javascript/jQuery and PHP. I want to learn about building scalable and secure applications using PHP and Full Stack Web Development in general. I am proficient in Automation testing in Selenium, so may be you can learn a thing or two from me as well.
 
 * **Mina Khalil** ([github](https://github.com/minaeakhalil)) - I am an intermediate to advanced PHP developer. I've been working with PHP since 4+ years now. I've good skills with JS, jQuery, Twig, Silex, HTML/CSS, MySQL, and LAMP. I need to improve my code designs, have better code optimization, more experience with exception handling, unit testing as well as behavior testing. Bottom line, I need to improve my developing skills by being mentored form the best in the PHP community, which will also pave the way for a new mentor.
+
+Use this template to add yourself to the list: ```* <Your Name> (<online handle>, [github](https://github.com/<pagelink>)) - <Your description of your skills and interest in the program as a mentor or apprentice.>```
+
+* **Kyle Daniel** ([github](https://github.com/kylerdanielster)) - I am a computer science student looking to learn php web development, every aspect. I have dabbled a little but am a novice no doubt. Particularly interested in Laravel 5. I am overwhelmed with the amount of information out there and I am looking for direction and structure. I am ready an willing to put in the work(hard work). I already do. I am constantly trying to learn new things and I truly enjoy learning and i look forward to working with a mentor.
 
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
