@@ -1372,6 +1372,8 @@ I'm Interested in Laravel, Node, Docker (PaaS), Mongo, Neo4js, websockets. My ex
 
 * **Maidul Hassan** ([twitter](https://twitter.com/maidulhassan)) - I am Maidul Hassan from Bangladesh. I learnt HTML, CSS and a little bit PHP throough various sources. I now a little lost in the web development arena. I want to learn from a mentor and want to build my career in PHP. I want to learn a Framework (Laravel), TDD and BDD and overall wise directions. I'll be a humble learner and time won't be a problem. Thanks.
 
+* **Jens Descamps** (Shnilj, [github](https://github.com/Shnilj), [email](mailto:jens@jensdescamps.be)) - I am a webdeveloper from Belgium looking for a mentor to bounce ideas off of and to learn more about Symfony2/Laravel, TDD and BDD. I have been working as a webdeveloper for aprox. 4 years, but because I've always worked on my own I have no idea how other people/companies work nor how I should be working. If you are interested in helping an apprentice find his way around the professional world of PHP, feel free to contact me. Thanks in advance!
+
 
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
