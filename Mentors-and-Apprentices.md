@@ -1374,6 +1374,8 @@ I'm Interested in Laravel, Node, Docker (PaaS), Mongo, Neo4js, websockets. My ex
 
 * **Jens Descamps** (Shnilj, [github](https://github.com/Shnilj), [email](mailto:jens@jensdescamps.be)) - I am a webdeveloper from Belgium looking for a mentor to bounce ideas off of and to learn more about Symfony2/Laravel, TDD and BDD. I have been working as a webdeveloper for aprox. 4 years, but because I've always worked on my own I have no idea how other people/companies work nor how I should be working. If you are interested in helping an apprentice find his way around the professional world of PHP, feel free to contact me. Thanks in advance!
 
+* **Helder Santana** ([email](mailto:contato@heldersantana.net), [github](https://github.com/helderjs)) - Hi there, I'm Helder from Brazil. I'm an experienced developer and I have worked with PHP for about 8 years. I'm looking for grow up my career and go up to next step from software development. I am trying to get better coding practices, Testing, DDD, Software Architecture. I hope to find a mentor to support me to think about building larger and higher performing PHP applications. I worry a lot about continuous integration, automated testing and proper project management techniques.
+
 
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
