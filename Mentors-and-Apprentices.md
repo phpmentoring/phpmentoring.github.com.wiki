@@ -193,6 +193,7 @@ I'm UK based, so I am available most evenings and weekends.
 I'm a former embedded Linux software developer (with many years experience) that's 
 made a career change to web development. Over the past couple years I've taught myself pretty much
 the full web dev stack HTML/CSS/Javascript/jQuery/PHP/MySQL/Node.js/MongoDB and built/deployed a few sites.
+At this point I'd consider myself to be an intermediate PHP programmer.
 I'm mostly interested in backend development with PHP/databases/REST/Big data etc and landing an entry
 level position (in SF bay area). I'm hoping to pair up with a mentor in the SF bay area that can give some guidance for improving my development/technical skills and some career advice.
 
