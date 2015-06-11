@@ -190,12 +190,13 @@ I'm UK based, so I am available most evenings and weekends.
 ## Apprentices Currently Accepting Mentors
 
 * **Ray Mompoint** ([email](mailto:raynaldmo@gmail.com), [github](https://github.com/raynaldmo)) - 
+Location : USA/San Francisco Bay Area
 I'm a former embedded Linux software developer (with many years experience) that's 
 made a career change to web development. Over the past couple years I've taught myself pretty much
 the full web dev stack HTML/CSS/Javascript/jQuery/PHP/MySQL/Node.js/MongoDB and built/deployed a few sites.
 At this point I'd consider myself to be an intermediate PHP programmer.
 I'm mostly interested in backend development with PHP/databases/REST/Big data etc and landing an entry
-level position (in SF bay area). I'm hoping to pair up with a mentor in the SF bay area that can give some guidance for improving my development/technical skills and some career advice.
+level position (in US/San Francisco bay area). I'm hoping to pair up with a mentor that can give some guidance for improving my development/technical skills and some career advice.
 
 * <a name="Thomas Wilson">Thomas Wilson</a> (<t0mm0r>, [github](https://github.com/t0mm0r)) ([email](mailto:thomasscot@gmail.com)) - Grand Rapids, Michigan - I work as a web developer and systems administrator for a global non profit in the Christian publishing industry.  I am the primary Magento developer on my team.  I also do development for Wordpress and write automation scripts for our systems using bash, ruby, or python or a combination thereof.  I've only been programming for 2 years.  I'm starting to get pretty comfortable with PHP and OOP.  I am primarily looking for someone to help me better understand the Magento platform and how to write custom modules in a standard and clean way.  Before I got into programming I studied communication and media production.  If anyone needs help with photography, video production, technical communication, copywriting, or anything else along those lines, I'd love to help!
 
