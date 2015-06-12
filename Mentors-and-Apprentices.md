@@ -1382,6 +1382,18 @@ I'm Interested in Laravel, Node, Docker (PaaS), Mongo, Neo4js, websockets. My ex
 
 * **Helder Santana** ([email](mailto:contato@heldersantana.net), [github](https://github.com/helderjs)) - Hi there, I'm Helder from Brazil. I'm an experienced developer and I have worked with PHP for about 8 years. I'm looking for grow up my career and go up to next step from software development. I am trying to get better coding practices, Testing, DDD, Software Architecture. I hope to find a mentor to support me to think about building larger and higher performing PHP applications. I worry a lot about continuous integration, automated testing and proper project management techniques.
 
+* **Dharmendra Singh** ([github](https://github.com/dharmendrasingh715), [twitter](https://twitter.com/Dharm715)) - I am an intermediate PHP developer. I've been working with PHP since 3+ years now. I also like to work with JS, jQuery . I need to improve my coding skills, and learn how to optimize my code, I want to dig deep into design patterns. Recently I have been working with APIs but I am worried about performance and scaling of same. I will be very happy to meet people with a vast experience and interest in the following
+* Architecture designing for small/medium/large scale PHP applications
+* Object oriented programming with PHP
+* Design patterns
+* PHP best coding practices in terms of security, optimization, maintainability, readability etc
+* Databases: Mysql, MongoDB etc
+* Caching
+* Operating systems: Linux
+* Web servers: Apache, Nginx etc
+* HTTP/HTTPS protocols
+* Writing Web services REST/SOAP
+thanks.
 
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
