@@ -1393,7 +1393,6 @@ I'm Interested in Laravel, Node, Docker (PaaS), Mongo, Neo4js, websockets. My ex
 * Web servers: Apache, Nginx etc
 * HTTP/HTTPS protocols
 * Writing Web services REST/SOAP
-thanks.
 
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
