@@ -190,7 +190,7 @@ I'm UK based, so I am available most evenings and weekends.
 ## Apprentices Currently Accepting Mentors
 
 * **Chris Woodley** ([email](mailto:chriswoodley@me.com), [github](https://github.com/chriswoodley), [website](http://cwoodley.com), Ohio, United States)
-I have over 10+ years of web development experience in both front-end and PHP back-end development. I am a jack of all trades kind of guy with no real focus. I would like to become more proficient as a PHP developer. Learning how to develop applications through Test Driven Development (TDD) principles and utilizing Design Patterns really interest me and I would like to pair up with mentor that can help me level up.
+I have over 10+ years of web development experience in both front-end and PHP back-end development. I am a jack of all trades kind of guy with no real focus. I would like to become more proficient as a PHP developer. Learning how to develop applications through Test Driven Development (TDD) principles and utilizing Design Patterns really interest me. I would like to pair up with mentor that can help me level up in those areas.
 
 
 * **Ray Mompoint** ([email](mailto:raynaldmo@gmail.com), [github](https://github.com/raynaldmo))
