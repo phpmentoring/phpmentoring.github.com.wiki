@@ -189,6 +189,10 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
+* **Nicolas Widart** ([github](https://github.com/nWidart), [twitter](https://twitter.com/nicolaswidart)) I’m a php developer from Belgium, working professionally as a php developer since 2013, and started developing about 3 years before that for fun and enjoyment. I started working at a web agency but realised I preferred working remotely as my own boss. So I started working as a freelancer since May 2015. 
+This is the reason  I’m looking for a mentor to guide me / giving advice  on running a business as a freelancer. Pretty much everything related to career development / growth.
+ 
+
 * **Chris Woodley** ([email](mailto:chriswoodley@me.com), [github](https://github.com/chriswoodley), [website](http://cwoodley.com), Ohio, United States)
 I have over 10+ years of web development experience in both front-end and PHP back-end development. I am a jack of all trades kind of guy with no real focus. I would like to become more proficient as a PHP developer. Learning how to develop applications through Test Driven Development (TDD) principles and utilizing Design Patterns really interest me. I would like to pair up with mentor that can help me level up in those areas.
 
