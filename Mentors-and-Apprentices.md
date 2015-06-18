@@ -189,6 +189,9 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
+* **Sam Rhoades**([github](https://github.com/com/srhoades28), [twitter](https://twitter.com/IamSamRhoades),[email](mailto:srhoades28@gmail.com)) - Aspiring Web Developer in Denver, USA. 
+I currently work as a consultant in corporate finance. I don't find the work very stimulating and I've chosen web development because of the challenging, puzzle-like nature of the work, and constant learning required to succeed. I've been learning PHP for about 3 months now, so I'm not a total beginner, but not yet intermediate either. I would like the meet someone who can help me find the right resources, guide me through projects, teach me best practices and motivate me as I try to break into the field. I'm currently working on a website built in CodeIgniter that uses databases, sessions, user authentication, an external api, javascript and twitter bootstrap. I'd like to learn more about using OOP, Design patterns, different frameworks, and really anything else PHP related. Thanks!
+
 * **Nicolas Widart** ([github](https://github.com/nWidart), [twitter](https://twitter.com/nicolaswidart)) I’m a php developer from Belgium, working professionally as a php developer since 2013, and started developing about 3 years before that for fun and enjoyment. I started working at a web agency but realised I preferred working remotely as my own boss. So I started working as a freelancer since May 2015. 
 This is the reason  I’m looking for a mentor to guide me / giving advice  on running a business as a freelancer. Pretty much everything related to career development / growth.
  
