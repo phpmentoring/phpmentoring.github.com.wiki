@@ -78,7 +78,7 @@ Once you have added yourself to the list, take a look through the list to see if
 
 * ~~Court Ewing (epixa/Court, [github](https://github.com/epixa)) - Accepting any developers that wish to build maintainable, scalable apps in PHP~~
 
-* Sebastian Frohm (dasfisch, [github](https://github.com/dasfisch/) - Accepting developers of any level that are willing to learn; looking to start with PHP; or just want to talk about development strategies, scalability, front to end architecture, coding standards, or anything else said person can think of.
+* Sebastian Frohm (dasfisch, [github](https://github.com/dasfisch/)) - Accepting developers of any level that are willing to learn; looking to start with PHP; or just want to talk about development strategies, scalability, front to end architecture, coding standards, or anything else said person can think of.
 
 * ~~Lineke Kerckhoffs-Willems (lineke, [github](https://github.com/lineke)) - With over 9 years of experience with PHP and some experience with teaching I would love to get involved and teach the things I know like PHP in general, OOP, Design Patterns, Quality Assurance, MySQL, etc.~~
 
