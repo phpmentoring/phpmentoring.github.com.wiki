@@ -1409,6 +1409,8 @@ I'm Interested in Laravel, Node, Docker (PaaS), Mongo, Neo4js, websockets. My ex
 
 * **Graham Wood** ([github](https://github.com/GrahamWood)) - I've played around with PHP and web development in the past, but now I would like to get serious.  I am interested in learning to build web applications using PHP and Javascript.  I have worked on learning JavaScript, and I am somewhat proficient in JQuery and Angular, along will vanilla JS. When it comes to PHP I have been studying PHP OOP best practices and also I have been looking into the Laravel framework.  I've also been working on learning SQL, mostly using Sqlite and MySQL so far.  Coming from working with JS frameworks I'm also interested in building RESTful APIS. I'm hoping to be able to work towards doing freelance work or getting a remote web development job.  Currently I am in Dubai, but when my non-programming contract here finishes I will be relocating.
 
+**Matt Trask** ([github](https://github.com/rocketpastsix)) - Ive been self teaching PHP for over a year now, but want to get more serious and be able to start contributing to open source projects. I'd like to be employed soon as well, my current job isnt exactly what I want to be doing. I know the basics of OOP but would love to really learn Laravel, as well as a deeper understanding of Javascript. Outside of that, I would like to work on public speaking too. 
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
