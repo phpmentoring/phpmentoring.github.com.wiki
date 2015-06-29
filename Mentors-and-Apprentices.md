@@ -1416,6 +1416,9 @@ I'm Interested in Laravel, Node, Docker (PaaS), Mongo, Neo4js, websockets. My ex
 
 **Matt Trask** ([github](https://github.com/rocketpastsix)) - Ive been self teaching PHP for over a year now, but want to get more serious and be able to start contributing to open source projects. I'd like to be employed soon as well, my current job isnt exactly what I want to be doing. I know the basics of OOP but would love to really learn Laravel, as well as a deeper understanding of Javascript. Outside of that, I would like to work on public speaking too. 
 
+**Davide Fantuzzi** ([email](mailto:fantuzzidavide@gmail.com),[twitter](https://twitter.com/utnaf), [github](https://github.com/utnaf)) - PHP is part of my life since 2006, when I first met it at school at the age of 18. I work in web development since 2008, I love to attend conferences e read technical blogs and books. I'm currently a Web Developer in Milan, Italy and I'd like to become a freelance in the next 2 years. For doing so, I need to improve and consolidate my skills. I've got knowledge in OOP, MySql, JavaScript, Git and other cool stuff... but I'd really love to learn TDD and testing in general, CI, SOLID, and learn Laravel more in deep.
+
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
