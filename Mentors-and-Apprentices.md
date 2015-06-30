@@ -1420,6 +1420,8 @@ I'm Interested in Laravel, Node, Docker (PaaS), Mongo, Neo4js, websockets. My ex
 
 **Adriano Real** ([email](ajr901@gmail.com), [twitter](http://twitter.com/aj_I_am)) - Self taught in pretty much everything web/tech related. Most things have been great this way but PHP hasn't gone so well. I think I need some structure and proper guidance. Kind of a beginner but not an absolute beginner. Have a decent handle on the basics. Looking to become an advanced PHP developer in due time. I want to build things. Building things make me feel good. Looking for vanilla PHP, or framework based guidance (Laravel, maybe?). I'm not really picky on which one. I'm a quick study so I think I'll be a good student. Thanks! 
 
+**Auk Holtrop** ([github](https://github.com/aukholtrop), [email](mailto:aukholtrop@gmail.com)) - Last year I attended the Meetup of PHP in the Netherlands. I am educated in Business IT and management (Bsc). I have basic knowledge of programmering like JAVA en SQL. I worked as a webdeveloper. Before that I worked as a business administrator for the purpose of implementation of IT in medical applications and process industry. The system of the last was based on Oracle. The first goal is improve my skills to code in PHP, and the second goal is to work in IT in a new job. So who would help me?
+
 
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
