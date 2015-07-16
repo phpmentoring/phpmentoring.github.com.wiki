@@ -183,6 +183,8 @@ I'm UK based, so I am available most evenings and weekends.
 
 * Jack Wall (@jackw411 [website](http://jackwall.io) [email](mailto:jw@jack.gd)) - Developer with five years experience looking to mentor somebody looking to learn about Modern PHP Development (SOLID principles, DI, Loose Coupling, TDD, DDD, Application Architecture, etc)
 
+* Daniel Karp (karptonite, [github](https://github.com/karptonite), @karptonite) - Developer with 7 years experience with PHP and MySQL, also working with js and Angular, some Laravel and Silex. I'd like to help someone who would like to learn about subjects such as TDD, better OOP (including SOLID principles), working with legacy systems, maybe some code review and/or pair programming. There is a lot more that I don't know than that I know, but I figure someone with my experience would have been very useful to me a few years ago. :) The best time for me to meet is between 10 am and noon Eastern (US) time.
+
 ## Apprentices Currently Accepting Mentors
 
 
