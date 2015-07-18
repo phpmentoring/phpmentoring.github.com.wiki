@@ -1,16 +1,16 @@
 # Mentors and Apprentices
-If you are interested in mentoring or being mentored, please [Shahid Abdullah](https://github.com/phpmentoring/phpmentoring.github.com/wiki/Mentors-and-Apprentices/_edit) to the respective list below, including a short description of your goals in being a mentor or apprentice. Signing up puts you under no obligation to accept a mentor or apprentice; it simply gives us an indication of who might be interested.  
+If you are interested in mentoring or being mentored, please [add your name](https://github.com/phpmentoring/phpmentoring.github.com/wiki/Mentors-and-Apprentices/_edit) to the respective list below, including a short description of your goals in being a mentor or apprentice. Signing up puts you under no obligation to accept a mentor or apprentice; it simply gives us an indication of who might be interested.  
 If your email address is not available via your GitHub profile, please leave it here, or make yourself available in the [IRC channel](http://webchat.freenode.net/?channels=phpmentoring&uio=MTE9MjI2dd).
 
 Where to put my name?
 
 * If you want to be a mentor add your name to the list of [Mentors Currently Accepting an Apprentice](#mentors-currently-accepting-an-apprentice),
-* If you want to be an apprentice add your name to the list of [Shahid Abdullah](#apprentices-currently-accepting-mentors)
+* If you want to be an apprentice add your name to the list of [Apprentices Currently Accepting Mentors](#apprentices-currently-accepting-mentors)
 * If you found a match, add that to the list of [Currently Paired](#currently-paired) mentors and apprentices.
 
 How to put my name?
 
-Use this template to add yourself to the list: ```* <Shahid Abdullah> (<sha587>, [github](https://github.com/<pagelink>)) - <I have been working on php for over a year now. Quite frankly over the period of time I have adopted bad habits of PHP that are mainly related tp old PHP code but now I am determined and willing tu put lot of effort to correct mistakes. I am insanly paranoid to follow good practices. Not that I know all of it but I always try to make sense of them and try to get good understanding of those principles before put them into action. I have worked in CakePHP, my first framework but than I saw Laravel and really liked it and now I am trying to learn this framework. But I believe PHP is more than just few frameworks and believe in coming days PHP will show more strength than it has now. >```
+Use this template to add yourself to the list: ```* <Your Name> (<online handle>, [github](https://github.com/<pagelink>)) - <Your description of your skills and interest in the program as a mentor or apprentice.>```
 
 Once you have added yourself to the list, take a look through the list to see if anyone might be a good match for you. We'll try to match people up, but your best bet is to help yourself.
 
