@@ -1431,6 +1431,8 @@ I'm Interested in Laravel, Node, Docker (PaaS), Mongo, Neo4js, websockets. My ex
 
 **Matt Van Meter** ([github](https://github.com/mavame), [email](mailto:mvanmeter1@gmail.com)) - I'm a programmer with 5 years of experience with PHP, but my primary experience is in Drupal 7. I'm eager to expand my competency of PHP and pick up more projects. I have some experience with Laravel 4 and 5. I have lots of experience with PHP, and the frontend including responsive web design, HTML5, CSS3, and Javascript. My goal is to become a PHP developer and contribute to open source projects. I'm available between 8-9am, 12pm-1pm, and after 5pm EST.
 
+**Shahid Abdullah** ([github](https://github.com/shah587)) - I have been working on PHP for over a year now. Quite frankly over the period of time I have adopted bad habits of PHP that are mainly related to old PHP code but now I am determined and willing to put lot of effort to correct mistakes. I am insanely paranoid to follow good practices. Not that I know all of it but I always try to make sense of them and try to get good understanding of those principles before put them into action. I have worked in CakePHP, my first framework but than I saw Laravel and really liked it and now I am trying to learn this framework. But I believe PHP is more than just few frameworks and believe in coming days PHP will show more strength than it has now.
+
 ## Currently Paired 
 * Dan Morgan (mentor)/ Ramsai (apprentice) - learning frameworks, OOP, or general questions about freelancing
 * agentile (mentor) / ChrisFapper (apprentice) - git, php, architecture, oop, best practices, security
