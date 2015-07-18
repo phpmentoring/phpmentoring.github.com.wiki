@@ -185,6 +185,8 @@ I'm UK based, so I am available most evenings and weekends.
 
 * Daniel Karp (karptonite, [github](https://github.com/karptonite), @karptonite) - Developer with 7 years experience with PHP and MySQL, also working with js and Angular, some Laravel and Silex. I'd like to help someone who would like to learn about subjects such as TDD, better OOP (including SOLID principles), working with legacy systems, maybe some code review and/or pair programming. There is a lot more that I don't know than that I know, but I figure someone with my experience would have been very useful to me a few years ago. :) The best time for me to meet is between 10 am and noon Eastern (US) time.
 
+* Pascal de Vink ([twitter](@pascaldevink), [github](http://github.com/pascaldevink)) - Developer for 8 years with a background in both Java and PHP (using symfony, zend framework 1, slim framework). In my spare time I co-organize [AmsterdamPHP](http://php.amsterdam). I'd love to help somebody who wants to get started in the development/PHP world or who has started already but feels a bit stuck now. Topics such as OOP, patterns, DDD, overal working processes or even working with other developers (I've been a development manager for a while as well).
+
 ## Apprentices Currently Accepting Mentors
 
 
