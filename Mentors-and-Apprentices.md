@@ -189,10 +189,10 @@ I'm UK based, so I am available most evenings and weekends.
 
 ## Apprentices Currently Accepting Mentors
 
-* **Jordi Martínez** ([twitter](https://twitter.com/mailofjordi), [github](https://github.com/mailofjordi/)) - PHP developer since 2008 in Barcelona, Spain. I've worked always in the same organization so I feel I need to know the way other people make the things I do nowadays. I've tried to be up to date, I always read a lot (articles, blogs, etc). I made a plan to improve my skills: 
-* Learn about the **best practices when building an environment development** (locally, using Vagrant or Docker, or other ways). 
-* **Choosing a good IDE** and configuring it to help me following **PSR-2**. 
-* **Building a 'real world' hight traffic web application** with last techs (Symfony 2, cache, Redis, etc.) 
+* **Jordi Martínez** ([twitter](https://twitter.com/mailofjordi), [github](https://github.com/mailofjordi/)) - PHP developer since 2008 in Barcelona, Spain. I've worked always in the same organization so I feel I need to know the way other people make the things I do nowadays. I've tried to be up to date, I always read a lot (articles, blogs, etc). I made a plan to improve my skills:
+    * Learn about the **best practices when building an environment development** (locally, using Vagrant or Docker, or other ways). 
+    * **Choosing a good IDE** and configuring it to help me following **PSR-2**. 
+    * **Building a 'real world' hight traffic web application** with last techs (Symfony 2, cache, Redis, etc.) 
 I'm open mind person and I love learning. May be I could mentor people with intermediate PHP needs (using namespaces, composer, git, OOP, etc.). See you at the community! ;-)
 
 * **Nehal Hasnayeen** ( [github](https://github.com/Hasnayeen)) - < I started learning php august 2014 & currently learning Laravel 5. I'm interested in learning design patterns, TDD, application architecture, scaling application, distributed systems, load balancing, web services, deployment strategy, caching, security, debugging, performance optimization, agile/scrum based development, domain driven design & lot of other things. Not asking for spoon-feeding, looking for a experienced mentor for guidance on developing my skills and help & support in those moment when even google give up to help and feels like world is falling. Not fixed on any timeframe, can adjust my time according to your availability. (A big thanks for reading even you dont feel interested, i really appreciate your time) >
