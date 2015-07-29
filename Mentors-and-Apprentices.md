@@ -193,6 +193,12 @@ Happy to mentor others about full stack development, working with teams, coding,
 * **Billie Thompson** ([github](https://github.com/purplebooth), [email](mailto:mentoring@purplebooth.co.uk), [twitter](https://twitter.com/purplebooth), [keybase](https://keybase.io/billie)) - Contracting Software Developer who sometimes gives talks. I tend to work for large companies developing PHP or Java, however I have also done front end only projects, worked with Ruby, NodeJS, even trained some testers. I place a high value on automating tests, BDD, Continuous Deployment, Agile, SOLID and being able to work closely with other disciplines by having a broad understanding of how they work.
 Mostly I'm looking for someone who is looking to become a full stack developer, and be fairly language agnostic. It could be a close relationship where we chat every day, which I'm happy to do, but it could just be the odd question now and again.
 I am a trans woman and I am willing to answer questions regarding supporting trans people in your organisation, and anything regarding coming out to co-workers or anything else you might have as trans/questioning person in the tech industry.
+
+* **Mark Bradley** (braddle [github](https://github.com/braddle), [email](mailto:braddle@gmail.com), [twitter](https://twitter.com/braddle)) - 
+PHP Developer with over 10 years experience. Living in London, UK. 
+I have worked for a few different organisations during my career. I am currently a backend developer creating APIs for my current employer.
+I have recent experience with Symfony, Silex, Slim Framework, Doctrine, Behat and PHP Spec.
+I am happy mentor others on OOP, BDD or TDD. Whether answering single questions, More regular chats (via skype or in person) or pairing through problems.
   
 ## Apprentices Currently Accepting Mentors
 
