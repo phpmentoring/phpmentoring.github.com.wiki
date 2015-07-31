@@ -202,6 +202,8 @@ I am happy mentor others on OOP, BDD or TDD. Whether answering single questions,
   
 ## Apprentices Currently Accepting Mentors
 
+* <Chimezie Enyinnaya> ([github](https://github.com/<meziemichael>), [twitter](https://twitter.com/am_mezie), [email](meziemichael@gmail.com)) - <Being into the web environment for 3 years now with basic skills in HTML, CSS, JS and PHP. Am based in Nigeria, I will like be mentored to become a fullstack web developer. I have little understanding of the concept of OOP PHP, I have played with CodeIgniter in the past and currently learning Laravel. Am willing to take my current skills to an expert level with the help of a mentor.>
+
 * **Jordi Martínez** ([twitter](https://twitter.com/mailofjordi), [github](https://github.com/mailofjordi/)) - PHP developer since 2008 in Barcelona, Spain. I've worked always in the same organization so I feel I need to know the way other people make the things I do nowadays. I've tried to be up to date, I always read a lot (articles, blogs, etc). I made a plan to improve my skills:
     * Learn about the **best practices when building an environment development** (locally, using Vagrant or Docker, or other ways). 
     * **Choosing a good IDE** and configuring it to help me following **PSR-2**. 
