@@ -5,7 +5,7 @@ If your email address is not available via your GitHub profile, please leave it 
 Where to put my name?
 
 * If you want to be a mentor add your name to the list of [Mentors Currently Accepting an Apprentice](#mentors-currently-accepting-an-apprentice),
-* If you want to be an apprentice add your name to the list of [Apprentices Currently Accepting Mentors](#apprentices-currently-accepting-mentors)
+* If you want to be an apprentice add your name to the list of [Apprentices Currently Accepting Mentors](#apprentices-currently-accepting-mens)
 * If you found a match, add that to the list of [Currently Paired](#currently-paired) mentors and apprentices.
 
 How to put my name?
@@ -201,6 +201,10 @@ I have recent experience with Symfony, Silex, Slim Framework, Doctrine, Behat an
 I am happy mentor others on OOP, BDD or TDD. Whether answering single questions, More regular chats (via skype or in person) or pairing through problems.
   
 ## Apprentices Currently Accepting Mentors
+***Wasiu Adisa** ([email](mailto:aowasiu@gmail.com) - I'm self-taught and know HTML, CSS, PHP, MySQL. Presently, I'm building my own website. I'm writing in procedural programming. 
+In future, I  intend to learn the following, in the same order:
+OOP, Linux, Javascript, C, C++, HPC.
+I understand any mentor may have tight schedule and, certainly, a life to live so that's why i'm comfortable being self-taught but needing a mentor as a 'problem solver' and adviser not as a teacher, so to speak.... and at the mentor's convenience. 
 
 * **Chimezie Enyinnaya** ([github](https://github.com/<meziemichael>), [twitter](https://twitter.com/am_mezie)) - Being into the web environment for 3 years now with basic skills in HTML, CSS, JS and PHP. Am based in Nigeria, I will like be mentored to become a fullstack web developer. I have little understanding of the concept of OOP PHP, I have played with CodeIgniter in the past and currently learning Laravel. Am willing to take my current skills to an expert level with the help of a mentor.
 
