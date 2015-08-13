@@ -1,18 +1,22 @@
 # Mentors and Apprentices
-If you are interested in mentoring or being mentored, please [add your name](https://github.com/phpmentoring/phpmentoring.github.com/wiki/Mentors-and-Apprentices/_edit) to the respective list below, including a short description of your goals in being a mentor or apprentice. Signing up puts you under no obligation to accept a mentor or apprentice; it simply gives us an indication of who might be interested.  
-If your email address is not available via your GitHub profile, please leave it here, or make yourself available in the [IRC channel](http://webchat.freenode.net/?channels=phpmentoring&uio=MTE9MjI2dd).
 
-Where to put my name?
+This page is being phased out, and being replaced with [http://app.phpmentoring.org/](http://app.phpmentoring.org/). 
 
-* If you want to be a mentor add your name to the list of [Mentors Currently Accepting an Apprentice](#mentors-currently-accepting-an-apprentice),
-* If you want to be an apprentice add your name to the list of [Apprentices Currently Accepting Mentors](#apprentices-currently-accepting-mens)
-* If you found a match, add that to the list of [Currently Paired](#currently-paired) mentors and apprentices.
+### Existing Mentors
 
-How to put my name?
+Please move your information over to the new search website. The new site requires a Github login, so unfortunately we cannot move your information over for you. Feel free to copy/paste your description from below, and tag yourself as appropriate for apprentices to find you easier.
 
-Use this template to add yourself to the list: ```* <Your Name> (<online handle>, [github](https://github.com/<pagelink>)) - <Your description of your skills and interest in the program as a mentor or apprentice.>```
+### New Mentors
 
-Once you have added yourself to the list, take a look through the list to see if anyone might be a good match for you. We'll try to match people up, but your best bet is to help yourself.
+Head on over to [http://app.phpmentoring.org/](http://app.phpmentoring.org/) and sign in with Github. Fill out your profile, and add tags to help apprentices find you easier. Do not add yourself to this page, as this page will eventually be removed.
+
+### Apprentices
+
+Head on over to [http://app.phpmentoring.org/mentors](http://app.phpmentoring.org/mentors) and browse through the list of available mentors, as well as check this list below. You can contact a mentor directly through their contact information as listed on this page, or if they have a profile on the new site, you can message them using the message system on [http://app.phpmentoring.org/](http://app.phpmentoring.org/).
+
+### Matching Up
+
+Once an apprentice/mentor have been paired, mentors can turn off their mentoring status on [http://app.phpmentoring.org/](http://app.phpmentoring.org/). If you are a mentor and have not moved your information over to the new site, feel free to do that when you accept a new apprentice, to make it easier to show you are taking on new apprentices.
 
 ## Mentors Currently Accepting an Apprentice
 
