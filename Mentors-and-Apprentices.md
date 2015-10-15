@@ -1,0 +1,1 @@
+With Drupal 8 becoming a reality, I'd like to learn more about OOP, Symphony 2 and Twig. If you're an expert in these disciplines and want to learn how to leverage the Drupal API, let me know. This can be a mutually beneficial arrangement. I have been a Drupal Developer since 2007. I'm in the DC area - but we can do this over Skype if you're not. wildfeed@gmail.com
