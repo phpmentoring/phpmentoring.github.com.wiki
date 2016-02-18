@@ -17,4 +17,4 @@ Mentoring is not too dissimilar from dating. Which makes PHPMentoring a bit like
 
 ## What's Next
 
-Once you have found a mentor or apprentice the two of you need to sit down and outline the goals of your time together. What you hope to learn/teach, how often and when you two could meet. This is outlined more fully at https://phpmentoring.org/guidelines.html
+Once you have found a mentor or apprentice the two of you need to sit down and outline the goals of your time together. What you hope to learn/teach, how often and when you two could meet. This is outlined more fully at https://phpmentoring.org/guidelines
